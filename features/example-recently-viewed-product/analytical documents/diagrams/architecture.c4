@@ -1,0 +1,92 @@
+// Архитектурное предложение для «Недавно просмотренные товары».
+// Распределение ответственности CRM/Search требует подтверждения возможностей сервисов.
+
+specification {
+  element actor {
+    notation 'Пользователь или роль'
+    style {
+      shape person
+      color indigo
+    }
+  }
+
+  element webapp {
+    notation 'Веб-интерфейс: витрина, админ-панель'
+    style {
+      shape browser
+      color primary
+    }
+  }
+
+  element mobileapp {
+    notation 'Мобильное приложение'
+    style {
+      shape mobile
+      color primary
+    }
+  }
+
+  element service {
+    notation 'Сервис, BFF или контейнер'
+    style {
+      shape component
+      color primary
+    }
+  }
+
+  element database {
+    notation 'База данных'
+    style {
+      shape cylinder
+      color green
+    }
+  }
+
+  element broker {
+    notation 'Брокер сообщений, очередь'
+    style {
+      shape queue
+      color amber
+    }
+  }
+
+  element filestore {
+    notation 'Файловое хранилище'
+    style {
+      shape bucket
+      color secondary
+    }
+  }
+
+  element external {
+    notation 'Внешняя система'
+    style {
+      shape rectangle
+      color muted
+    }
+  }
+}
+
+model {
+  visitor = actor 'Посетитель каталога' { technology 'Человек' }
+  storefront = webapp 'Витрина' { technology 'Web; стек уточняется' }
+  auth = service 'Customer Auth' { technology 'Сервис аутентификации; стек уточняется' }
+  crm = service 'CRM' { technology 'Сервис клиентских данных; стек уточняется' }
+  search = service 'Search' { technology 'Сервис поиска; стек уточняется' }
+  pim = service 'PIM' { technology 'Сервис товарного контента; стек уточняется' }
+  offers = service 'Offers' { technology 'Сервис цен и остатков; стек уточняется' }
+
+  visitor -> storefront 'Просмотр карточек и каталога'
+  storefront -> auth 'Проверка авторизованного состояния'
+  storefront -> crm 'Чтение и обновление истории авторизованного посетителя: HTTPS REST/JSON'
+  storefront -> search 'Получение актуальных карточек по товарам истории: HTTPS REST/JSON'
+  search -> pim 'Товарный контент и статус публикации: HTTPS REST/JSON'
+  search -> offers 'Цены и остатки для оценки доступности: HTTPS REST/JSON'
+}
+
+views {
+  view index {
+    title 'Недавно просмотренные товары: архитектурное предложение'
+    include *
+  }
+}
