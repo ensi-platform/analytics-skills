@@ -6,3 +6,5 @@
 
 # Claude Code: локальный симлинк на скиллы из .agents/skills/
 .claude/skills
+
+.credentials.json
