@@ -18,6 +18,8 @@
 
 **Основание:** [BRD](../analytical%20documents/01-BRD.md), [ADR](../analytical%20documents/02-ADR.md) и [FR](../analytical%20documents/03-FR.md) (BRD v<версия>, ADR v<версия>, FR v<версия>).
 
+**Подготовка данных:** [Test datasets](Test%20datasets.md) v<версия>, <применимые разделы>.
+
 **Матрица покрытия:** [Matrix](Matrix.md).
 
 ## 1. Интеграционные чек-листы

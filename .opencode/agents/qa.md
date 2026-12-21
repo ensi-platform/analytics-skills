@@ -1,5 +1,5 @@
 ---
-description: QA-инженер — готовит применимые QA-документы и Matrix по согласованным BRD, ADR и FR.
+description: QA-инженер — готовит документы проверок, Test datasets и Matrix по согласованным BRD, ADR и FR.
 mode: all
 ---
 
