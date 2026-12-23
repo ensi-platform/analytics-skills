@@ -12,7 +12,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-ORIGIN = os.environ.get('QA_SPACE_URL', 'https://198.105.125.232:8443').rstrip('/')
+ORIGIN = os.environ.get('QA_SPACE_URL', 'https://198.105.125.232').rstrip('/')
 
 
 def approved_version(raw):
