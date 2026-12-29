@@ -1,0 +1,97 @@
+{
+  "node": {
+    "width": 320,
+    "height": 180
+  },
+  "gap": {
+    "x": 460,
+    "y": 300
+  },
+  "groupPadding": 180,
+  "routeLast": [
+    "sales_channels",
+    "backoffice"
+  ],
+  "cells": {
+    "buyer": [
+      1.5,
+      0
+    ],
+    "employee": [
+      2.7,
+      0
+    ],
+    "seller": [
+      3.3,
+      0
+    ],
+    "sales_channels": [
+      1.5,
+      1
+    ],
+    "backoffice": [
+      3,
+      1
+    ],
+    "ensi_cloud": [
+      0,
+      2
+    ],
+    "catalog": [
+      1,
+      2
+    ],
+    "marketing": [
+      2,
+      2
+    ],
+    "orders": [
+      3,
+      2
+    ],
+    "payment_gateway": [
+      5,
+      2
+    ],
+    "marketplaces": [
+      0,
+      3
+    ],
+    "cms": [
+      1,
+      3
+    ],
+    "reviews": [
+      2,
+      3
+    ],
+    "customers": [
+      3,
+      3
+    ],
+    "logistic": [
+      4,
+      3
+    ],
+    "delivery_services": [
+      5,
+      3
+    ],
+    "files": [
+      1,
+      4
+    ],
+    "units": [
+      2,
+      4
+    ],
+    "communication": [
+      3,
+      4
+    ],
+    "mail_server": [
+      3,
+      5
+    ]
+  }
+}

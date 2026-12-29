@@ -1,0 +1,49 @@
+{
+  "node": {
+    "width": 320,
+    "height": 150
+  },
+  "gap": {
+    "x": 700,
+    "y": 420
+  },
+  "groupPadding": 120,
+  "routeLast": [
+    "backoffice.admin_gui_backend",
+    "sales_channels.customer_api_gateway"
+  ],
+  "cells": {
+    "cms.cms_svc": [
+      1,
+      1
+    ],
+    "cms.cms_svc_db": [
+      1,
+      2
+    ],
+    "kafka": [
+      1.0,
+      3
+    ],
+    "catalog.pim": [
+      0,
+      1
+    ],
+    "files.files_cache": [
+      0,
+      2
+    ],
+    "catalog.catalog_cache": [
+      2,
+      1
+    ],
+    "backoffice.admin_gui_backend": [
+      0.5,
+      0
+    ],
+    "sales_channels.customer_api_gateway": [
+      1.5,
+      0
+    ]
+  }
+}

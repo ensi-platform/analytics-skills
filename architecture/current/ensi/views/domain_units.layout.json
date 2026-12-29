@@ -1,0 +1,85 @@
+{
+  "node": {
+    "width": 320,
+    "height": 150
+  },
+  "gap": {
+    "x": 700,
+    "y": 420
+  },
+  "groupPadding": 120,
+  "routeLast": [
+    "backoffice.admin_gui_backend",
+    "sales_channels.customer_api_gateway"
+  ],
+  "cells": {
+    "units.bu": [
+      1,
+      1
+    ],
+    "units.admin_auth": [
+      2,
+      1
+    ],
+    "units.seller_auth": [
+      3,
+      1
+    ],
+    "units.action_audit": [
+      4,
+      1
+    ],
+    "units.bu_db": [
+      1,
+      2
+    ],
+    "units.admin_auth_db": [
+      2,
+      2
+    ],
+    "units.seller_auth_db": [
+      3,
+      2
+    ],
+    "units.action_audit_db": [
+      4,
+      2
+    ],
+    "kafka": [
+      2.5,
+      3
+    ],
+    "files.files_cache": [
+      0,
+      1
+    ],
+    "backoffice.admin_gui_backend": [
+      0.0,
+      0
+    ],
+    "backoffice.seller_gui_backend": [
+      1.0,
+      0
+    ],
+    "catalog.offers": [
+      2.0,
+      0
+    ],
+    "communication.communication_svc": [
+      3.0,
+      0
+    ],
+    "customers.customer_auth": [
+      4.0,
+      0
+    ],
+    "logistic.logistic_svc": [
+      5.0,
+      0
+    ],
+    "sales_channels.customer_api_gateway": [
+      2.5,
+      -1
+    ]
+  }
+}

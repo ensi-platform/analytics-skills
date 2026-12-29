@@ -1,0 +1,363 @@
+// Сгенерировано build_snapshot.py. Вручную не править.
+views {
+  view domain_sales_channels of sales_channels {
+    title "Sales channels: контейнеры и потоки"
+    description "Снимок 1.3 от 2026-12-29. Один сервис — один элемент; стек в technology. HTTP и Kafka подтверждены кодом, контекстные и хранилищные связи — курируемые. Методы и доказательства — в docs/sales_channels.md."
+    group "Домен Sales channels" {
+      include sales_channels.*
+    }
+    include buyer, catalog.catalog_cache, catalog.offers, catalog.pim, cms.cms_svc, communication.communication_svc, customers.crm, customers.customer_auth, customers.customers_svc, files.files_cache, logistic.logistic_svc, orders.baskets, orders.oms, reviews.reviews_svc, units.bu
+    exclude * -> *
+    include buyer -> sales_channels.customer_apps with { title "Покупки"; color sky; line solid }
+    include sales_channels.customer_api_gateway -> catalog.catalog_cache with { title "POST elastic-offers/offers:search\nPOST elastic-offers/offers:search-one"; color sky; line solid }
+    include sales_channels.customer_api_gateway -> catalog.offers with { title "POST offers:search"; color sky; line solid }
+    include sales_channels.customer_api_gateway -> catalog.pim with { title "POST categories:tree\nPOST classifiers/brands:search\nPOST classifiers/brands:search-one"; color sky; line solid }
+    include sales_channels.customer_api_gateway -> cms.cms_svc with { title "POST contents/banners:search\nPOST contents/pages:search\nPOST seo/templates:search-one"; color sky; line solid }
+    include sales_channels.customer_api_gateway -> communication.communication_svc with { title "POST notifications:mass-patch\nPOST notifications:search"; color sky; line solid }
+    include sales_channels.customer_api_gateway -> customers.crm with { title "POST customers/favorites:add-products\nPOST customers/favorites:delete-products\nPOST customers/favorites:search"; color sky; line solid }
+    include sales_channels.customer_api_gateway -> customers.customer_auth with { title "DELETE oauth/tokens/{id}\nPOST oauth/token\nPOST users/confirmation-code-by-phone\nPOST users:current\nPOST users:register"; color sky; line solid }
+    include sales_channels.customer_api_gateway -> customers.customers_svc with { title "POST customers:search\nPOST customers:search-one"; color sky; line solid }
+    include sales_channels.customer_api_gateway -> files.files_cache with { title "Защищённые файлы и QR"; color sky; line solid }
+    include sales_channels.customer_api_gateway -> logistic.logistic_svc with { title "POST delivery-prices:checkout\nPOST delivery-prices:search-one"; color sky; line solid }
+    include sales_channels.customer_api_gateway -> orders.baskets with { title "DELETE baskets/customer:delete\nPOST baskets/calculate:promo-code\nPOST baskets/calculate:search-one\nPOST baskets/customer:set-item"; color sky; line solid }
+    include sales_channels.customer_api_gateway -> orders.oms with { title "GET orders/{id}\nPOST orders:commit\nPOST orders:search"; color sky; line solid }
+    include sales_channels.customer_api_gateway -> reviews.reviews_svc with { title "DELETE reviews/{id}\nGET reviews/{id}\nPOST reviews\nPOST reviews:search"; color sky; line solid }
+    include sales_channels.customer_api_gateway -> units.bu with { title "DELETE b2b-clients/{id}\nPOST b2b-clients/b2b-client-register\nPOST sellers\nPOST stores:search"; color sky; line solid }
+    include sales_channels.customer_apps -> files.files_cache with { title "Изображения с ресайзом"; color sky; line solid }
+    include sales_channels.customer_apps -> sales_channels.customer_api_gateway with { title "API приложений"; color sky; line solid }
+  }
+  view domain_backoffice of backoffice {
+    title "Backoffice: контейнеры и потоки"
+    description "Снимок 1.3 от 2026-12-29. Один сервис — один элемент; стек в technology. HTTP и Kafka подтверждены кодом, контекстные и хранилищные связи — курируемые. Методы и доказательства — в docs/backoffice.md."
+    group "Домен Backoffice" {
+      include backoffice.*
+    }
+    include catalog.catalog_cache, catalog.feed, catalog.offers, catalog.pim, cms.cms_svc, communication.communication_svc, customers.crm, customers.customer_auth, customers.customers_svc, employee, files.files_cache, logistic.logistic_svc, marketing.marketing_svc, orders.baskets, orders.oms, reviews.reviews_svc, seller, units.action_audit, units.admin_auth, units.bu, units.seller_auth
+    exclude * -> *
+    include backoffice.admin_gui_backend -> catalog.catalog_cache with { title "19 методов, список по клику\nproducts: 5, elastic: 3, categories: 2, common: 2, nameplates: 2, properties: 2"; color sky; line solid }
+    include backoffice.admin_gui_backend -> catalog.feed with { title "11 методов, список по клику\nfeeds: 6, cloud: 3, categories: 1, common: 1"; color sky; line solid }
+    include backoffice.admin_gui_backend -> catalog.offers with { title "9 методов, список по клику\noffers: 4, stocks: 3, common: 2"; color sky; line solid }
+    include backoffice.admin_gui_backend -> catalog.pim with { title "78 методов, список по клику\nproducts: 28, categories: 23, classifiers: 19, imports: 5, common: 2, support: 1"; color sky; line solid }
+    include backoffice.admin_gui_backend -> cms.cms_svc with { title "37 методов, список по клику\ncontents: 17, nameplates: 9, seo: 9, products: 2"; color sky; line solid }
+    include backoffice.admin_gui_backend -> communication.communication_svc with { title "24 метода, список по клику\nnotification-settings: 5, channels: 4, statuses: 4, themes: 4, types: 4, notification-setting-variables: 1"; color sky; line solid }
+    include backoffice.admin_gui_backend -> customers.crm with { title "19 методов, список по клику\ncustomers: 19"; color sky; line solid }
+    include backoffice.admin_gui_backend -> customers.customer_auth with { title "8 методов, список по клику\nusers: 7, confirmation-codes: 1"; color sky; line solid }
+    include backoffice.admin_gui_backend -> customers.customers_svc with { title "14 методов, список по клику\ncustomers: 14"; color sky; line solid }
+    include backoffice.admin_gui_backend -> files.files_cache with { title "Загрузка файлов и защищённые файлы"; color sky; line solid }
+    include backoffice.admin_gui_backend -> logistic.logistic_svc with { title "60 методов, список по клику\ndelivery-services: 20, geos: 15, delivery-kpis: 14, delivery-prices: 6, cargo-orders: 5"; color sky; line solid }
+    include backoffice.admin_gui_backend -> marketing.marketing_svc with { title "15 методов, список по клику\ndiscounts: 10, promo-codes: 5"; color sky; line solid }
+    include backoffice.admin_gui_backend -> orders.baskets with { title "GET common/settings\nPATCH common/settings\nPOST baskets/basket-items:search\nPOST baskets:search"; color sky; line solid }
+    include backoffice.admin_gui_backend -> orders.oms with { title "24 метода, список по клику\norders: 13, refunds: 9, common: 2"; color sky; line solid }
+    include backoffice.admin_gui_backend -> reviews.reviews_svc with { title "DELETE reviews/{id}\nGET reviews/{id}\nPATCH reviews/{id}\nPOST reviews:mass-delete\nPOST reviews:search"; color sky; line solid }
+    include backoffice.admin_gui_backend -> units.action_audit with { title "7 методов, список по клику\naudit: 7"; color sky; line solid }
+    include backoffice.admin_gui_backend -> units.admin_auth with { title "17 методов, список по клику\nusers: 9, roles: 5, oauth: 2, enums: 1"; color sky; line solid }
+    include backoffice.admin_gui_backend -> units.bu with { title "34 метода, список по клику\nb2b-clients: 17, stores: 13, sellers: 4"; color sky; line solid }
+    include backoffice.admin_gui_backend -> units.seller_auth with { title "8 методов, список по клику\nusers: 6, roles: 2"; color sky; line solid }
+    include backoffice.admin_gui_frontend -> backoffice.admin_gui_backend with { title "API панели"; color sky; line solid }
+    include backoffice.seller_gui_backend -> logistic.logistic_svc with { title "GET delivery-services/{id}\nPOST delivery-services:search\nPOST delivery-services:search-one"; color sky; line solid }
+    include backoffice.seller_gui_backend -> units.bu with { title "15 методов, список по клику\nstores: 13, sellers: 2"; color sky; line solid }
+    include backoffice.seller_gui_backend -> units.seller_auth with { title "7 методов, список по клику\nusers: 5, oauth: 2"; color sky; line solid }
+    include backoffice.seller_gui_frontend -> backoffice.seller_gui_backend with { title "API кабинета"; color sky; line solid }
+    include employee -> backoffice.admin_gui_frontend with { title "Управление платформой"; color sky; line solid }
+    include seller -> backoffice.seller_gui_frontend with { title "Товары и заказы продавца"; color sky; line solid }
+  }
+  view domain_catalog of catalog {
+    title "Catalog: контейнеры и потоки"
+    description "Снимок 1.3 от 2026-12-29. Один сервис — один элемент; стек в technology. HTTP и Kafka подтверждены кодом, контекстные и хранилищные связи — курируемые. Методы и доказательства — в docs/catalog.md."
+    group "Домен Catalog" {
+      include catalog.*
+    }
+    include backoffice.admin_gui_backend, cms.cms_svc, communication.communication_svc, customers.crm, ensi_cloud, files.files_cache, kafka, marketing.marketing_svc, marketplaces, orders.baskets, orders.oms, reviews.reviews_svc, sales_channels.customer_api_gateway, units.bu
+    exclude * -> *
+    include backoffice.admin_gui_backend -> catalog.catalog_cache with { title "19 методов, список по клику\nproducts: 5, elastic: 3, categories: 2, common: 2, nameplates: 2, properties: 2"; color sky; line solid }
+    include backoffice.admin_gui_backend -> catalog.feed with { title "11 методов, список по клику\nfeeds: 6, cloud: 3, categories: 1, common: 1"; color sky; line solid }
+    include backoffice.admin_gui_backend -> catalog.offers with { title "9 методов, список по клику\noffers: 4, stocks: 3, common: 2"; color sky; line solid }
+    include backoffice.admin_gui_backend -> catalog.pim with { title "78 методов, список по клику\nproducts: 28, categories: 23, classifiers: 19, imports: 5, common: 2, support: 1"; color sky; line solid }
+    include catalog.catalog_cache -> catalog.catalog_cache_db with { title "Хранение данных"; color sky; line solid }
+    include catalog.catalog_cache -> catalog.catalog_cache_index with { title "Поисковый индекс"; color sky; line solid }
+    include catalog.catalog_cache -> catalog.offers with { title "POST offers:search"; color sky; line solid }
+    include catalog.catalog_cache -> catalog.pim with { title "6 методов, список по клику\ncategories: 3, products: 2, classifiers: 1"; color sky; line solid }
+    include catalog.catalog_cache -> cms.cms_svc with { title "POST nameplates:search"; color sky; line solid }
+    include catalog.catalog_cache -> marketing.marketing_svc with { title "POST calculators/catalog"; color sky; line solid }
+    include catalog.feed -> catalog.feed_db with { title "Хранение данных"; color sky; line solid }
+    include catalog.feed -> catalog.offers with { title "POST offers:search\nPOST stocks:search"; color sky; line solid }
+    include catalog.feed -> catalog.pim with { title "7 методов, список по клику\ncategories: 4, products: 2, classifiers: 1"; color sky; line solid }
+    include catalog.feed -> ensi_cloud with { title "Синхронизация каталога"; color sky; line solid }
+    include catalog.feed -> files.files_cache with { title "Файлы фидов"; color sky; line solid }
+    include catalog.feed -> marketing.marketing_svc with { title "POST calculators/catalog"; color sky; line solid }
+    include catalog.feed -> marketplaces with { title "Товарные фиды"; color sky; line solid }
+    include catalog.offers -> catalog.offers_db with { title "Хранение данных"; color sky; line solid }
+    include catalog.offers -> catalog.pim with { title "POST products/published:search"; color sky; line solid }
+    include catalog.offers -> kafka with { title "catalog.fact.offers.1\ncatalog.fact.stocks.1"; color amber; line solid }
+    include catalog.offers -> units.bu with { title "POST stores:search"; color sky; line solid }
+    include catalog.pim -> catalog.pim_db with { title "Хранение данных"; color sky; line solid }
+    include catalog.pim -> files.files_cache with { title "Файлы товаров"; color sky; line solid }
+    include catalog.pim -> kafka with { title "12 топиков, список по клику\ncatalog: 12"; color amber; line solid }
+    include cms.cms_svc -> catalog.catalog_cache with { title "POST elastic-offers/offers:search-one"; color sky; line solid }
+    include cms.cms_svc -> catalog.pim with { title "GET products/published/{id}\nPOST products/published:search"; color sky; line solid }
+    include cms.cms_svc -> kafka with { title "cms.fact.nameplate-product-links.1\ncms.fact.nameplates.1"; color amber; line solid }
+    include communication.communication_svc -> catalog.offers with { title "POST offers:search"; color sky; line solid }
+    include communication.communication_svc -> catalog.pim with { title "POST products/published:search"; color sky; line solid }
+    include customers.crm -> catalog.pim with { title "POST products/published:search"; color sky; line solid }
+    include kafka -> catalog.catalog_cache with { title "15 топиков, список по клику\ncatalog: 12, cms: 2, marketing: 1"; color amber; line solid }
+    include kafka -> catalog.feed with { title "13 топиков, список по клику\ncatalog: 12, marketing: 1"; color amber; line solid }
+    include kafka -> catalog.offers with { title "catalog.fact.published-products.1\nunits.fact.stores.1"; color amber; line solid }
+    include kafka -> customers.crm with { title "catalog.fact.products.1"; color amber; line solid }
+    include marketing.marketing_svc -> kafka with { title "marketing.command.discount-catalog-calculate.1"; color amber; line solid }
+    include orders.baskets -> catalog.catalog_cache with { title "POST elastic-offers/offers:search"; color sky; line solid }
+    include orders.baskets -> catalog.offers with { title "POST offers:search"; color sky; line solid }
+    include orders.baskets -> catalog.pim with { title "POST products/published:search"; color sky; line solid }
+    include orders.oms -> catalog.offers with { title "POST offers:search\nPOST stocks:reserve"; color sky; line solid }
+    include orders.oms -> catalog.pim with { title "POST products/published:search"; color sky; line solid }
+    include reviews.reviews_svc -> catalog.pim with { title "GET products/published/{id}"; color sky; line solid }
+    include sales_channels.customer_api_gateway -> catalog.catalog_cache with { title "POST elastic-offers/offers:search\nPOST elastic-offers/offers:search-one"; color sky; line solid }
+    include sales_channels.customer_api_gateway -> catalog.offers with { title "POST offers:search"; color sky; line solid }
+    include sales_channels.customer_api_gateway -> catalog.pim with { title "POST categories:tree\nPOST classifiers/brands:search\nPOST classifiers/brands:search-one"; color sky; line solid }
+    include units.bu -> kafka with { title "units.fact.stores.1"; color amber; line solid }
+  }
+  view domain_orders of orders {
+    title "Orders: контейнеры и потоки"
+    description "Снимок 1.3 от 2026-12-29. Один сервис — один элемент; стек в technology. HTTP и Kafka подтверждены кодом, контекстные и хранилищные связи — курируемые. Методы и доказательства — в docs/orders.md."
+    group "Домен Orders" {
+      include orders.*
+    }
+    include backoffice.admin_gui_backend, catalog.catalog_cache, catalog.offers, catalog.pim, communication.communication_svc, customers.crm, customers.customers_svc, files.files_cache, kafka, logistic.logistic_svc, marketing.marketing_svc, payment_gateway, sales_channels.customer_api_gateway
+    exclude * -> *
+    include backoffice.admin_gui_backend -> orders.baskets with { title "GET common/settings\nPATCH common/settings\nPOST baskets/basket-items:search\nPOST baskets:search"; color sky; line solid }
+    include backoffice.admin_gui_backend -> orders.oms with { title "24 метода, список по клику\norders: 13, refunds: 9, common: 2"; color sky; line solid }
+    include communication.communication_svc -> orders.oms with { title "GET orders/{id}\nPOST orders/deliveries:search\nPOST orders:search"; color sky; line solid }
+    include customers.crm -> orders.oms with { title "GET orders/{id}\nPOST orders:search"; color sky; line solid }
+    include customers.customers_svc -> orders.oms with { title "POST common/customer-personal-data:delete"; color sky; line solid }
+    include kafka -> communication.communication_svc with { title "orders.fact.deliveries.1\norders.fact.orders.1"; color amber; line solid }
+    include kafka -> customers.crm with { title "orders.fact.orders.1"; color amber; line solid }
+    include kafka -> logistic.logistic_svc with { title "orders.fact.deliveries.1"; color amber; line solid }
+    include kafka -> marketing.marketing_svc with { title "orders.fact.orders.1"; color amber; line solid }
+    include kafka -> orders.baskets with { title "orders.fact.orders.1"; color amber; line solid }
+    include kafka -> orders.oms with { title "logistic.fact.delivery-orders.1"; color amber; line solid }
+    include logistic.logistic_svc -> kafka with { title "logistic.fact.delivery-orders.1"; color amber; line solid }
+    include logistic.logistic_svc -> orders.oms with { title "GET orders/{id}\nPOST orders:search"; color sky; line solid }
+    include orders.baskets -> catalog.catalog_cache with { title "POST elastic-offers/offers:search"; color sky; line solid }
+    include orders.baskets -> catalog.offers with { title "POST offers:search"; color sky; line solid }
+    include orders.baskets -> catalog.pim with { title "POST products/published:search"; color sky; line solid }
+    include orders.baskets -> marketing.marketing_svc with { title "POST calculators/checkout\nPOST promo-codes:check"; color sky; line solid }
+    include orders.baskets -> orders.baskets_db with { title "Хранение данных"; color sky; line solid }
+    include orders.baskets -> orders.oms with { title "GET orders/{id}"; color sky; line solid }
+    include orders.oms -> catalog.offers with { title "POST offers:search\nPOST stocks:reserve"; color sky; line solid }
+    include orders.oms -> catalog.pim with { title "POST products/published:search"; color sky; line solid }
+    include orders.oms -> files.files_cache with { title "Файлы заказов и возвратов"; color sky; line solid }
+    include orders.oms -> kafka with { title "orders.fact.deliveries.1\norders.fact.orders.1"; color amber; line solid }
+    include orders.oms -> orders.oms_db with { title "Хранение данных"; color sky; line solid }
+    include orders.oms -> payment_gateway with { title "Оплата заказов"; color sky; line solid }
+    include sales_channels.customer_api_gateway -> orders.baskets with { title "DELETE baskets/customer:delete\nPOST baskets/calculate:promo-code\nPOST baskets/calculate:search-one\nPOST baskets/customer:set-item"; color sky; line solid }
+    include sales_channels.customer_api_gateway -> orders.oms with { title "GET orders/{id}\nPOST orders:commit\nPOST orders:search"; color sky; line solid }
+  }
+  view domain_logistic of logistic {
+    title "Logistic: контейнеры и потоки"
+    description "Снимок 1.3 от 2026-12-29. Один сервис — один элемент; стек в technology. HTTP и Kafka подтверждены кодом, контекстные и хранилищные связи — курируемые. Методы и доказательства — в docs/logistic.md."
+    group "Домен Logistic" {
+      include logistic.*
+    }
+    include backoffice.admin_gui_backend, backoffice.seller_gui_backend, communication.communication_svc, customers.customers_svc, delivery_services, files.files_cache, kafka, orders.oms, sales_channels.customer_api_gateway, units.bu
+    exclude * -> *
+    include backoffice.admin_gui_backend -> logistic.logistic_svc with { title "60 методов, список по клику\ndelivery-services: 20, geos: 15, delivery-kpis: 14, delivery-prices: 6, cargo-orders: 5"; color sky; line solid }
+    include backoffice.seller_gui_backend -> logistic.logistic_svc with { title "GET delivery-services/{id}\nPOST delivery-services:search\nPOST delivery-services:search-one"; color sky; line solid }
+    include communication.communication_svc -> logistic.logistic_svc with { title "POST geos/points:search"; color sky; line solid }
+    include customers.customers_svc -> logistic.logistic_svc with { title "POST common/customer-personal-data:delete"; color sky; line solid }
+    include kafka -> communication.communication_svc with { title "orders.fact.deliveries.1"; color amber; line solid }
+    include kafka -> logistic.logistic_svc with { title "orders.fact.deliveries.1\nunits.fact.store-pickup-times.1"; color amber; line solid }
+    include kafka -> orders.oms with { title "logistic.fact.delivery-orders.1"; color amber; line solid }
+    include logistic.logistic_svc -> delivery_services with { title "Заказы на доставку"; color sky; line solid }
+    include logistic.logistic_svc -> files.files_cache with { title "Документы доставки"; color sky; line solid }
+    include logistic.logistic_svc -> kafka with { title "logistic.fact.delivery-orders.1"; color amber; line solid }
+    include logistic.logistic_svc -> logistic.logistic_svc_db with { title "Хранение данных"; color sky; line solid }
+    include logistic.logistic_svc -> orders.oms with { title "GET orders/{id}\nPOST orders:search"; color sky; line solid }
+    include logistic.logistic_svc -> units.bu with { title "GET sellers/{id}\nGET stores/{id}"; color sky; line solid }
+    include orders.oms -> kafka with { title "orders.fact.deliveries.1"; color amber; line solid }
+    include sales_channels.customer_api_gateway -> logistic.logistic_svc with { title "POST delivery-prices:checkout\nPOST delivery-prices:search-one"; color sky; line solid }
+  }
+  view domain_customers of customers {
+    title "Customers: контейнеры и потоки"
+    description "Снимок 1.3 от 2026-12-29. Один сервис — один элемент; стек в technology. HTTP и Kafka подтверждены кодом, контекстные и хранилищные связи — курируемые. Методы и доказательства — в docs/customers.md."
+    group "Домен Customers" {
+      include customers.*
+    }
+    include backoffice.admin_gui_backend, catalog.pim, communication.communication_svc, files.files_cache, kafka, logistic.logistic_svc, marketing.marketing_svc, orders.baskets, orders.oms, reviews.reviews_svc, sales_channels.customer_api_gateway, units.bu
+    exclude * -> *
+    include backoffice.admin_gui_backend -> customers.crm with { title "19 методов, список по клику\ncustomers: 19"; color sky; line solid }
+    include backoffice.admin_gui_backend -> customers.customer_auth with { title "8 методов, список по клику\nusers: 7, confirmation-codes: 1"; color sky; line solid }
+    include backoffice.admin_gui_backend -> customers.customers_svc with { title "14 методов, список по клику\ncustomers: 14"; color sky; line solid }
+    include catalog.pim -> kafka with { title "catalog.fact.products.1"; color amber; line solid }
+    include communication.communication_svc -> customers.customer_auth with { title "GET users/{id}\nPOST users:search"; color sky; line solid }
+    include communication.communication_svc -> customers.customers_svc with { title "GET customers/{id}\nPOST customers:search\nPOST customers:search-one"; color sky; line solid }
+    include customers.crm -> catalog.pim with { title "POST products/published:search"; color sky; line solid }
+    include customers.crm -> customers.crm_db with { title "Хранение данных"; color sky; line solid }
+    include customers.crm -> customers.customers_svc with { title "POST customers:search"; color sky; line solid }
+    include customers.crm -> orders.oms with { title "GET orders/{id}\nPOST orders:search"; color sky; line solid }
+    include customers.customer_auth -> customers.customer_auth_db with { title "Хранение данных"; color sky; line solid }
+    include customers.customer_auth -> customers.customers_svc with { title "POST customers\nPOST customers:search\nPOST customers:search-one"; color sky; line solid }
+    include customers.customer_auth -> kafka with { title "5 топиков, список по клику\ncustomer-auth: 5"; color amber; line solid }
+    include customers.customer_auth -> units.bu with { title "POST b2b-clients:search"; color sky; line solid }
+    include customers.customers_svc -> customers.customer_auth with { title "POST common/customer-personal-data:delete"; color sky; line solid }
+    include customers.customers_svc -> customers.customers_svc_db with { title "Хранение данных"; color sky; line solid }
+    include customers.customers_svc -> files.files_cache with { title "Аватары клиентов"; color sky; line solid }
+    include customers.customers_svc -> kafka with { title "catalog.fact.customer-updated.1\ncustomers.fact.changes-email.1\ncustomers.fact.changes-phone.1"; color amber; line solid }
+    include customers.customers_svc -> logistic.logistic_svc with { title "POST common/customer-personal-data:delete"; color sky; line solid }
+    include customers.customers_svc -> orders.oms with { title "POST common/customer-personal-data:delete"; color sky; line solid }
+    include kafka -> communication.communication_svc with { title "6 топиков, список по клику\ncustomer-auth: 3, customers: 1, orders: 1, units: 1"; color amber; line solid }
+    include kafka -> customers.crm with { title "catalog.fact.products.1\norders.fact.orders.1"; color amber; line solid }
+    include kafka -> customers.customer_auth with { title "customers.fact.changes-phone.1\nunits.fact.b2b-registration-applications.1"; color amber; line solid }
+    include kafka -> marketing.marketing_svc with { title "orders.fact.orders.1"; color amber; line solid }
+    include kafka -> orders.baskets with { title "orders.fact.orders.1"; color amber; line solid }
+    include orders.oms -> kafka with { title "orders.fact.orders.1"; color amber; line solid }
+    include reviews.reviews_svc -> customers.customers_svc with { title "GET customers/{id}"; color sky; line solid }
+    include sales_channels.customer_api_gateway -> customers.crm with { title "POST customers/favorites:add-products\nPOST customers/favorites:delete-products\nPOST customers/favorites:search"; color sky; line solid }
+    include sales_channels.customer_api_gateway -> customers.customer_auth with { title "DELETE oauth/tokens/{id}\nPOST oauth/token\nPOST users/confirmation-code-by-phone\nPOST users:current\nPOST users:register"; color sky; line solid }
+    include sales_channels.customer_api_gateway -> customers.customers_svc with { title "POST customers:search\nPOST customers:search-one"; color sky; line solid }
+    include units.bu -> kafka with { title "units.fact.b2b-registration-applications.1"; color amber; line solid }
+  }
+  view domain_cms of cms {
+    title "CMS: контейнеры и потоки"
+    description "Снимок 1.3 от 2026-12-29. Один сервис — один элемент; стек в technology. HTTP и Kafka подтверждены кодом, контекстные и хранилищные связи — курируемые. Методы и доказательства — в docs/cms.md."
+    group "Домен CMS" {
+      include cms.*
+    }
+    include backoffice.admin_gui_backend, catalog.catalog_cache, catalog.pim, files.files_cache, kafka, sales_channels.customer_api_gateway
+    exclude * -> *
+    include backoffice.admin_gui_backend -> cms.cms_svc with { title "37 методов, список по клику\ncontents: 17, nameplates: 9, seo: 9, products: 2"; color sky; line solid }
+    include catalog.catalog_cache -> cms.cms_svc with { title "POST nameplates:search"; color sky; line solid }
+    include cms.cms_svc -> catalog.catalog_cache with { title "POST elastic-offers/offers:search-one"; color sky; line solid }
+    include cms.cms_svc -> catalog.pim with { title "GET products/published/{id}\nPOST products/published:search"; color sky; line solid }
+    include cms.cms_svc -> cms.cms_svc_db with { title "Хранение данных"; color sky; line solid }
+    include cms.cms_svc -> files.files_cache with { title "Изображения контента"; color sky; line solid }
+    include cms.cms_svc -> kafka with { title "cms.fact.nameplate-product-links.1\ncms.fact.nameplates.1"; color amber; line solid }
+    include kafka -> catalog.catalog_cache with { title "cms.fact.nameplate-product-links.1\ncms.fact.nameplates.1"; color amber; line solid }
+    include sales_channels.customer_api_gateway -> cms.cms_svc with { title "POST contents/banners:search\nPOST contents/pages:search\nPOST seo/templates:search-one"; color sky; line solid }
+  }
+  view domain_marketing of marketing {
+    title "Marketing: контейнеры и потоки"
+    description "Снимок 1.3 от 2026-12-29. Один сервис — один элемент; стек в technology. HTTP и Kafka подтверждены кодом, контекстные и хранилищные связи — курируемые. Методы и доказательства — в docs/marketing.md."
+    group "Домен Marketing" {
+      include marketing.*
+    }
+    include backoffice.admin_gui_backend, catalog.catalog_cache, catalog.feed, communication.communication_svc, customers.crm, kafka, orders.baskets, orders.oms
+    exclude * -> *
+    include backoffice.admin_gui_backend -> marketing.marketing_svc with { title "15 методов, список по клику\ndiscounts: 10, promo-codes: 5"; color sky; line solid }
+    include catalog.catalog_cache -> marketing.marketing_svc with { title "POST calculators/catalog"; color sky; line solid }
+    include catalog.feed -> marketing.marketing_svc with { title "POST calculators/catalog"; color sky; line solid }
+    include kafka -> catalog.catalog_cache with { title "marketing.command.discount-catalog-calculate.1"; color amber; line solid }
+    include kafka -> catalog.feed with { title "marketing.command.discount-catalog-calculate.1"; color amber; line solid }
+    include kafka -> communication.communication_svc with { title "orders.fact.orders.1"; color amber; line solid }
+    include kafka -> customers.crm with { title "orders.fact.orders.1"; color amber; line solid }
+    include kafka -> marketing.marketing_svc with { title "orders.fact.orders.1"; color amber; line solid }
+    include kafka -> orders.baskets with { title "orders.fact.orders.1"; color amber; line solid }
+    include marketing.marketing_svc -> kafka with { title "marketing.command.discount-catalog-calculate.1"; color amber; line solid }
+    include marketing.marketing_svc -> marketing.marketing_svc_db with { title "Хранение данных"; color sky; line solid }
+    include orders.baskets -> marketing.marketing_svc with { title "POST calculators/checkout\nPOST promo-codes:check"; color sky; line solid }
+    include orders.oms -> kafka with { title "orders.fact.orders.1"; color amber; line solid }
+  }
+  view domain_reviews of reviews {
+    title "Reviews: контейнеры и потоки"
+    description "Снимок 1.3 от 2026-12-29. Один сервис — один элемент; стек в technology. HTTP и Kafka подтверждены кодом, контекстные и хранилищные связи — курируемые. Методы и доказательства — в docs/reviews.md."
+    group "Домен Reviews" {
+      include reviews.*
+    }
+    include backoffice.admin_gui_backend, catalog.pim, customers.customers_svc, sales_channels.customer_api_gateway
+    exclude * -> *
+    include backoffice.admin_gui_backend -> reviews.reviews_svc with { title "DELETE reviews/{id}\nGET reviews/{id}\nPATCH reviews/{id}\nPOST reviews:mass-delete\nPOST reviews:search"; color sky; line solid }
+    include reviews.reviews_svc -> catalog.pim with { title "GET products/published/{id}"; color sky; line solid }
+    include reviews.reviews_svc -> customers.customers_svc with { title "GET customers/{id}"; color sky; line solid }
+    include reviews.reviews_svc -> reviews.reviews_svc_db with { title "Хранение данных"; color sky; line solid }
+    include sales_channels.customer_api_gateway -> reviews.reviews_svc with { title "DELETE reviews/{id}\nGET reviews/{id}\nPOST reviews\nPOST reviews:search"; color sky; line solid }
+  }
+  view domain_communication of communication {
+    title "Communication: контейнеры и потоки"
+    description "Снимок 1.3 от 2026-12-29. Один сервис — один элемент; стек в technology. HTTP и Kafka подтверждены кодом, контекстные и хранилищные связи — курируемые. Методы и доказательства — в docs/communication.md."
+    group "Домен Communication" {
+      include communication.*
+    }
+    include backoffice.admin_gui_backend, catalog.offers, catalog.pim, customers.crm, customers.customer_auth, customers.customers_svc, files.files_cache, kafka, logistic.logistic_svc, mail_server, marketing.marketing_svc, orders.baskets, orders.oms, sales_channels.customer_api_gateway, units.admin_auth, units.bu
+    exclude * -> *
+    include backoffice.admin_gui_backend -> communication.communication_svc with { title "24 метода, список по клику\nnotification-settings: 5, channels: 4, statuses: 4, themes: 4, types: 4, notification-setting-variables: 1"; color sky; line solid }
+    include communication.communication_svc -> catalog.offers with { title "POST offers:search"; color sky; line solid }
+    include communication.communication_svc -> catalog.pim with { title "POST products/published:search"; color sky; line solid }
+    include communication.communication_svc -> communication.communication_svc_db with { title "Хранение данных"; color sky; line solid }
+    include communication.communication_svc -> customers.customer_auth with { title "GET users/{id}\nPOST users:search"; color sky; line solid }
+    include communication.communication_svc -> customers.customers_svc with { title "GET customers/{id}\nPOST customers:search\nPOST customers:search-one"; color sky; line solid }
+    include communication.communication_svc -> kafka with { title "communication.fact.create-message.1"; color amber; line solid }
+    include communication.communication_svc -> logistic.logistic_svc with { title "POST geos/points:search"; color sky; line solid }
+    include communication.communication_svc -> mail_server with { title "Письма"; color sky; line solid }
+    include communication.communication_svc -> orders.oms with { title "GET orders/{id}\nPOST orders/deliveries:search\nPOST orders:search"; color sky; line solid }
+    include communication.communication_svc -> units.admin_auth with { title "GET users/{id}\nPOST users:search"; color sky; line solid }
+    include communication.communication_svc -> units.bu with { title "POST b2b-clients/b2b-registration-applications:search\nPOST seller-users/operators:search"; color sky; line solid }
+    include communication.internal_messenger -> communication.internal_messenger_db with { title "Хранение данных"; color sky; line solid }
+    include communication.internal_messenger -> files.files_cache with { title "Вложения сообщений"; color sky; line solid }
+    include customers.customer_auth -> kafka with { title "customer-auth.command.send-confirmation-code.1\ncustomer-auth.fact.generated-password-token.1\ncustomer-auth.fact.user-updated.1"; color amber; line solid }
+    include customers.customers_svc -> kafka with { title "customers.fact.changes-email.1"; color amber; line solid }
+    include kafka -> communication.communication_svc with { title "13 топиков, список по клику\ncustomer-auth: 5, admin-auth: 3, customers: 2, orders: 2, units: 1"; color amber; line solid }
+    include kafka -> communication.internal_messenger with { title "communication.fact.create-message.1"; color amber; line solid }
+    include kafka -> customers.crm with { title "orders.fact.orders.1"; color amber; line solid }
+    include kafka -> customers.customer_auth with { title "units.fact.b2b-registration-applications.1"; color amber; line solid }
+    include kafka -> logistic.logistic_svc with { title "orders.fact.deliveries.1"; color amber; line solid }
+    include kafka -> marketing.marketing_svc with { title "orders.fact.orders.1"; color amber; line solid }
+    include kafka -> orders.baskets with { title "orders.fact.orders.1"; color amber; line solid }
+    include orders.oms -> kafka with { title "orders.fact.deliveries.1\norders.fact.orders.1"; color amber; line solid }
+    include sales_channels.customer_api_gateway -> communication.communication_svc with { title "POST notifications:mass-patch\nPOST notifications:search"; color sky; line solid }
+    include units.admin_auth -> kafka with { title "admin-auth.fact.deactivated-user.1\nadmin-auth.fact.generated-password-token.1\nadmin-auth.fact.users.1"; color amber; line solid }
+    include units.bu -> kafka with { title "units.fact.b2b-registration-applications.1"; color amber; line solid }
+  }
+  view domain_units of units {
+    title "Units: контейнеры и потоки"
+    description "Снимок 1.3 от 2026-12-29. Один сервис — один элемент; стек в technology. HTTP и Kafka подтверждены кодом, контекстные и хранилищные связи — курируемые. Методы и доказательства — в docs/units.md."
+    group "Домен Units" {
+      include units.*
+    }
+    include backoffice.admin_gui_backend, backoffice.seller_gui_backend, catalog.offers, communication.communication_svc, customers.customer_auth, files.files_cache, kafka, logistic.logistic_svc, sales_channels.customer_api_gateway
+    exclude * -> *
+    include backoffice.admin_gui_backend -> units.action_audit with { title "7 методов, список по клику\naudit: 7"; color sky; line solid }
+    include backoffice.admin_gui_backend -> units.admin_auth with { title "17 методов, список по клику\nusers: 9, roles: 5, oauth: 2, enums: 1"; color sky; line solid }
+    include backoffice.admin_gui_backend -> units.bu with { title "34 метода, список по клику\nb2b-clients: 17, stores: 13, sellers: 4"; color sky; line solid }
+    include backoffice.admin_gui_backend -> units.seller_auth with { title "8 методов, список по клику\nusers: 6, roles: 2"; color sky; line solid }
+    include backoffice.seller_gui_backend -> units.bu with { title "15 методов, список по клику\nstores: 13, sellers: 2"; color sky; line solid }
+    include backoffice.seller_gui_backend -> units.seller_auth with { title "7 методов, список по клику\nusers: 5, oauth: 2"; color sky; line solid }
+    include catalog.offers -> units.bu with { title "POST stores:search"; color sky; line solid }
+    include communication.communication_svc -> units.admin_auth with { title "GET users/{id}\nPOST users:search"; color sky; line solid }
+    include communication.communication_svc -> units.bu with { title "POST b2b-clients/b2b-registration-applications:search\nPOST seller-users/operators:search"; color sky; line solid }
+    include customers.customer_auth -> units.bu with { title "POST b2b-clients:search"; color sky; line solid }
+    include kafka -> catalog.offers with { title "units.fact.stores.1"; color amber; line solid }
+    include kafka -> communication.communication_svc with { title "4 топика, список по клику\nadmin-auth: 3, units: 1"; color amber; line solid }
+    include kafka -> customers.customer_auth with { title "units.fact.b2b-registration-applications.1"; color amber; line solid }
+    include kafka -> units.action_audit with { title "action-audit.fact.events.1"; color amber; line solid }
+    include logistic.logistic_svc -> units.bu with { title "GET sellers/{id}\nGET stores/{id}"; color sky; line solid }
+    include sales_channels.customer_api_gateway -> units.bu with { title "DELETE b2b-clients/{id}\nPOST b2b-clients/b2b-client-register\nPOST sellers\nPOST stores:search"; color sky; line solid }
+    include units.action_audit -> units.action_audit_db with { title "Хранение данных"; color sky; line solid }
+    include units.admin_auth -> kafka with { title "admin-auth.fact.deactivated-user.1\nadmin-auth.fact.generated-password-token.1\nadmin-auth.fact.users.1"; color amber; line solid }
+    include units.admin_auth -> units.admin_auth_db with { title "Хранение данных"; color sky; line solid }
+    include units.bu -> files.files_cache with { title "Документы B2B"; color sky; line solid }
+    include units.bu -> kafka with { title "units.fact.b2b-registration-applications.1\nunits.fact.stores.1"; color amber; line solid }
+    include units.bu -> units.admin_auth with { title "POST users\nPOST users/{id}:add-roles"; color sky; line solid }
+    include units.bu -> units.bu_db with { title "Хранение данных"; color sky; line solid }
+    include units.seller_auth -> units.seller_auth_db with { title "Хранение данных"; color sky; line solid }
+  }
+  view domain_files of files {
+    title "Files: контейнеры и потоки"
+    description "Снимок 1.3 от 2026-12-29. Один сервис — один элемент; стек в technology. HTTP и Kafka подтверждены кодом, контекстные и хранилищные связи — курируемые. Методы и доказательства — в docs/files.md."
+    group "Домен Files" {
+      include files.*
+    }
+    include backoffice.admin_gui_backend, catalog.feed, catalog.pim, cms.cms_svc, communication.internal_messenger, customers.customers_svc, logistic.logistic_svc, orders.oms, sales_channels.customer_api_gateway, sales_channels.customer_apps, units.bu
+    exclude * -> *
+    include backoffice.admin_gui_backend -> files.files_cache with { title "Загрузка файлов и защищённые файлы"; color sky; line solid }
+    include catalog.feed -> files.files_cache with { title "Файлы фидов"; color sky; line solid }
+    include catalog.pim -> files.files_cache with { title "Файлы товаров"; color sky; line solid }
+    include cms.cms_svc -> files.files_cache with { title "Изображения контента"; color sky; line solid }
+    include communication.internal_messenger -> files.files_cache with { title "Вложения сообщений"; color sky; line solid }
+    include customers.customers_svc -> files.files_cache with { title "Аватары клиентов"; color sky; line solid }
+    include files.files_cache -> files.image_resizer with { title "Запрос изображения"; color sky; line solid }
+    include files.image_resizer -> files.object_storage with { title "Исходный файл"; color sky; line solid }
+    include logistic.logistic_svc -> files.files_cache with { title "Документы доставки"; color sky; line solid }
+    include orders.oms -> files.files_cache with { title "Файлы заказов и возвратов"; color sky; line solid }
+    include sales_channels.customer_api_gateway -> files.files_cache with { title "Защищённые файлы и QR"; color sky; line solid }
+    include sales_channels.customer_apps -> files.files_cache with { title "Изображения с ресайзом"; color sky; line solid }
+    include units.bu -> files.files_cache with { title "Документы B2B"; color sky; line solid }
+  }
+}

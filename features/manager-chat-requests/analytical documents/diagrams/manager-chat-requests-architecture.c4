@@ -1,0 +1,182 @@
+// Схема решения фичи manager-chat-requests.
+// Статус: согласована
+// Дата статуса: 25.12.2026
+// Основания: BRD v1.1, ADR v1.0.
+//
+// Только участники решения и первое плечо смежных систем.
+// Форма и подпись — тип элемента, цвет — только статус изменения:
+// зелёный — #new, оранжевый — #changed, серый — существующий контекст.
+// Конкретный клиентский интерфейс пользователя не показан: BRD Q13 открыт.
+//
+// Проверка: npx likec4@latest validate .
+
+specification {
+  element actor {
+    notation 'Пользователь или роль'
+    style {
+      shape person
+      color muted
+    }
+  }
+
+  element webapp {
+    notation 'Веб-интерфейс: витрина, админ-панель'
+    style {
+      shape browser
+      color muted
+    }
+  }
+
+  element mobileapp {
+    notation 'Мобильное приложение'
+    style {
+      shape mobile
+      color muted
+    }
+  }
+
+  element service {
+    notation 'Сервис, BFF или контейнер'
+    style {
+      shape component
+      color muted
+    }
+  }
+
+  element database {
+    notation 'База данных'
+    style {
+      shape cylinder
+      color muted
+    }
+  }
+
+  element broker {
+    notation 'Брокер сообщений, очередь'
+    style {
+      shape queue
+      color muted
+    }
+  }
+
+  element filestore {
+    notation 'Файловое хранилище'
+    style {
+      shape cylinder
+      color muted
+    }
+  }
+
+  element external {
+    notation 'Внешняя система'
+    style {
+      shape rectangle
+      color muted
+    }
+  }
+
+  // Статус изменения элемента в решении.
+  tag new {
+    color #16a34a
+  }
+  tag changed {
+    color #d97706
+  }
+
+  // Синяя сплошная стрелка — синхронный HTTP-вызов.
+  relationship http {
+    color sky
+    line solid
+  }
+  // Оранжевая стрелка — событие через Kafka.
+  relationship kafka {
+    color amber
+    line solid
+  }
+  // Серая пунктирная стрелка — работа с БД, файлами, иное использование.
+  relationship uses {
+    color secondary
+    line dotted
+  }
+}
+
+model {
+  customer = actor 'Покупатель' {
+    technology 'Пользователь платформы'
+  }
+  manager = actor 'Менеджер' {
+    technology 'Сотрудник, обрабатывает заявки'
+  }
+
+  adminGui = webapp 'Admin GUI' {
+    #changed
+    technology 'Веб-интерфейс администратора'
+  }
+
+  customerApi = service 'Customer API Gateway' {
+    #changed
+    technology 'Go; BFF покупателя'
+  }
+  adminBackend = service 'Admin GUI Backend' {
+    #changed
+    technology 'PHP Laravel; BFF менеджера'
+  }
+  internalMessenger = service 'Internal Messenger' {
+    #changed
+    technology 'PHP Laravel; владелец заявки'
+  }
+
+  customerAuth = service 'Customer Auth' {
+    technology 'Аутентификация покупателя'
+  }
+  adminAuth = service 'Admin Auth' {
+    technology 'Аутентификация и права сотрудника'
+  }
+  actionAudit = service 'Action Audit' {
+    technology 'Аудит действий сотрудников'
+  }
+
+  messengerDb = database 'БД Internal Messenger' {
+    technology 'PostgreSQL'
+  }
+  objectStorage = filestore 'Объектное хранилище' {
+    technology 'S3-совместимое'
+  }
+  kafka = broker 'Apache Kafka' {
+    technology 'Kafka'
+  }
+
+  customer -[http]-> customerApi 'заявки, сообщения, вложения'
+  customerApi -[http]-> customerAuth 'проверяет
+личность'
+  customerApi -[http]-> internalMessenger 'создаёт, читает, дополняет заявки'
+
+  manager -[http]-> adminGui 'обрабатывает
+заявки'
+  adminGui -[http]-> adminBackend 'заявки,
+сообщения,
+статусы'
+  adminBackend -[http]-> adminAuth 'проверяет
+личность
+и права'
+  adminBackend -[http]-> internalMessenger 'заявки, ответы, статусы, вложения'
+  adminBackend -[http]-> actionAudit 'статус, ответы, вложения'
+
+  internalMessenger -[uses]-> messengerDb 'заявки, сообщения, статус, вложения'
+  internalMessenger -[uses]-> objectStorage 'содержимое
+вложений'
+  internalMessenger -[kafka]-> kafka 'факты: сообщение создано, статус изменён'
+}
+
+views {
+  view index {
+    title 'Схема решения: чат с менеджерами — заявки пользователей'
+    description 'Цвет блока — только статус: зелёный — новое (#new), оранжевый — изменённое (#changed), серый — существующий контекст без изменений. Форма и подпись — тип элемента. Синяя стрелка — HTTP, оранжевая — Kafka, серая пунктирная — работа с хранилищем.'
+    routing ortho
+    include *
+    // Подсветка статуса изменения: цвет блока по тегу.
+    style element.tag = #new { color green }
+    style element.tag = #changed { color amber }
+    autoLayout LeftRight 140 100
+  }
+}

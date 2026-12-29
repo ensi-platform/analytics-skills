@@ -1,0 +1,36 @@
+{
+  "name": "ensi-current",
+  "title": "Ensi — текущая архитектура",
+  "styles": {
+    "theme": {
+      "colors": {
+        "sky": {
+          "elements": {
+            "fill": "#3B86D1",
+            "stroke": "#2B6AA8",
+            "hiContrast": "#FFFFFF",
+            "loContrast": "#E6F0FA"
+          },
+          "relationships": {
+            "line": "#3B86D1",
+            "label": "#FFFFFF",
+            "labelBg": "#3B86D1"
+          }
+        },
+        "amber": {
+          "elements": {
+            "fill": "#E06B2D",
+            "stroke": "#B45420",
+            "hiContrast": "#FFFFFF",
+            "loContrast": "#FDECE1"
+          },
+          "relationships": {
+            "line": "#E06B2D",
+            "label": "#FFFFFF",
+            "labelBg": "#E06B2D"
+          }
+        }
+      }
+    }
+  }
+}

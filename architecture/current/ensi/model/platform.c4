@@ -1,0 +1,261 @@
+// Сгенерировано build_snapshot.py из sources/*.json. Вручную не править.
+// Цвет здесь — тип элемента; статусов new/changed у снимка нет.
+model {
+  buyer = actor "Покупатель" {
+    description "Пользуется сайтом или мобильным приложением"
+  }
+  employee = actor "Сотрудник" {
+    description "Работает в административной панели"
+  }
+  seller = actor "Продавец" {
+    description "Работает в кабинете продавца"
+  }
+  sales_channels = domain "Sales channels" {
+    description "Клиентские приложения и их собственный BFF"
+    customer_apps = frontend "Клиентские приложения" {
+      technology "Сайт и мобильные приложения"
+      description "Интерфейс покупателя: сайт и мобильные приложения. Исходников в репозиториях платформы нет."
+    }
+    customer_api_gateway = service "Customer API Gateway" {
+      technology "Go"
+      description "BFF клиентских приложений"
+    }
+  }
+  backoffice = domain "Backoffice" {
+    description "Интерфейсы сотрудников и продавцов и их BFF"
+    admin_gui_frontend = frontend "Admin GUI" {
+      technology "React, Next.js"
+      description "Административная панель"
+    }
+    seller_gui_frontend = frontend "Seller GUI" {
+      technology "React, Next.js"
+      description "Кабинет продавца"
+    }
+    admin_gui_backend = service "Admin GUI Backend" {
+      technology "PHP Laravel"
+      description "BFF административной панели"
+    }
+    seller_gui_backend = service "Seller GUI Backend" {
+      technology "PHP Laravel"
+      description "BFF кабинета продавца"
+    }
+  }
+  catalog = domain "Catalog" {
+    description "Товарный контент, предложения, поиск и фиды"
+    pim = service "PIM" {
+      technology "Go"
+      description "Карточки, категории, атрибуты, бренды, модерация и массовые операции"
+    }
+    offers = service "Offers" {
+      technology "PHP Laravel"
+      description "Торговые предложения: остатки, цены, импорт"
+    }
+    catalog_cache = service "Catalog Cache" {
+      technology "Go"
+      description "Агрегированные данные каталога и индекс для поиска"
+    }
+    feed = service "Feed" {
+      technology "PHP Laravel"
+      description "Товарные фиды сторонним площадкам и синхронизация с Ensi Cloud"
+    }
+    pim_db = datastore "PIM DB" {
+      technology "PostgreSQL"
+      description "База catalog_pim. Владение: database/migrations, .env.example:18,21."
+    }
+    offers_db = datastore "Offers DB" {
+      technology "PostgreSQL"
+      description "База catalog_offers. Владение: database/migrations, .env.example:15,18."
+    }
+    catalog_cache_db = datastore "Catalog Cache DB" {
+      technology "PostgreSQL"
+      description "База catalog_catalog_cache. Владение: database/migrations, .env.example:21,24."
+    }
+    catalog_cache_index = datastore "Индекс Catalog Cache" {
+      technology "Elasticsearch"
+      description "Индекс поиска; config/elastic.go, config/elastic.php"
+    }
+    feed_db = datastore "Feed DB" {
+      technology "PostgreSQL"
+      description "База catalog_feed. Владение: database/migrations, .env.example:17,20."
+    }
+  }
+  orders = domain "Orders" {
+    description "Корзины, заказы и их оплата"
+    oms = service "OMS" {
+      technology "Go"
+      description "Заказы и оплаты, включая платёжные шлюзы; статусы, возвраты, отгрузки"
+    }
+    baskets = service "Baskets" {
+      technology "PHP Laravel"
+      description "Корзины покупателей"
+    }
+    oms_db = datastore "OMS DB" {
+      technology "PostgreSQL"
+      description "База orders_oms. Владение: database/migrations, .env.example:46,49."
+    }
+    baskets_db = datastore "Baskets DB" {
+      technology "PostgreSQL"
+      description "База orders_baskets. Владение: database/migrations, .env.example:15,18."
+    }
+  }
+  logistic = domain "Logistic" {
+    description "Доставка заказов"
+    logistic_svc = service "Logistic" {
+      technology "PHP Laravel"
+      description "Расчёт и условия доставки, службы доставки, геоданные"
+    }
+    logistic_svc_db = datastore "Logistic DB" {
+      technology "PostgreSQL"
+      description "База logistic_logistic. Владение: database/migrations, .env.example:15,18."
+    }
+  }
+  customers = domain "Customers" {
+    description "Покупатели и их контекст"
+    customers_svc = service "Customers" {
+      technology "PHP Laravel"
+      description "Покупательские данные и контекст"
+    }
+    customer_auth = service "Customer Auth" {
+      technology "PHP Laravel"
+      description "Регистрация и авторизация покупателей"
+    }
+    crm = service "CRM" {
+      technology "PHP Laravel"
+      description "Взаимодействие с покупателями и их действия"
+    }
+    customers_svc_db = datastore "Customers DB" {
+      technology "PostgreSQL"
+      description "База customers_customers. Владение: database/migrations, .env.example:15,18."
+    }
+    customer_auth_db = datastore "Customer Auth DB" {
+      technology "PostgreSQL"
+      description "База customers_customer_auth. Владение: database/migrations, .env.example:16,19."
+    }
+    crm_db = datastore "CRM DB" {
+      technology "PostgreSQL"
+      description "База customers_crm. Владение: database/migrations, .env.example:15,18."
+    }
+  }
+  cms = domain "CMS" {
+    description "Нетоварный контент"
+    cms_svc = service "CMS" {
+      technology "Go"
+      description "Страницы, баннеры, меню, шильдики, SEO-шаблоны"
+    }
+    cms_svc_db = datastore "CMS DB" {
+      technology "PostgreSQL"
+      description "База cms_cms. Владение: database/migrations, .env.example:18,21."
+    }
+  }
+  marketing = domain "Marketing" {
+    description "Маркетинговые активности"
+    marketing_svc = service "Marketing" {
+      technology "PHP Laravel"
+      description "Акции, скидки, промокоды"
+    }
+    marketing_svc_db = datastore "Marketing DB" {
+      technology "PostgreSQL"
+      description "База marketing_marketing. Владение: database/migrations, .env.example:15,18."
+    }
+  }
+  reviews = domain "Reviews" {
+    description "Отзывы о товарах и продавцах"
+    reviews_svc = service "Reviews" {
+      technology "PHP Laravel"
+      description "Хранение и управление отзывами"
+    }
+    reviews_svc_db = datastore "Reviews DB" {
+      technology "PostgreSQL"
+      description "База reviews_reviews. Владение: database/migrations, .env.example:18,21."
+    }
+  }
+  communication = domain "Communication" {
+    description "Коммуникации с пользователями"
+    communication_svc = service "Communication Manager" {
+      technology "PHP Laravel"
+      description "Уведомления по событиям платформы"
+    }
+    internal_messenger = service "Internal Messenger" {
+      technology "PHP Laravel"
+      description "Внутренний мессенджер"
+    }
+    communication_svc_db = datastore "Communication Manager DB" {
+      technology "PostgreSQL"
+      description "База communication_communication_manager. Владение: database/migrations, .env.example:15,18."
+    }
+    internal_messenger_db = datastore "Internal Messenger DB" {
+      technology "PostgreSQL"
+      description "База communication_internal_messenger. Владение: database/migrations, .env.example:15,18."
+    }
+  }
+  units = domain "Units" {
+    description "Магазины, склады, сотрудники и продавцы"
+    bu = service "Business Units" {
+      technology "PHP Laravel"
+      description "Магазины, склады, продавцы, операторы"
+    }
+    admin_auth = service "Admin Auth" {
+      technology "PHP Laravel"
+      description "Авторизация сотрудников, роли и права"
+    }
+    seller_auth = service "Seller Auth" {
+      technology "PHP Laravel"
+      description "Регистрация и авторизация продавцов, роли и права"
+    }
+    action_audit = service "Action Audit" {
+      technology "PHP Laravel"
+      description "Журнал действий пользователей"
+    }
+    bu_db = datastore "Business Units DB" {
+      technology "PostgreSQL"
+      description "База units_bu. Владение: database/migrations, .env.example:15,18."
+    }
+    admin_auth_db = datastore "Admin Auth DB" {
+      technology "PostgreSQL"
+      description "База units_admin_auth. Владение: database/migrations, .env.example:15,18."
+    }
+    seller_auth_db = datastore "Seller Auth DB" {
+      technology "PostgreSQL"
+      description "База units_seller_auth. Владение: database/migrations, .env.example:15,18."
+    }
+    action_audit_db = datastore "Action Audit DB" {
+      technology "PostgreSQL"
+      description "База units_action_audit. Владение: database/migrations, .env.example:16,19."
+    }
+  }
+  files = domain "Files" {
+    description "Хранение файлов и выдача изображений с ресайзом"
+    files_cache = infra_part "Кэш ресайза" {
+      technology "nginx"
+      description "Кэширует изображения после ресайза"
+    }
+    image_resizer = infra_part "Ресайз изображений" {
+      technology "imgproxy"
+      description "Меняет размер изображений на лету"
+    }
+    object_storage = infra_part "Объектное хранилище" {
+      technology "S3-совместимое"
+      description "Хранит файлы платформы"
+    }
+  }
+  kafka = infra_part "Apache Kafka" {
+    technology "Kafka"
+    description "Шина событий платформы"
+    style { shape queue }
+  }
+  payment_gateway = external "Внешний платёжный шлюз" {
+    description "Sber, Tinkoff и другие"
+  }
+  delivery_services = external "Службы доставки" {
+    description "СДЭК, 5Post, Boxberry и другие"
+  }
+  ensi_cloud = external "Ensi Cloud" {
+    description "Облачная платформа Ensi"
+  }
+  mail_server = external "Почтовый сервер" {
+    description "Отправка электронной почты"
+  }
+  marketplaces = external "Сторонние площадки" {
+    description "Внешние площадки, куда публикуются фиды"
+  }
+}

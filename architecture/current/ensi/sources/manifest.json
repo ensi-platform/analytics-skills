@@ -1,0 +1,363 @@
+{
+  "schema": 1,
+  "project": "ensi",
+  "artifact": "current-architecture",
+  "version": "1.3",
+  "observed_at": "2026-12-29",
+  "status": "актуален для зафиксированных ревизий",
+  "likec4": "1.62.0",
+  "scope": {
+    "birdview": true,
+    "domain_views": 12,
+    "domains": 12,
+    "services": 22,
+    "http_calls": 523,
+    "datastores": 20,
+    "kafka_topics": 39,
+    "included": [
+      "Текущая архитектура Ensi по коду: домены, сервисы (один элемент на сервис), БД, подтверждённые HTTP-вызовы и Kafka-топики.",
+      "Курируемые контекстные связи из ARCHITECTURE.md и PROJECT-MAP.md: пользователи, UI → BFF, внешние системы, Files."
+    ],
+    "excluded": [
+      "Runtime, реальный трафик, деплой и мониторинг.",
+      "Фоновые задания и очереди вне Kafka, кэши, DNS, внешние SaaS."
+    ]
+  },
+  "sources": [
+    {
+      "repo": "admin-gui/admin-gui-backend",
+      "sha": "c2f599e70492059038db53597c64a419c8ee8673",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Использован как источник кода для снимка"
+    },
+    {
+      "repo": "admin-gui/admin-gui-frontend",
+      "sha": "2348b925b3dd14034a21eb60dfe30477718481b1",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Входит в перечень репозиториев Ensi; проверить статус"
+    },
+    {
+      "repo": "admin-gui/admin-gui-frontend-1.1",
+      "sha": "9325d159bf9beacf78dbb37dc05bf91a34aa2a62",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Входит в перечень репозиториев Ensi; проверить статус"
+    },
+    {
+      "repo": "admin-gui/admin-gui-frontend-v2",
+      "sha": "d5afb511e143342564276dc56d153ecb79fde08d",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Входит в перечень репозиториев Ensi; проверить статус"
+    },
+    {
+      "repo": "catalog/catalog-cache",
+      "sha": "02f5d17f4774e80d02e931896c3aa59850517c5f",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Входит в перечень репозиториев Ensi; проверить статус"
+    },
+    {
+      "repo": "catalog/catalog-cache-go",
+      "sha": "4ca4659bcdd0a4cf22e51d1414e71eaeb5a0e879",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Использован как источник кода для снимка"
+    },
+    {
+      "repo": "catalog/feed",
+      "sha": "8b2e50ad2772591c55af7f6e4cc482df8d52a6e8",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Использован как источник кода для снимка"
+    },
+    {
+      "repo": "catalog/offers",
+      "sha": "de4b623ca71895495cab8cfe93b40809352c4b24",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Использован как источник кода для снимка"
+    },
+    {
+      "repo": "catalog/pim",
+      "sha": "d7ad4ba10c6334824ce3af332232292d0979a88e",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Входит в перечень репозиториев Ensi; проверить статус"
+    },
+    {
+      "repo": "catalog/pim-go",
+      "sha": "fde5af92d10dd6394935cd964541ed1a084a664e",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Использован как источник кода для снимка"
+    },
+    {
+      "repo": "cms/cms",
+      "sha": "79ad32c366c28ac29613098c9a8798ce625fe13c",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Входит в перечень репозиториев Ensi; проверить статус"
+    },
+    {
+      "repo": "cms/cms-go",
+      "sha": "bad513be7a75643ccc3334d7baafe0ea14a3a490",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Использован как источник кода для снимка"
+    },
+    {
+      "repo": "communication/communication",
+      "sha": "3de830ce8668b49dc374b35794cefeff64b14bc3",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Использован как источник кода для снимка"
+    },
+    {
+      "repo": "communication/internal-messenger",
+      "sha": "09eb226d6783a32490d7cd4b31058f32b70b3c1d",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Использован как источник кода для снимка"
+    },
+    {
+      "repo": "customer-gui/customer-api-gateway",
+      "sha": "6a13eb52ca78e9b9e50a35e9dea22c733d132ffc",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Входит в перечень репозиториев Ensi; проверить статус"
+    },
+    {
+      "repo": "customer-gui/customer-api-gateway-go",
+      "sha": "d7319424e63d57740ddb8568ae39556dcbf4d66c",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Использован как источник кода для снимка"
+    },
+    {
+      "repo": "customers/crm",
+      "sha": "c5d23afe3709c6456e1cbd67fe6ac3b3a7889b7a",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Использован как источник кода для снимка"
+    },
+    {
+      "repo": "customers/customer-auth",
+      "sha": "cc3d459217c67de54d475257b021211ae1954e4d",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Использован как источник кода для снимка"
+    },
+    {
+      "repo": "customers/customers",
+      "sha": "98064aef76af9cd5f43403c75e3f8ff315ae3f6e",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Использован как источник кода для снимка"
+    },
+    {
+      "repo": "devops/k8s-example",
+      "sha": "f27f293c98187adab1f66a491dc52e90fa4dc636",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Входит в перечень репозиториев Ensi; проверить статус"
+    },
+    {
+      "repo": "logistic/geo",
+      "sha": "67cf3756ae381568d5134a9c6c024a2fadfc83d1",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Входит в перечень репозиториев Ensi; проверить статус"
+    },
+    {
+      "repo": "logistic/geo-go",
+      "sha": "d5c459412912628d39668b19dfabf15e111c2cf3",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Входит в перечень репозиториев Ensi; проверить статус"
+    },
+    {
+      "repo": "logistic/logistic",
+      "sha": "273523606be516aec71982640feec78555772d07",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Использован как источник кода для снимка"
+    },
+    {
+      "repo": "marketing/marketing",
+      "sha": "eec680572aa011f52f85c99d8f131a82af6e1b10",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Использован как источник кода для снимка"
+    },
+    {
+      "repo": "orders/baskets",
+      "sha": "bb4b098041f9454a926b575411eac2f30e01e68c",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Использован как источник кода для снимка"
+    },
+    {
+      "repo": "orders/oms",
+      "sha": "8bfbef07fe19c53296501fae82b9f587da2cb6a1",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Входит в перечень репозиториев Ensi; проверить статус"
+    },
+    {
+      "repo": "orders/oms-go",
+      "sha": "54d8cee8ba57c200c32bdfac982637b5e7ed9c7e",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Использован как источник кода для снимка"
+    },
+    {
+      "repo": "orders/packing",
+      "sha": "eefaafcc37b3587fddf04dd42f3289372f6711be",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Входит в перечень репозиториев Ensi; проверить статус"
+    },
+    {
+      "repo": "orders/packing-go",
+      "sha": "154c9cf99ccdc396abe362fbc1c4a7f2e5f3fff0",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Входит в перечень репозиториев Ensi; проверить статус"
+    },
+    {
+      "repo": "reviews/reviews",
+      "sha": "4b7d0530f082fd4c1d83c2fb92911b6b58a4d84f",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Использован как источник кода для снимка"
+    },
+    {
+      "repo": "seller-gui/seller-gui-backend",
+      "sha": "a5481141d7a498ef073116ff0e12eefd0ead12d9",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Использован как источник кода для снимка"
+    },
+    {
+      "repo": "seller-gui/seller-gui-frontend",
+      "sha": "78fd4f40770ab3f5f1d17c511322de182b9f03aa",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Входит в перечень репозиториев Ensi; проверить статус"
+    },
+    {
+      "repo": "seller-gui/seller-gui-frontend-1.1",
+      "sha": "7630daef44680afb3d8c98a06ca8faed3bea392d",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Входит в перечень репозиториев Ensi; проверить статус"
+    },
+    {
+      "repo": "units/action-audit",
+      "sha": "9d61e1f0a3921447dc35728751a1d994faa3cb4a",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Использован как источник кода для снимка"
+    },
+    {
+      "repo": "units/admin-auth",
+      "sha": "9b3a20b3792166c1420222953e9684e2cc52289d",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Использован как источник кода для снимка"
+    },
+    {
+      "repo": "units/bu",
+      "sha": "02244575cc626116c4fd87107f9bb0e732760eb7",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Использован как источник кода для снимка"
+    },
+    {
+      "repo": "units/seller-auth",
+      "sha": "26eb3651a578cec17dd57d5df1082eb774b4b9f9",
+      "dirty": false,
+      "observed_at": "2026-12-29",
+      "note": "Использован как источник кода для снимка"
+    }
+  ],
+  "tools": [
+    {
+      "name": "extract_facts.py",
+      "path": ".agents/skills/ensi-current-architecture/scripts/extract_facts.py",
+      "version": "1.3",
+      "sha256": "25fe7fd79aef8c5bce44a6eb056ddbcb2116436b49eb840c0fa5d1df58c97940",
+      "args": [],
+      "outputs": [
+        {
+          "path": "sources/facts.json",
+          "sha256": "1ab8561a45a7cbfcb5faf89ca6438a7cbbc6ff14562a68fb8a1e4712beb855a0"
+        }
+      ]
+    },
+    {
+      "name": "extract_http.py",
+      "path": ".agents/skills/ensi-current-architecture/scripts/extract_http.py",
+      "version": "1.3",
+      "sha256": "0aa75e55c238b392449d5235e513633091ecad5a35bd36712e65c6a8a857fb0e",
+      "args": [],
+      "outputs": [
+        {
+          "path": "sources/flows.json",
+          "sha256": "8492c89e7ce472220eff75d8528a814847fd7ee841b7e8f058dc6d246dc481f0"
+        }
+      ]
+    },
+    {
+      "name": "extract_kafka.py",
+      "path": ".agents/skills/ensi-current-architecture/scripts/extract_kafka.py",
+      "version": "1.3",
+      "sha256": "f546a5e7fca63432f979466e6d146525ddf8e6866df3451c8a3233d749de96ef",
+      "args": [],
+      "outputs": [
+        {
+          "path": "sources/kafka-verification.json",
+          "sha256": "90b73ccffa1925691aa742f29112809914b5f97929837e984600c307c1564c41"
+        }
+      ]
+    },
+    {
+      "name": "build_snapshot.py",
+      "path": ".agents/skills/ensi-current-architecture/scripts/build_snapshot.py",
+      "version": "1.3",
+      "sha256": "6934c1193b082902668d178790501b1f11b68d36366c5e17a6dfa28c5c5d2a6c",
+      "args": [],
+      "outputs": [
+        {
+          "path": "model/platform.c4",
+          "sha256": "a13730471adbd2ca4155cf046a7cb9c9431a7e7f71a1d824b5cb5d9ed5f6b215"
+        },
+        {
+          "path": "model/generated/flows.c4",
+          "sha256": "c3db037379a847f8c20aa22a211556f5b09965d76855ab5263d0956ee40c9a4d"
+        },
+        {
+          "path": "views/birdview.c4",
+          "sha256": "f808e5b6103738fc49ce68c53f874221367eb98645ca2f5edf6776d679f7fd91"
+        },
+        {
+          "path": "views/generated/domains.c4",
+          "sha256": "c954c6bd35c150d59290d0cd3082022f349ec583ac6e510084add2d26bc82776"
+        }
+      ]
+    }
+  ],
+  "commands": [
+    "из корня analytics-skills: python3 .agents/skills/ensi-current-architecture/scripts/extract_facts.py ../ensi-repos architecture/current/ensi/sources",
+    "из корня analytics-skills: python3 .agents/skills/ensi-current-architecture/scripts/extract_http.py ../ensi-repos architecture/current/ensi/sources/facts.json architecture/current/ensi/sources/flows.json",
+    "из корня analytics-skills: python3 .agents/skills/ensi-current-architecture/scripts/extract_kafka.py ../ensi-repos architecture/current/ensi/sources/facts.json architecture/current/ensi/sources/kafka-verification.json",
+    "из корня analytics-skills: python3 .agents/skills/ensi-current-architecture/scripts/build_snapshot.py",
+    "из корня likec4: python3 tools/layout_view.py ../.cache/analytics-skills/architecture/current/ensi all 4",
+    "из папки снимка: npx --offline likec4@1.62.0 validate .",
+    "из папки снимка: npx --offline likec4@1.62.0 export png . --flat --seq --timeout 60 --max-attempts 3 -o exports"
+  ],
+  "notes": "PIM фактически имеет Go-реализацию (pim-go) и PHP-реализацию; в PROJECT-MAP PIM назван PHP при пустом Go-репозитории. В снимке один элемент на логический сервис: для pim, catalog-cache, oms, cms и customer-api-gateway выбран Go-репозиторий из facts.json, стек указан в technology. Признаков deprecated PHP-реализаций в README/коде не найдено. API-контракты не являются отдельными контейнерами. Контекстные связи помечены основанием и не считаются подтверждёнными HTTP-вызовами; исключения описаны в sources/coverage.md."
+}
