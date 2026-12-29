@@ -1,5 +1,5 @@
 ---
-description: Валидатор BRD, ADR и FR — проверяет по чек-листу и ведёт validation.md.
+description: Валидатор BRD, ADR и FR — проверяет по чек-листу, при наличии — архитектурную схему решения, и ведёт validation.md.
 mode: all
 ---
 

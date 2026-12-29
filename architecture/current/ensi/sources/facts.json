@@ -1,0 +1,504 @@
+{
+ "services": {
+  "pim": {
+   "domain": "catalog",
+   "repo": "catalog/pim-go",
+   "stack": "go",
+   "fallback": false
+  },
+  "offers": {
+   "domain": "catalog",
+   "repo": "catalog/offers",
+   "stack": "php",
+   "fallback": false
+  },
+  "catalog-cache": {
+   "domain": "catalog",
+   "repo": "catalog/catalog-cache-go",
+   "stack": "go",
+   "fallback": false
+  },
+  "feed": {
+   "domain": "catalog",
+   "repo": "catalog/feed",
+   "stack": "php",
+   "fallback": false
+  },
+  "oms": {
+   "domain": "orders",
+   "repo": "orders/oms-go",
+   "stack": "go",
+   "fallback": false
+  },
+  "baskets": {
+   "domain": "orders",
+   "repo": "orders/baskets",
+   "stack": "php",
+   "fallback": false
+  },
+  "logistic": {
+   "domain": "logistic",
+   "repo": "logistic/logistic",
+   "stack": "php",
+   "fallback": false
+  },
+  "customers": {
+   "domain": "customers",
+   "repo": "customers/customers",
+   "stack": "php",
+   "fallback": false
+  },
+  "customer-auth": {
+   "domain": "customers",
+   "repo": "customers/customer-auth",
+   "stack": "php",
+   "fallback": false
+  },
+  "crm": {
+   "domain": "customers",
+   "repo": "customers/crm",
+   "stack": "php",
+   "fallback": false
+  },
+  "cms": {
+   "domain": "cms",
+   "repo": "cms/cms-go",
+   "stack": "go",
+   "fallback": false
+  },
+  "marketing": {
+   "domain": "marketing",
+   "repo": "marketing/marketing",
+   "stack": "php",
+   "fallback": false
+  },
+  "reviews": {
+   "domain": "reviews",
+   "repo": "reviews/reviews",
+   "stack": "php",
+   "fallback": false
+  },
+  "communication": {
+   "domain": "communication",
+   "repo": "communication/communication",
+   "stack": "php",
+   "fallback": false
+  },
+  "internal-messenger": {
+   "domain": "communication",
+   "repo": "communication/internal-messenger",
+   "stack": "php",
+   "fallback": false
+  },
+  "bu": {
+   "domain": "units",
+   "repo": "units/bu",
+   "stack": "php",
+   "fallback": false
+  },
+  "admin-auth": {
+   "domain": "units",
+   "repo": "units/admin-auth",
+   "stack": "php",
+   "fallback": false
+  },
+  "seller-auth": {
+   "domain": "units",
+   "repo": "units/seller-auth",
+   "stack": "php",
+   "fallback": false
+  },
+  "action-audit": {
+   "domain": "units",
+   "repo": "units/action-audit",
+   "stack": "php",
+   "fallback": false
+  },
+  "customer-api-gateway": {
+   "domain": "sales_channels",
+   "repo": "customer-gui/customer-api-gateway-go",
+   "stack": "go",
+   "fallback": false
+  },
+  "admin-gui-backend": {
+   "domain": "backoffice",
+   "repo": "admin-gui/admin-gui-backend",
+   "stack": "php",
+   "fallback": false
+  },
+  "seller-gui-backend": {
+   "domain": "backoffice",
+   "repo": "seller-gui/seller-gui-backend",
+   "stack": "php",
+   "fallback": false
+  }
+ },
+ "kafka": [
+  {
+   "topic": "action-audit.fact.events.1",
+   "publishers": [
+    "admin-gui-backend"
+   ],
+   "consumers": [
+    "action-audit"
+   ]
+  },
+  {
+   "topic": "admin-auth.fact.deactivated-user.1",
+   "publishers": [
+    "admin-auth"
+   ],
+   "consumers": [
+    "communication"
+   ]
+  },
+  {
+   "topic": "admin-auth.fact.generated-password-token.1",
+   "publishers": [
+    "admin-auth"
+   ],
+   "consumers": [
+    "communication"
+   ]
+  },
+  {
+   "topic": "admin-auth.fact.users.1",
+   "publishers": [
+    "admin-auth"
+   ],
+   "consumers": [
+    "communication"
+   ]
+  },
+  {
+   "topic": "catalog.fact.actual-category-properties.1",
+   "publishers": [
+    "pim"
+   ],
+   "consumers": [
+    "catalog-cache",
+    "feed"
+   ]
+  },
+  {
+   "topic": "catalog.fact.brands.1",
+   "publishers": [
+    "pim"
+   ],
+   "consumers": [
+    "catalog-cache",
+    "feed"
+   ]
+  },
+  {
+   "topic": "catalog.fact.categories.1",
+   "publishers": [
+    "pim"
+   ],
+   "consumers": [
+    "catalog-cache",
+    "feed"
+   ]
+  },
+  {
+   "topic": "catalog.fact.category-product-links.1",
+   "publishers": [
+    "pim"
+   ],
+   "consumers": [
+    "catalog-cache",
+    "feed"
+   ]
+  },
+  {
+   "topic": "catalog.fact.customer-updated.1",
+   "publishers": [
+    "customers"
+   ],
+   "consumers": []
+  },
+  {
+   "topic": "catalog.fact.offers.1",
+   "publishers": [
+    "offers"
+   ],
+   "consumers": [
+    "catalog-cache",
+    "feed"
+   ]
+  },
+  {
+   "topic": "catalog.fact.product-group-products.1",
+   "publishers": [
+    "pim"
+   ],
+   "consumers": [
+    "catalog-cache",
+    "feed"
+   ]
+  },
+  {
+   "topic": "catalog.fact.product-groups.1",
+   "publishers": [
+    "pim"
+   ],
+   "consumers": [
+    "catalog-cache",
+    "feed"
+   ]
+  },
+  {
+   "topic": "catalog.fact.products.1",
+   "publishers": [
+    "pim"
+   ],
+   "consumers": [
+    "crm"
+   ]
+  },
+  {
+   "topic": "catalog.fact.properties.1",
+   "publishers": [
+    "pim"
+   ],
+   "consumers": [
+    "catalog-cache",
+    "feed"
+   ]
+  },
+  {
+   "topic": "catalog.fact.property-directory-values.1",
+   "publishers": [
+    "pim"
+   ],
+   "consumers": [
+    "catalog-cache",
+    "feed"
+   ]
+  },
+  {
+   "topic": "catalog.fact.published-images.1",
+   "publishers": [
+    "pim"
+   ],
+   "consumers": [
+    "catalog-cache"
+   ]
+  },
+  {
+   "topic": "catalog.fact.published-products.1",
+   "publishers": [
+    "pim"
+   ],
+   "consumers": [
+    "catalog-cache",
+    "feed",
+    "offers"
+   ]
+  },
+  {
+   "topic": "catalog.fact.published-property-values.1",
+   "publishers": [
+    "pim"
+   ],
+   "consumers": [
+    "catalog-cache",
+    "feed"
+   ]
+  },
+  {
+   "topic": "catalog.fact.stocks.1",
+   "publishers": [
+    "offers"
+   ],
+   "consumers": [
+    "feed"
+   ]
+  },
+  {
+   "topic": "cms.fact.nameplate-product-links.1",
+   "publishers": [
+    "cms"
+   ],
+   "consumers": [
+    "catalog-cache"
+   ]
+  },
+  {
+   "topic": "cms.fact.nameplates.1",
+   "publishers": [
+    "cms"
+   ],
+   "consumers": [
+    "catalog-cache"
+   ]
+  },
+  {
+   "topic": "communication.fact.create-message.1",
+   "publishers": [
+    "communication"
+   ],
+   "consumers": [
+    "internal-messenger"
+   ]
+  },
+  {
+   "topic": "customer-auth.command.send-confirmation-code.1",
+   "publishers": [
+    "customer-auth"
+   ],
+   "consumers": [
+    "communication"
+   ]
+  },
+  {
+   "topic": "customer-auth.fact.generated-password-token.1",
+   "publishers": [
+    "customer-auth"
+   ],
+   "consumers": [
+    "communication"
+   ]
+  },
+  {
+   "topic": "customer-auth.fact.password-reset-first.1",
+   "publishers": [
+    "customer-auth"
+   ],
+   "consumers": []
+  },
+  {
+   "topic": "customer-auth.fact.password-reset-second.1",
+   "publishers": [
+    "customer-auth"
+   ],
+   "consumers": []
+  },
+  {
+   "topic": "customer-auth.fact.password-reset-success.1",
+   "publishers": [],
+   "consumers": [
+    "communication"
+   ]
+  },
+  {
+   "topic": "customer-auth.fact.password-reset.1",
+   "publishers": [],
+   "consumers": [
+    "communication"
+   ]
+  },
+  {
+   "topic": "customer-auth.fact.user-updated.1",
+   "publishers": [
+    "customer-auth"
+   ],
+   "consumers": [
+    "communication"
+   ]
+  },
+  {
+   "topic": "customers.fact.changes-email.1",
+   "publishers": [
+    "customers"
+   ],
+   "consumers": [
+    "communication"
+   ]
+  },
+  {
+   "topic": "customers.fact.changes-phone.1",
+   "publishers": [
+    "customers"
+   ],
+   "consumers": [
+    "customer-auth"
+   ]
+  },
+  {
+   "topic": "customers.fact.customer-updated.1",
+   "publishers": [],
+   "consumers": [
+    "communication"
+   ]
+  },
+  {
+   "topic": "logistic.fact.delivery-orders.1",
+   "publishers": [
+    "logistic"
+   ],
+   "consumers": [
+    "oms"
+   ]
+  },
+  {
+   "topic": "marketing.command.discount-catalog-calculate.1",
+   "publishers": [
+    "marketing"
+   ],
+   "consumers": [
+    "catalog-cache",
+    "feed"
+   ]
+  },
+  {
+   "topic": "orders.fact.deliveries.1",
+   "publishers": [
+    "oms"
+   ],
+   "consumers": [
+    "communication",
+    "logistic"
+   ]
+  },
+  {
+   "topic": "orders.fact.orders.1",
+   "publishers": [
+    "oms"
+   ],
+   "consumers": [
+    "baskets",
+    "communication",
+    "crm",
+    "marketing"
+   ]
+  },
+  {
+   "topic": "units.fact.b2b-registration-applications.1",
+   "publishers": [
+    "bu"
+   ],
+   "consumers": [
+    "communication",
+    "customer-auth"
+   ]
+  },
+  {
+   "topic": "units.fact.store-pickup-times.1",
+   "publishers": [],
+   "consumers": [
+    "logistic"
+   ]
+  },
+  {
+   "topic": "units.fact.stores.1",
+   "publishers": [
+    "bu"
+   ],
+   "consumers": [
+    "offers"
+   ]
+  }
+ ],
+ "topics_without_consumer": [
+  "catalog.fact.customer-updated.1",
+  "customer-auth.fact.password-reset-first.1",
+  "customer-auth.fact.password-reset-second.1"
+ ],
+ "topics_without_publisher": [
+  "customer-auth.fact.password-reset-success.1",
+  "customer-auth.fact.password-reset.1",
+  "customers.fact.customer-updated.1",
+  "units.fact.store-pickup-times.1"
+ ]
+}

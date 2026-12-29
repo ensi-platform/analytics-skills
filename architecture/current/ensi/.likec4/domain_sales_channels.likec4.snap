@@ -1,0 +1,1955 @@
+{
+  "_type": "element",
+  "tags": null,
+  "links": null,
+  "viewOf": "sales_channels",
+  "_stage": "layouted",
+  "sourcePath": "views/generated/domains.c4",
+  "description": {
+    "txt": "Снимок 1.3 от 2026-12-29. Один сервис — один элемент; стек в technology. HTTP и Kafka подтверждены кодом, контекстные и хранилищные связи — курируемые. Методы и доказательства — в docs/sales_channels.md."
+  },
+  "title": "Sales channels: контейнеры и потоки",
+  "id": "domain_sales_channels",
+  "autoLayout": {
+    "direction": "TB"
+  },
+  "hash": "iYzqYxNpuOmDRwhkEo2Zi-N1nfbkAaHo-WkvcvdSYEw",
+  "bounds": {
+    "x": -1560,
+    "y": -40,
+    "width": 5480,
+    "height": 3070
+  },
+  "nodes": [
+    {
+      "id": "buyer",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [],
+      "outEdges": [
+        "dhhigj"
+      ],
+      "title": "Покупатель",
+      "modelRef": "buyer",
+      "shape": "person",
+      "color": "platform_external",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Пользуется сайтом или мобильным приложением"
+      },
+      "tags": [],
+      "kind": "actor",
+      "x": 1020,
+      "y": 0,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": -13,
+        "y": 51,
+        "width": 346,
+        "height": 47
+      }
+    },
+    {
+      "id": "@gr1",
+      "parent": null,
+      "kind": "@group",
+      "title": "Домен Sales channels",
+      "color": "primary",
+      "shape": "rectangle",
+      "children": [
+        "sales_channels.customer_apps",
+        "sales_channels.customer_api_gateway"
+      ],
+      "inEdges": [
+        "dhhigj"
+      ],
+      "outEdges": [
+        "mbtc4a",
+        "1y5700h",
+        "1qwifse",
+        "7x3r1s",
+        "1c9oncg",
+        "tcwy1u",
+        "1f2xfn1",
+        "1fw1u40",
+        "myl7ru",
+        "z594og",
+        "dlm8nh",
+        "1r3ey1x",
+        "19w37e8",
+        "3jswb",
+        "g4bv3r"
+      ],
+      "level": 0,
+      "depth": 1,
+      "tags": [],
+      "style": {
+        "border": "dashed",
+        "opacity": 15
+      },
+      "x": 700,
+      "y": 400,
+      "width": 960,
+      "height": 1010,
+      "labelBBox": {
+        "x": 24,
+        "y": 16,
+        "width": 138,
+        "height": 15
+      }
+    },
+    {
+      "id": "sales_channels.customer_apps",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "dhhigj"
+      ],
+      "outEdges": [
+        "g4bv3r",
+        "zu90pz"
+      ],
+      "title": "Клиентские приложения",
+      "modelRef": "sales_channels.customer_apps",
+      "shape": "browser",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Интерфейс покупателя: сайт и мобильные приложения. Исходников в репозиториях платформы нет."
+      },
+      "tags": [],
+      "technology": "Сайт и мобильные приложения",
+      "kind": "frontend",
+      "x": 1020,
+      "y": 560,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 10,
+        "y": 23,
+        "width": 300,
+        "height": 103
+      }
+    },
+    {
+      "id": "sales_channels.customer_api_gateway",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "zu90pz"
+      ],
+      "outEdges": [
+        "mbtc4a",
+        "1y5700h",
+        "1qwifse",
+        "7x3r1s",
+        "1c9oncg",
+        "tcwy1u",
+        "1f2xfn1",
+        "1fw1u40",
+        "myl7ru",
+        "z594og",
+        "dlm8nh",
+        "1r3ey1x",
+        "19w37e8",
+        "3jswb"
+      ],
+      "title": "Customer API Gateway",
+      "modelRef": "sales_channels.customer_api_gateway",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "BFF клиентских приложений"
+      },
+      "tags": [],
+      "technology": "Go",
+      "kind": "service",
+      "x": 820,
+      "y": 1140,
+      "width": 720,
+      "height": 150,
+      "labelBBox": {
+        "x": 253,
+        "y": 41,
+        "width": 213,
+        "height": 67
+      }
+    },
+    {
+      "id": "catalog.catalog_cache",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "mbtc4a"
+      ],
+      "outEdges": [],
+      "title": "Catalog Cache",
+      "modelRef": "catalog.catalog_cache",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Агрегированные данные каталога и индекс для поиска"
+      },
+      "tags": [],
+      "technology": "Go",
+      "kind": "service",
+      "x": 0,
+      "y": 560,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": -11,
+        "y": 32,
+        "width": 342,
+        "height": 85
+      }
+    },
+    {
+      "id": "catalog.offers",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1y5700h"
+      ],
+      "outEdges": [],
+      "title": "Offers",
+      "modelRef": "catalog.offers",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Торговые предложения: остатки, цены, импорт"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 0,
+      "y": 1140,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": -7,
+        "y": 41,
+        "width": 333,
+        "height": 67
+      }
+    },
+    {
+      "id": "catalog.pim",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1qwifse"
+      ],
+      "outEdges": [],
+      "title": "PIM",
+      "modelRef": "catalog.pim",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Карточки, категории, атрибуты, бренды, модерация и массовые операции"
+      },
+      "tags": [],
+      "technology": "Go",
+      "kind": "service",
+      "x": 0,
+      "y": 1720,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 14,
+        "y": 32,
+        "width": 292,
+        "height": 85
+      }
+    },
+    {
+      "id": "cms.cms_svc",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "7x3r1s"
+      ],
+      "outEdges": [],
+      "title": "CMS",
+      "modelRef": "cms.cms_svc",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Страницы, баннеры, меню, шильдики, SEO-шаблоны"
+      },
+      "tags": [],
+      "technology": "Go",
+      "kind": "service",
+      "x": -1520,
+      "y": 2280,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 31,
+        "y": 32,
+        "width": 258,
+        "height": 85
+      }
+    },
+    {
+      "id": "communication.communication_svc",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1c9oncg"
+      ],
+      "outEdges": [],
+      "title": "Communication Manager",
+      "modelRef": "communication.communication_svc",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Уведомления по событиям платформы"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": -520,
+      "y": 2280,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 26,
+        "y": 41,
+        "width": 267,
+        "height": 67
+      }
+    },
+    {
+      "id": "customers.crm",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "tcwy1u"
+      ],
+      "outEdges": [],
+      "title": "CRM",
+      "modelRef": "customers.crm",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Взаимодействие с покупателями и их действия"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 520,
+      "y": 2280,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": -11,
+        "y": 41,
+        "width": 342,
+        "height": 67
+      }
+    },
+    {
+      "id": "customers.customer_auth",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1f2xfn1"
+      ],
+      "outEdges": [],
+      "title": "Customer Auth",
+      "modelRef": "customers.customer_auth",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Регистрация и авторизация покупателей"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 1520,
+      "y": 2280,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 10,
+        "y": 41,
+        "width": 300,
+        "height": 67
+      }
+    },
+    {
+      "id": "customers.customers_svc",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1fw1u40"
+      ],
+      "outEdges": [],
+      "title": "Customers",
+      "modelRef": "customers.customers_svc",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Покупательские данные и контекст"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 2560,
+      "y": 2280,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 31,
+        "y": 41,
+        "width": 258,
+        "height": 67
+      }
+    },
+    {
+      "id": "files.files_cache",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "myl7ru",
+        "g4bv3r"
+      ],
+      "outEdges": [],
+      "title": "Кэш ресайза",
+      "modelRef": "files.files_cache",
+      "shape": "rectangle",
+      "color": "platform_part",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Кэширует изображения после ресайза"
+      },
+      "tags": [],
+      "technology": "nginx",
+      "kind": "infra_part",
+      "x": 3560,
+      "y": 2280,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 22,
+        "y": 41,
+        "width": 275,
+        "height": 67
+      }
+    },
+    {
+      "id": "logistic.logistic_svc",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "z594og"
+      ],
+      "outEdges": [],
+      "title": "Logistic",
+      "modelRef": "logistic.logistic_svc",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Расчёт и условия доставки, службы доставки, геоданные"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 520,
+      "y": 2840,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": -7,
+        "y": 32,
+        "width": 333,
+        "height": 85
+      }
+    },
+    {
+      "id": "orders.baskets",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "dlm8nh"
+      ],
+      "outEdges": [],
+      "title": "Baskets",
+      "modelRef": "orders.baskets",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Корзины покупателей"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 1520,
+      "y": 2840,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 81,
+        "y": 41,
+        "width": 158,
+        "height": 67
+      }
+    },
+    {
+      "id": "orders.oms",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1r3ey1x"
+      ],
+      "outEdges": [],
+      "title": "OMS",
+      "modelRef": "orders.oms",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Заказы и оплаты, включая платёжные шлюзы; статусы, возвраты, отгрузки"
+      },
+      "tags": [],
+      "technology": "Go",
+      "kind": "service",
+      "x": 2040,
+      "y": 1720,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 1,
+        "y": 32,
+        "width": 317,
+        "height": 85
+      }
+    },
+    {
+      "id": "reviews.reviews_svc",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "19w37e8"
+      ],
+      "outEdges": [],
+      "title": "Reviews",
+      "modelRef": "reviews.reviews_svc",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Хранение и управление отзывами"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 2040,
+      "y": 1140,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 39,
+        "y": 41,
+        "width": 242,
+        "height": 67
+      }
+    },
+    {
+      "id": "units.bu",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "3jswb"
+      ],
+      "outEdges": [],
+      "title": "Business Units",
+      "modelRef": "units.bu",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Магазины, склады, продавцы, операторы"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 2040,
+      "y": 560,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 16,
+        "y": 41,
+        "width": 287,
+        "height": 67
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "dhhigj",
+      "source": "buyer",
+      "target": "sales_channels.customer_apps",
+      "label": "Покупки",
+      "description": {
+        "txt": "Покупатель работает с клиентскими приложениями. Основание: ARCHITECTURE.md:35; PROJECT-MAP.md:33."
+      },
+      "points": [
+        [
+          1180,
+          150
+        ],
+        [
+          1180.0,
+          286.67
+        ],
+        [
+          1180.0,
+          423.33
+        ],
+        [
+          1180,
+          560
+        ]
+      ],
+      "labelBBox": {
+        "x": 1144,
+        "y": 342,
+        "width": 58,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "151waw5"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "mbtc4a",
+      "source": "sales_channels.customer_api_gateway",
+      "target": "catalog.catalog_cache",
+      "label": "POST elastic-offers/offers:search\nPOST elastic-offers/offers:search-one",
+      "points": [
+        [
+          820,
+          1220
+        ],
+        [
+          678.0,
+          1220.0
+        ],
+        [
+          536.0,
+          1220.0
+        ],
+        [
+          394.0,
+          1220.0
+        ],
+        [
+          386.3,
+          1220.0
+        ],
+        [
+          380.0,
+          1213.7
+        ],
+        [
+          380.0,
+          1206.0
+        ],
+        [
+          380.0,
+          1035.33
+        ],
+        [
+          380.0,
+          864.67
+        ],
+        [
+          380.0,
+          694.0
+        ],
+        [
+          380.0,
+          686.3
+        ],
+        [
+          373.7,
+          680.0
+        ],
+        [
+          366.0,
+          680.0
+        ],
+        [
+          350.67,
+          680.0
+        ],
+        [
+          335.33,
+          680.0
+        ],
+        [
+          320,
+          680
+        ]
+      ],
+      "labelBBox": {
+        "x": 254,
+        "y": 1088,
+        "width": 238,
+        "height": 35
+      },
+      "parent": null,
+      "relations": [
+        "1a9lcdh",
+        "1v9e7he"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1y5700h",
+      "source": "sales_channels.customer_api_gateway",
+      "target": "catalog.offers",
+      "label": "POST offers:search",
+      "description": {
+        "txt": "Поиск офферов, удовлетворяющих фильтру. Вызов: app/modules/crm/actions/add_favorites.go; app/modules/crm/actions/delete_favorites.go. Контракт: public/api-docs/v1/offers/paths.yaml:47."
+      },
+      "points": [
+        [
+          820,
+          1180
+        ],
+        [
+          653.33,
+          1180.0
+        ],
+        [
+          486.67,
+          1180.0
+        ],
+        [
+          320,
+          1180
+        ]
+      ],
+      "labelBBox": {
+        "x": 500,
+        "y": 1167,
+        "width": 127,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "10efxoo"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1qwifse",
+      "source": "sales_channels.customer_api_gateway",
+      "target": "catalog.pim",
+      "label": "POST categories:tree\nPOST classifiers/brands:search\nPOST classifiers/brands:search-one",
+      "points": [
+        [
+          860,
+          1290
+        ],
+        [
+          860.0,
+          1442.0
+        ],
+        [
+          860.0,
+          1594.0
+        ],
+        [
+          860.0,
+          1746.0
+        ],
+        [
+          860.0,
+          1753.7
+        ],
+        [
+          853.7,
+          1760.0
+        ],
+        [
+          846.0,
+          1760.0
+        ],
+        [
+          670.67,
+          1760.0
+        ],
+        [
+          495.33,
+          1760.0
+        ],
+        [
+          320,
+          1760
+        ]
+      ],
+      "labelBBox": {
+        "x": 654,
+        "y": 1730,
+        "width": 228,
+        "height": 51
+      },
+      "parent": null,
+      "relations": [
+        "1pkesyc",
+        "1vcmac5",
+        "1lj6wm2"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "7x3r1s",
+      "source": "sales_channels.customer_api_gateway",
+      "target": "cms.cms_svc",
+      "label": "POST contents/banners:search\nPOST contents/pages:search\nPOST seo/templates:search-one",
+      "points": [
+        [
+          980,
+          1290
+        ],
+        [
+          980.0,
+          1682.0
+        ],
+        [
+          980.0,
+          2074.0
+        ],
+        [
+          980.0,
+          2466.0
+        ],
+        [
+          980.0,
+          2473.7
+        ],
+        [
+          973.7,
+          2480.0
+        ],
+        [
+          966.0,
+          2480.0
+        ],
+        [
+          235.33,
+          2480.0
+        ],
+        [
+          -495.33,
+          2480.0
+        ],
+        [
+          -1226.0,
+          2480.0
+        ],
+        [
+          -1233.7,
+          2480.0
+        ],
+        [
+          -1240.0,
+          2473.7
+        ],
+        [
+          -1240.0,
+          2466.0
+        ],
+        [
+          -1240.0,
+          2454.0
+        ],
+        [
+          -1240.0,
+          2442.0
+        ],
+        [
+          -1240,
+          2430
+        ]
+      ],
+      "labelBBox": {
+        "x": 330,
+        "y": 2450,
+        "width": 207,
+        "height": 51
+      },
+      "parent": null,
+      "relations": [
+        "1fk34xx",
+        "25pnl9",
+        "u9f84s"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1c9oncg",
+      "source": "sales_channels.customer_api_gateway",
+      "target": "communication.communication_svc",
+      "label": "POST notifications:mass-patch\nPOST notifications:search",
+      "points": [
+        [
+          820,
+          1260
+        ],
+        [
+          671.33,
+          1260.0
+        ],
+        [
+          522.67,
+          1260.0
+        ],
+        [
+          374.0,
+          1260.0
+        ],
+        [
+          366.3,
+          1260.0
+        ],
+        [
+          360.0,
+          1266.3
+        ],
+        [
+          360.0,
+          1274.0
+        ],
+        [
+          360.0,
+          1404.67
+        ],
+        [
+          360.0,
+          1535.33
+        ],
+        [
+          360.0,
+          1666.0
+        ],
+        [
+          360.0,
+          1673.7
+        ],
+        [
+          353.7,
+          1680.0
+        ],
+        [
+          346.0,
+          1680.0
+        ],
+        [
+          155.33,
+          1680.0
+        ],
+        [
+          -35.33,
+          1680.0
+        ],
+        [
+          -226.0,
+          1680.0
+        ],
+        [
+          -233.7,
+          1680.0
+        ],
+        [
+          -240.0,
+          1686.3
+        ],
+        [
+          -240.0,
+          1694.0
+        ],
+        [
+          -240.0,
+          1889.33
+        ],
+        [
+          -240.0,
+          2084.67
+        ],
+        [
+          -240,
+          2280
+        ]
+      ],
+      "labelBBox": {
+        "x": 95,
+        "y": 1658,
+        "width": 196,
+        "height": 35
+      },
+      "parent": null,
+      "relations": [
+        "1gmr7sf",
+        "1b5nasu"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "tcwy1u",
+      "source": "sales_channels.customer_api_gateway",
+      "target": "customers.crm",
+      "label": "POST customers/favorites:add-products\nPOST customers/favorites:delete-products\nPOST customers/favorites:search",
+      "points": [
+        [
+          900,
+          1290
+        ],
+        [
+          900.0,
+          1628.67
+        ],
+        [
+          900.0,
+          1967.33
+        ],
+        [
+          900.0,
+          2306.0
+        ],
+        [
+          900.0,
+          2313.7
+        ],
+        [
+          893.7,
+          2320.0
+        ],
+        [
+          886.0,
+          2320.0
+        ],
+        [
+          870.67,
+          2320.0
+        ],
+        [
+          855.33,
+          2320.0
+        ],
+        [
+          840,
+          2320
+        ]
+      ],
+      "labelBBox": {
+        "x": 759,
+        "y": 1806,
+        "width": 268,
+        "height": 51
+      },
+      "parent": null,
+      "relations": [
+        "2fplh7",
+        "13xom9m",
+        "e1o1rt"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1f2xfn1",
+      "source": "sales_channels.customer_api_gateway",
+      "target": "customers.customer_auth",
+      "label": "DELETE oauth/tokens/{id}\nPOST oauth/token\nPOST users/confirmation-code-by-phone\nPOST users:current\nPOST users:register",
+      "points": [
+        [
+          1460,
+          1290
+        ],
+        [
+          1460.0,
+          1628.67
+        ],
+        [
+          1460.0,
+          1967.33
+        ],
+        [
+          1460.0,
+          2306.0
+        ],
+        [
+          1460.0,
+          2313.7
+        ],
+        [
+          1466.3,
+          2320.0
+        ],
+        [
+          1474.0,
+          2320.0
+        ],
+        [
+          1489.33,
+          2320.0
+        ],
+        [
+          1504.67,
+          2320.0
+        ],
+        [
+          1520,
+          2320
+        ]
+      ],
+      "labelBBox": {
+        "x": 1324,
+        "y": 1798,
+        "width": 258,
+        "height": 85
+      },
+      "parent": null,
+      "relations": [
+        "if90on",
+        "1pass6w",
+        "hg0hbt",
+        "zi3sgo",
+        "1orjzdl"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1fw1u40",
+      "source": "sales_channels.customer_api_gateway",
+      "target": "customers.customers_svc",
+      "label": "POST customers:search\nPOST customers:search-one",
+      "points": [
+        [
+          1540,
+          1260
+        ],
+        [
+          1688.67,
+          1260.0
+        ],
+        [
+          1837.33,
+          1260.0
+        ],
+        [
+          1986.0,
+          1260.0
+        ],
+        [
+          1993.7,
+          1260.0
+        ],
+        [
+          2000.0,
+          1266.3
+        ],
+        [
+          2000.0,
+          1274.0
+        ],
+        [
+          2000.0,
+          1404.67
+        ],
+        [
+          2000.0,
+          1535.33
+        ],
+        [
+          2000.0,
+          1666.0
+        ],
+        [
+          2000.0,
+          1673.7
+        ],
+        [
+          2006.3,
+          1680.0
+        ],
+        [
+          2014.0,
+          1680.0
+        ],
+        [
+          2204.67,
+          1680.0
+        ],
+        [
+          2395.33,
+          1680.0
+        ],
+        [
+          2586.0,
+          1680.0
+        ],
+        [
+          2593.7,
+          1680.0
+        ],
+        [
+          2600.0,
+          1686.3
+        ],
+        [
+          2600.0,
+          1694.0
+        ],
+        [
+          2600.0,
+          1889.33
+        ],
+        [
+          2600.0,
+          2084.67
+        ],
+        [
+          2600,
+          2280
+        ]
+      ],
+      "labelBBox": {
+        "x": 2060,
+        "y": 1658,
+        "width": 185,
+        "height": 35
+      },
+      "parent": null,
+      "relations": [
+        "1ifjmbr",
+        "17uwpza"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "myl7ru",
+      "source": "sales_channels.customer_api_gateway",
+      "target": "files.files_cache",
+      "label": "Защищённые файлы и QR",
+      "description": {
+        "txt": "Customer API Gateway читает защищённые файлы и получает QR-изображения. Основание: Storage::disk/EnsiFilesystemManager в app/Domain/Common/Actions/GetProtectedFilePathAction.php; app/Domain/Orders/Actions/Oms/GetQrImageAction.php."
+      },
+      "points": [
+        [
+          1380,
+          1290
+        ],
+        [
+          1380.0,
+          1682.0
+        ],
+        [
+          1380.0,
+          2074.0
+        ],
+        [
+          1380.0,
+          2466.0
+        ],
+        [
+          1380.0,
+          2473.7
+        ],
+        [
+          1386.3,
+          2480.0
+        ],
+        [
+          1394.0,
+          2480.0
+        ],
+        [
+          2124.67,
+          2480.0
+        ],
+        [
+          2855.33,
+          2480.0
+        ],
+        [
+          3586.0,
+          2480.0
+        ],
+        [
+          3593.7,
+          2480.0
+        ],
+        [
+          3600.0,
+          2473.7
+        ],
+        [
+          3600.0,
+          2466.0
+        ],
+        [
+          3600.0,
+          2454.0
+        ],
+        [
+          3600.0,
+          2442.0
+        ],
+        [
+          3600,
+          2430
+        ]
+      ],
+      "labelBBox": {
+        "x": 1832,
+        "y": 2467,
+        "width": 161,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "8jrkx3"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "z594og",
+      "source": "sales_channels.customer_api_gateway",
+      "target": "logistic.logistic_svc",
+      "label": "POST delivery-prices:checkout\nPOST delivery-prices:search-one",
+      "points": [
+        [
+          940,
+          1290
+        ],
+        [
+          940.0,
+          1815.33
+        ],
+        [
+          940.0,
+          2340.67
+        ],
+        [
+          940.0,
+          2866.0
+        ],
+        [
+          940.0,
+          2873.7
+        ],
+        [
+          933.7,
+          2880.0
+        ],
+        [
+          926.0,
+          2880.0
+        ],
+        [
+          897.33,
+          2880.0
+        ],
+        [
+          868.67,
+          2880.0
+        ],
+        [
+          840,
+          2880
+        ]
+      ],
+      "labelBBox": {
+        "x": 828,
+        "y": 2484,
+        "width": 210,
+        "height": 35
+      },
+      "parent": null,
+      "relations": [
+        "1iy61vl",
+        "2ckny8"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "dlm8nh",
+      "source": "sales_channels.customer_api_gateway",
+      "target": "orders.baskets",
+      "label": "DELETE baskets/customer:delete\nPOST baskets/calculate:promo-code\nPOST baskets/calculate:search-one\nPOST baskets/customer:set-item",
+      "points": [
+        [
+          1420,
+          1290
+        ],
+        [
+          1420.0,
+          1815.33
+        ],
+        [
+          1420.0,
+          2340.67
+        ],
+        [
+          1420.0,
+          2866.0
+        ],
+        [
+          1420.0,
+          2873.7
+        ],
+        [
+          1426.3,
+          2880.0
+        ],
+        [
+          1434.0,
+          2880.0
+        ],
+        [
+          1462.67,
+          2880.0
+        ],
+        [
+          1491.33,
+          2880.0
+        ],
+        [
+          1520,
+          2880
+        ]
+      ],
+      "labelBBox": {
+        "x": 1297,
+        "y": 2486,
+        "width": 232,
+        "height": 69
+      },
+      "parent": null,
+      "relations": [
+        "1173iqm",
+        "1fi7fjz",
+        "1rj4l3k",
+        "18fapwx"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1r3ey1x",
+      "source": "sales_channels.customer_api_gateway",
+      "target": "orders.oms",
+      "label": "GET orders/{id}\nPOST orders:commit\nPOST orders:search",
+      "points": [
+        [
+          1500,
+          1290
+        ],
+        [
+          1500.0,
+          1442.0
+        ],
+        [
+          1500.0,
+          1594.0
+        ],
+        [
+          1500.0,
+          1746.0
+        ],
+        [
+          1500.0,
+          1753.7
+        ],
+        [
+          1506.3,
+          1760.0
+        ],
+        [
+          1514.0,
+          1760.0
+        ],
+        [
+          1689.33,
+          1760.0
+        ],
+        [
+          1864.67,
+          1760.0
+        ],
+        [
+          2040,
+          1760
+        ]
+      ],
+      "labelBBox": {
+        "x": 1470,
+        "y": 1730,
+        "width": 135,
+        "height": 51
+      },
+      "parent": null,
+      "relations": [
+        "1gz5koh",
+        "9os79s",
+        "b38v5f"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "19w37e8",
+      "source": "sales_channels.customer_api_gateway",
+      "target": "reviews.reviews_svc",
+      "label": "DELETE reviews/{id}\nGET reviews/{id}\nPOST reviews\nPOST reviews:search",
+      "points": [
+        [
+          1540,
+          1180
+        ],
+        [
+          1706.67,
+          1180.0
+        ],
+        [
+          1873.33,
+          1180.0
+        ],
+        [
+          2040,
+          1180
+        ]
+      ],
+      "labelBBox": {
+        "x": 1714,
+        "y": 1142,
+        "width": 139,
+        "height": 69
+      },
+      "parent": null,
+      "relations": [
+        "yqilpj",
+        "lroexs",
+        "1mgumht",
+        "15h16ea"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "3jswb",
+      "source": "sales_channels.customer_api_gateway",
+      "target": "units.bu",
+      "label": "DELETE b2b-clients/{id}\nPOST b2b-clients/b2b-client-register\nPOST sellers\nPOST stores:search",
+      "points": [
+        [
+          1540,
+          1220
+        ],
+        [
+          1682.0,
+          1220.0
+        ],
+        [
+          1824.0,
+          1220.0
+        ],
+        [
+          1966.0,
+          1220.0
+        ],
+        [
+          1973.7,
+          1220.0
+        ],
+        [
+          1980.0,
+          1213.7
+        ],
+        [
+          1980.0,
+          1206.0
+        ],
+        [
+          1980.0,
+          1035.33
+        ],
+        [
+          1980.0,
+          864.67
+        ],
+        [
+          1980.0,
+          694.0
+        ],
+        [
+          1980.0,
+          686.3
+        ],
+        [
+          1986.3,
+          680.0
+        ],
+        [
+          1994.0,
+          680.0
+        ],
+        [
+          2009.33,
+          680.0
+        ],
+        [
+          2024.67,
+          680.0
+        ],
+        [
+          2040,
+          680
+        ]
+      ],
+      "labelBBox": {
+        "x": 1858,
+        "y": 1022,
+        "width": 230,
+        "height": 69
+      },
+      "parent": null,
+      "relations": [
+        "1rktrso",
+        "sqbaqf",
+        "181r5py",
+        "1olzeak"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "g4bv3r",
+      "source": "sales_channels.customer_apps",
+      "target": "files.files_cache",
+      "label": "Изображения с ресайзом",
+      "description": {
+        "txt": "Клиентские приложения получают изображения через Files. Основание: ARCHITECTURE.md:147; projects/ensi/model/birdview-relations.c4."
+      },
+      "points": [
+        [
+          1300,
+          710
+        ],
+        [
+          1300.0,
+          835.33
+        ],
+        [
+          1300.0,
+          960.67
+        ],
+        [
+          1300.0,
+          1086.0
+        ],
+        [
+          1300.0,
+          1093.7
+        ],
+        [
+          1306.3,
+          1100.0
+        ],
+        [
+          1314.0,
+          1100.0
+        ],
+        [
+          2071.33,
+          1100.0
+        ],
+        [
+          2828.67,
+          1100.0
+        ],
+        [
+          3586.0,
+          1100.0
+        ],
+        [
+          3593.7,
+          1100.0
+        ],
+        [
+          3600.0,
+          1106.3
+        ],
+        [
+          3600.0,
+          1114.0
+        ],
+        [
+          3600.0,
+          1502.67
+        ],
+        [
+          3600.0,
+          1891.33
+        ],
+        [
+          3600,
+          2280
+        ]
+      ],
+      "labelBBox": {
+        "x": 2754,
+        "y": 1087,
+        "width": 167,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "peggw1"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "zu90pz",
+      "source": "sales_channels.customer_apps",
+      "target": "sales_channels.customer_api_gateway",
+      "label": "API приложений",
+      "description": {
+        "txt": "Клиентские приложения обращаются к своему BFF. Основание: ARCHITECTURE.md:35; PROJECT-MAP.md:33."
+      },
+      "points": [
+        [
+          1180,
+          710
+        ],
+        [
+          1180.0,
+          853.33
+        ],
+        [
+          1180.0,
+          996.67
+        ],
+        [
+          1180,
+          1140
+        ]
+      ],
+      "labelBBox": {
+        "x": 1119,
+        "y": 912,
+        "width": 108,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "f5b1jo"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    }
+  ],
+  "_layout": "manual"
+}

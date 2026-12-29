@@ -1,0 +1,1734 @@
+{
+  "_type": "element",
+  "tags": null,
+  "links": null,
+  "viewOf": "logistic",
+  "_stage": "layouted",
+  "sourcePath": "views/generated/domains.c4",
+  "description": {
+    "txt": "Снимок 1.3 от 2026-12-29. Один сервис — один элемент; стек в technology. HTTP и Kafka подтверждены кодом, контекстные и хранилищные связи — курируемые. Методы и доказательства — в docs/logistic.md."
+  },
+  "title": "Logistic: контейнеры и потоки",
+  "id": "domain_logistic",
+  "autoLayout": {
+    "direction": "TB"
+  },
+  "hash": "wMmtS7V60xcM9wFJdsVN0tsL0s_kiGqoiF5mJ2fg2vw",
+  "bounds": {
+    "x": -1060,
+    "y": -100.0,
+    "width": 4480,
+    "height": 2010.0
+  },
+  "nodes": [
+    {
+      "id": "backoffice.admin_gui_backend",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [],
+      "outEdges": [
+        "1y0726g"
+      ],
+      "title": "Admin GUI Backend",
+      "modelRef": "backoffice.admin_gui_backend",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "BFF административной панели"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": -1020,
+      "y": 0,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 48,
+        "y": 41,
+        "width": 224,
+        "height": 67
+      }
+    },
+    {
+      "id": "backoffice.seller_gui_backend",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [],
+      "outEdges": [
+        "1ux7spy"
+      ],
+      "title": "Seller GUI Backend",
+      "modelRef": "backoffice.seller_gui_backend",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "BFF кабинета продавца"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 70,
+        "y": 41,
+        "width": 180,
+        "height": 67
+      }
+    },
+    {
+      "id": "customers.customers_svc",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [],
+      "outEdges": [
+        "1t1oxu2"
+      ],
+      "title": "Customers",
+      "modelRef": "customers.customers_svc",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Покупательские данные и контекст"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 2040,
+      "y": 0,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 31,
+        "y": 41,
+        "width": 258,
+        "height": 67
+      }
+    },
+    {
+      "id": "kafka",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1yv2bkr",
+        "e9zdri"
+      ],
+      "outEdges": [
+        "1145j6j",
+        "1b4jl3v",
+        "4yjcdq"
+      ],
+      "title": "Apache Kafka",
+      "modelRef": "kafka",
+      "shape": "queue",
+      "color": "platform_part",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Шина событий платформы"
+      },
+      "tags": [],
+      "technology": "Kafka",
+      "kind": "infra_part",
+      "x": 1020,
+      "y": 1720,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 70,
+        "y": 41,
+        "width": 179,
+        "height": 67
+      }
+    },
+    {
+      "id": "sales_channels.customer_api_gateway",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [],
+      "outEdges": [
+        "z594og"
+      ],
+      "title": "Customer API Gateway",
+      "modelRef": "sales_channels.customer_api_gateway",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "BFF клиентских приложений"
+      },
+      "tags": [],
+      "technology": "Go",
+      "kind": "service",
+      "x": 3060,
+      "y": 0,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 53,
+        "y": 41,
+        "width": 213,
+        "height": 67
+      }
+    },
+    {
+      "id": "communication.communication_svc",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1145j6j"
+      ],
+      "outEdges": [
+        "15zizbe"
+      ],
+      "title": "Communication Manager",
+      "modelRef": "communication.communication_svc",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Уведомления по событиям платформы"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 1020,
+      "y": 0,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 26,
+        "y": 42,
+        "width": 267,
+        "height": 66
+      }
+    },
+    {
+      "id": "@gr1",
+      "parent": null,
+      "kind": "@group",
+      "title": "Домен Logistic",
+      "color": "primary",
+      "shape": "rectangle",
+      "children": [
+        "logistic.logistic_svc",
+        "logistic.logistic_svc_db"
+      ],
+      "inEdges": [
+        "1y0726g",
+        "1ux7spy",
+        "15zizbe",
+        "1t1oxu2",
+        "1b4jl3v",
+        "z594og"
+      ],
+      "outEdges": [
+        "gherv4",
+        "55x3j4",
+        "1yv2bkr",
+        "er0ztr",
+        "g2m0s1"
+      ],
+      "level": 0,
+      "depth": 1,
+      "tags": [],
+      "style": {
+        "border": "dashed",
+        "opacity": 15
+      },
+      "x": 900,
+      "y": 400,
+      "width": 560,
+      "height": 1010,
+      "labelBBox": {
+        "x": 24,
+        "y": 16,
+        "width": 90,
+        "height": 15
+      }
+    },
+    {
+      "id": "logistic.logistic_svc",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "1y0726g",
+        "1ux7spy",
+        "15zizbe",
+        "1t1oxu2",
+        "1b4jl3v",
+        "z594og"
+      ],
+      "outEdges": [
+        "gherv4",
+        "55x3j4",
+        "1yv2bkr",
+        "1jdvyr",
+        "er0ztr",
+        "g2m0s1"
+      ],
+      "title": "Logistic",
+      "modelRef": "logistic.logistic_svc",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Расчёт и условия доставки, службы доставки, геоданные"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 1020,
+      "y": 560,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": -7,
+        "y": 33,
+        "width": 333,
+        "height": 84
+      }
+    },
+    {
+      "id": "delivery_services",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "gherv4"
+      ],
+      "outEdges": [],
+      "title": "Службы доставки",
+      "modelRef": "delivery_services",
+      "shape": "rectangle",
+      "color": "platform_external",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "СДЭК, 5Post, Boxberry и другие"
+      },
+      "tags": [],
+      "kind": "external",
+      "x": 2040,
+      "y": 560,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 50,
+        "y": 51,
+        "width": 219,
+        "height": 47
+      }
+    },
+    {
+      "id": "files.files_cache",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "55x3j4"
+      ],
+      "outEdges": [],
+      "title": "Кэш ресайза",
+      "modelRef": "files.files_cache",
+      "shape": "rectangle",
+      "color": "platform_part",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Кэширует изображения после ресайза"
+      },
+      "tags": [],
+      "technology": "nginx",
+      "kind": "infra_part",
+      "x": 0,
+      "y": 560,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 22,
+        "y": 41,
+        "width": 275,
+        "height": 67
+      }
+    },
+    {
+      "id": "logistic.logistic_svc_db",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "1jdvyr"
+      ],
+      "outEdges": [],
+      "title": "Logistic DB",
+      "modelRef": "logistic.logistic_svc_db",
+      "shape": "cylinder",
+      "color": "platform_part",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "База logistic_logistic. Владение: database/migrations, .env.example:15,18."
+      },
+      "tags": [],
+      "technology": "PostgreSQL",
+      "kind": "datastore",
+      "x": 1020,
+      "y": 1140,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 18,
+        "y": 33,
+        "width": 283,
+        "height": 84
+      }
+    },
+    {
+      "id": "orders.oms",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "4yjcdq",
+        "er0ztr"
+      ],
+      "outEdges": [
+        "e9zdri"
+      ],
+      "title": "OMS",
+      "modelRef": "orders.oms",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Заказы и оплаты, включая платёжные шлюзы; статусы, возвраты, отгрузки"
+      },
+      "tags": [],
+      "technology": "Go",
+      "kind": "service",
+      "x": 0,
+      "y": 1140,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 1,
+        "y": 32,
+        "width": 317,
+        "height": 85
+      }
+    },
+    {
+      "id": "units.bu",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "g2m0s1"
+      ],
+      "outEdges": [],
+      "title": "Business Units",
+      "modelRef": "units.bu",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Магазины, склады, продавцы, операторы"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 2040,
+      "y": 1140,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 16,
+        "y": 41,
+        "width": 287,
+        "height": 67
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "1y0726g",
+      "source": "backoffice.admin_gui_backend",
+      "target": "logistic.logistic_svc",
+      "label": "60 методов, список по клику\ndelivery-services: 20, geos: 15, \ndelivery-kpis: 14, delivery-prices: 6, \ncargo-orders: 5",
+      "points": [
+        [
+          -740,
+          150
+        ],
+        [
+          -740.0,
+          248.67
+        ],
+        [
+          -740.0,
+          347.33
+        ],
+        [
+          -740.0,
+          446.0
+        ],
+        [
+          -740.0,
+          453.7
+        ],
+        [
+          -733.7,
+          460.0
+        ],
+        [
+          -726.0,
+          460.0
+        ],
+        [
+          -122.0,
+          460.0
+        ],
+        [
+          482.0,
+          460.0
+        ],
+        [
+          1086.0,
+          460.0
+        ],
+        [
+          1093.7,
+          460.0
+        ],
+        [
+          1100.0,
+          466.3
+        ],
+        [
+          1100.0,
+          474.0
+        ],
+        [
+          1100.0,
+          502.67
+        ],
+        [
+          1100.0,
+          531.33
+        ],
+        [
+          1100,
+          560
+        ]
+      ],
+      "labelBBox": {
+        "x": -44,
+        "y": 422,
+        "width": 223,
+        "height": 68
+      },
+      "parent": null,
+      "relations": [
+        "149plg2",
+        "11fh4o",
+        "60zcyh",
+        "1tahb22",
+        "1fjgo4b",
+        "192dq0s",
+        "1e1xlul",
+        "12abhz2",
+        "ojav1b",
+        "gtjlgw",
+        "lt3hap",
+        "11sbpo9",
+        "1jpwsew",
+        "1hrsl7",
+        "1n8fct6",
+        "as5wl9",
+        "spqzbw",
+        "19iq1hb",
+        "w89jq6",
+        "1hkfu0h",
+        "gwus0",
+        "103baf2",
+        "1rvfrkv",
+        "1pw9kfw",
+        "1yxtiu5",
+        "1r3h3i2",
+        "juhior",
+        "hvbbjs",
+        "qwv9y1",
+        "1fvfera",
+        "8mftxz",
+        "1t3gzj",
+        "16j9526",
+        "1x4o3y5",
+        "7lo5jw",
+        "st9a2j",
+        "1xjey56",
+        "p3pv21",
+        "yltymw",
+        "hl7lbr",
+        "1mbd9ee",
+        "j33530",
+        "o2n0wt",
+        "cb0x1a",
+        "1xl4c2n",
+        "1a38y60",
+        "1f2stzt",
+        "13b6q4a",
+        "pk636j",
+        "yv79f8",
+        "13ur591",
+        "1jtzdml",
+        "2qgee4",
+        "jjfgjj",
+        "68yyse",
+        "bt14qh",
+        "tqm7h4",
+        "1ajl9mj",
+        "x94rve",
+        "kzfzp"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1ux7spy",
+      "source": "backoffice.seller_gui_backend",
+      "target": "logistic.logistic_svc",
+      "label": "GET delivery-services/{id}\nPOST delivery-services:search\nPOST delivery-services:search-one",
+      "points": [
+        [
+          280,
+          150
+        ],
+        [
+          280.0,
+          262.0
+        ],
+        [
+          280.0,
+          374.0
+        ],
+        [
+          280.0,
+          486.0
+        ],
+        [
+          280.0,
+          493.7
+        ],
+        [
+          286.3,
+          500.0
+        ],
+        [
+          294.0,
+          500.0
+        ],
+        [
+          544.67,
+          500.0
+        ],
+        [
+          795.33,
+          500.0
+        ],
+        [
+          1046.0,
+          500.0
+        ],
+        [
+          1053.7,
+          500.0
+        ],
+        [
+          1060.0,
+          506.3
+        ],
+        [
+          1060.0,
+          514.0
+        ],
+        [
+          1060.0,
+          529.33
+        ],
+        [
+          1060.0,
+          544.67
+        ],
+        [
+          1060,
+          560
+        ]
+      ],
+      "labelBBox": {
+        "x": 406,
+        "y": 470,
+        "width": 224,
+        "height": 52
+      },
+      "parent": null,
+      "relations": [
+        "xcwum7",
+        "1p4062g",
+        "1l147sp"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "15zizbe",
+      "source": "communication.communication_svc",
+      "target": "logistic.logistic_svc",
+      "label": "POST geos/points:search",
+      "description": {
+        "txt": "Поиск пунктов приема/выдачи товара. Вызов: app/Domain/Templates/Loaders/PointLoader.php. Контракт: public/api-docs/v1/geos/paths.yaml:56."
+      },
+      "points": [
+        [
+          1180,
+          150
+        ],
+        [
+          1180.0,
+          286.67
+        ],
+        [
+          1180.0,
+          423.33
+        ],
+        [
+          1180,
+          560
+        ]
+      ],
+      "labelBBox": {
+        "x": 1091,
+        "y": 342,
+        "width": 164,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "1yd5qgj"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1t1oxu2",
+      "source": "customers.customers_svc",
+      "target": "logistic.logistic_svc",
+      "label": "POST \ncommon/customer-personal-data:delete",
+      "description": {
+        "txt": "Deleting customer's personal data in Logistic. Вызов: app/Domain/Customers/Actions/Customers/DeletePersonalDataAction.php. Контракт: public/api-docs/v1/common/paths.yaml:31."
+      },
+      "points": [
+        [
+          2080,
+          150
+        ],
+        [
+          2080.0,
+          262.0
+        ],
+        [
+          2080.0,
+          374.0
+        ],
+        [
+          2080.0,
+          486.0
+        ],
+        [
+          2080.0,
+          493.7
+        ],
+        [
+          2073.7,
+          500.0
+        ],
+        [
+          2066.0,
+          500.0
+        ],
+        [
+          1815.33,
+          500.0
+        ],
+        [
+          1564.67,
+          500.0
+        ],
+        [
+          1314.0,
+          500.0
+        ],
+        [
+          1306.3,
+          500.0
+        ],
+        [
+          1300.0,
+          506.3
+        ],
+        [
+          1300.0,
+          514.0
+        ],
+        [
+          1300.0,
+          529.33
+        ],
+        [
+          1300.0,
+          544.67
+        ],
+        [
+          1300,
+          560
+        ]
+      ],
+      "labelBBox": {
+        "x": 1702,
+        "y": 478,
+        "width": 251,
+        "height": 35
+      },
+      "parent": null,
+      "relations": [
+        "voi9ha"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1145j6j",
+      "source": "kafka",
+      "target": "communication.communication_svc",
+      "label": "orders.fact.deliveries.1",
+      "points": [
+        [
+          1340,
+          1800
+        ],
+        [
+          1688.67,
+          1800.0
+        ],
+        [
+          2037.33,
+          1800.0
+        ],
+        [
+          2386.0,
+          1800.0
+        ],
+        [
+          2393.7,
+          1800.0
+        ],
+        [
+          2400.0,
+          1793.7
+        ],
+        [
+          2400.0,
+          1786.0
+        ],
+        [
+          2400.0,
+          1175.33
+        ],
+        [
+          2400.0,
+          564.67
+        ],
+        [
+          2400.0,
+          -46.0
+        ],
+        [
+          2400.0,
+          -53.7
+        ],
+        [
+          2393.7,
+          -60.0
+        ],
+        [
+          2386.0,
+          -60.0
+        ],
+        [
+          2028.67,
+          -60.0
+        ],
+        [
+          1671.33,
+          -60.0
+        ],
+        [
+          1314.0,
+          -60.0
+        ],
+        [
+          1306.3,
+          -60.0
+        ],
+        [
+          1300.0,
+          -53.7
+        ],
+        [
+          1300.0,
+          -46.0
+        ],
+        [
+          1300.0,
+          -30.67
+        ],
+        [
+          1300.0,
+          -15.33
+        ],
+        [
+          1300,
+          0
+        ]
+      ],
+      "labelBBox": {
+        "x": 2320,
+        "y": 807,
+        "width": 145,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "sm4kip",
+        "1q71y0e",
+        "1bbpgfj",
+        "h9gn9j",
+        "1xniqpy",
+        "1xp2yt",
+        "1ibr6f8",
+        "1kqttxf",
+        "123rveq",
+        "15f29mp",
+        "ms0b40",
+        "1311nm7",
+        "kdzp3i"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1b4jl3v",
+      "source": "kafka",
+      "target": "logistic.logistic_svc",
+      "label": "orders.fact.deliveries.1\nunits.fact.store-pickup-times.1",
+      "points": [
+        [
+          1020,
+          1760
+        ],
+        [
+          1004.67,
+          1760.0
+        ],
+        [
+          989.33,
+          1760.0
+        ],
+        [
+          974.0,
+          1760.0
+        ],
+        [
+          966.3,
+          1760.0
+        ],
+        [
+          960.0,
+          1753.7
+        ],
+        [
+          960.0,
+          1746.0
+        ],
+        [
+          960.0,
+          1395.33
+        ],
+        [
+          960.0,
+          1044.67
+        ],
+        [
+          960.0,
+          694.0
+        ],
+        [
+          960.0,
+          686.3
+        ],
+        [
+          966.3,
+          680.0
+        ],
+        [
+          974.0,
+          680.0
+        ],
+        [
+          989.33,
+          680.0
+        ],
+        [
+          1004.67,
+          680.0
+        ],
+        [
+          1020,
+          680
+        ]
+      ],
+      "labelBBox": {
+        "x": 858,
+        "y": 1418,
+        "width": 190,
+        "height": 35
+      },
+      "parent": null,
+      "relations": [
+        "pu1mzs",
+        "9bwf8r"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "4yjcdq",
+      "source": "kafka",
+      "target": "orders.oms",
+      "label": "logistic.fact.delivery-orders.1",
+      "description": {
+        "txt": "Подписка подтверждена: app/modules/orders/kafka/messages.go:15; bootstrap/kafka.go:14"
+      },
+      "points": [
+        [
+          1020,
+          1800
+        ],
+        [
+          778.0,
+          1800.0
+        ],
+        [
+          536.0,
+          1800.0
+        ],
+        [
+          294.0,
+          1800.0
+        ],
+        [
+          286.3,
+          1800.0
+        ],
+        [
+          280.0,
+          1793.7
+        ],
+        [
+          280.0,
+          1786.0
+        ],
+        [
+          280.0,
+          1620.67
+        ],
+        [
+          280.0,
+          1455.33
+        ],
+        [
+          280,
+          1290
+        ]
+      ],
+      "labelBBox": {
+        "x": 298,
+        "y": 1787,
+        "width": 181,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "gqiqpd"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "gherv4",
+      "source": "logistic.logistic_svc",
+      "target": "delivery_services",
+      "label": "Заказы на доставку",
+      "description": {
+        "txt": "Logistic обращается к службам доставки. Основание: PROJECT-MAP.md:90; projects/ensi/model/birdview-relations.c4."
+      },
+      "points": [
+        [
+          1340,
+          600
+        ],
+        [
+          1573.33,
+          600.0
+        ],
+        [
+          1806.67,
+          600.0
+        ],
+        [
+          2040,
+          600
+        ]
+      ],
+      "labelBBox": {
+        "x": 1615,
+        "y": 587,
+        "width": 136,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "72ernz"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "55x3j4",
+      "source": "logistic.logistic_svc",
+      "target": "files.files_cache",
+      "label": "Документы доставки",
+      "description": {
+        "txt": "Logistic хранит документы служб доставки через filesystem. Основание: Storage::disk в app/Domain/DeliveryServices/Actions/DeliveryServiceDocument/SaveDeliveryServiceDocumentFileAction.php."
+      },
+      "points": [
+        [
+          1020,
+          600
+        ],
+        [
+          786.67,
+          600.0
+        ],
+        [
+          553.33,
+          600.0
+        ],
+        [
+          320,
+          600
+        ]
+      ],
+      "labelBBox": {
+        "x": 593,
+        "y": 587,
+        "width": 140,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "1n740pf"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1yv2bkr",
+      "source": "logistic.logistic_svc",
+      "target": "kafka",
+      "label": "logistic.fact.delivery-orders.1",
+      "description": {
+        "txt": "Публикация подтверждена: app/Domain/Kafka/Actions/Send/SendDeliveryOrderEventAction.php:17"
+      },
+      "points": [
+        [
+          1340,
+          680
+        ],
+        [
+          1355.33,
+          680.0
+        ],
+        [
+          1370.67,
+          680.0
+        ],
+        [
+          1386.0,
+          680.0
+        ],
+        [
+          1393.7,
+          680.0
+        ],
+        [
+          1400.0,
+          686.3
+        ],
+        [
+          1400.0,
+          694.0
+        ],
+        [
+          1400.0,
+          1044.67
+        ],
+        [
+          1400.0,
+          1395.33
+        ],
+        [
+          1400.0,
+          1746.0
+        ],
+        [
+          1400.0,
+          1753.7
+        ],
+        [
+          1393.7,
+          1760.0
+        ],
+        [
+          1386.0,
+          1760.0
+        ],
+        [
+          1370.67,
+          1760.0
+        ],
+        [
+          1355.33,
+          1760.0
+        ],
+        [
+          1340,
+          1760
+        ]
+      ],
+      "labelBBox": {
+        "x": 1302,
+        "y": 1417,
+        "width": 181,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "1ty4vmq"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1jdvyr",
+      "source": "logistic.logistic_svc",
+      "target": "logistic.logistic_svc_db",
+      "label": "Хранение данных",
+      "description": {
+        "txt": "Сервис владеет своей БД: подтверждено миграцией и .env.example; не отдельный сетевой вызов. Основание: database/migrations; .env.example (DB_CONNECTION, DB_DATABASE)."
+      },
+      "points": [
+        [
+          1180,
+          710
+        ],
+        [
+          1180.0,
+          853.33
+        ],
+        [
+          1180.0,
+          996.67
+        ],
+        [
+          1180,
+          1140
+        ]
+      ],
+      "labelBBox": {
+        "x": 1114,
+        "y": 912,
+        "width": 117,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "1t0f1vk"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "er0ztr",
+      "source": "logistic.logistic_svc",
+      "target": "orders.oms",
+      "label": "GET orders/{id}\nPOST orders:search",
+      "points": [
+        [
+          1020,
+          640
+        ],
+        [
+          811.33,
+          640.0
+        ],
+        [
+          602.67,
+          640.0
+        ],
+        [
+          394.0,
+          640.0
+        ],
+        [
+          386.3,
+          640.0
+        ],
+        [
+          380.0,
+          646.3
+        ],
+        [
+          380.0,
+          654.0
+        ],
+        [
+          380.0,
+          824.67
+        ],
+        [
+          380.0,
+          995.33
+        ],
+        [
+          380.0,
+          1166.0
+        ],
+        [
+          380.0,
+          1173.7
+        ],
+        [
+          373.7,
+          1180.0
+        ],
+        [
+          366.0,
+          1180.0
+        ],
+        [
+          350.67,
+          1180.0
+        ],
+        [
+          335.33,
+          1180.0
+        ],
+        [
+          320,
+          1180
+        ]
+      ],
+      "labelBBox": {
+        "x": 327,
+        "y": 619,
+        "width": 132,
+        "height": 34
+      },
+      "parent": null,
+      "relations": [
+        "ya0nc5",
+        "1duq2f8"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "g2m0s1",
+      "source": "logistic.logistic_svc",
+      "target": "units.bu",
+      "label": "GET sellers/{id}\nGET stores/{id}",
+      "points": [
+        [
+          1340,
+          640
+        ],
+        [
+          1548.67,
+          640.0
+        ],
+        [
+          1757.33,
+          640.0
+        ],
+        [
+          1966.0,
+          640.0
+        ],
+        [
+          1973.7,
+          640.0
+        ],
+        [
+          1980.0,
+          646.3
+        ],
+        [
+          1980.0,
+          654.0
+        ],
+        [
+          1980.0,
+          824.67
+        ],
+        [
+          1980.0,
+          995.33
+        ],
+        [
+          1980.0,
+          1166.0
+        ],
+        [
+          1980.0,
+          1173.7
+        ],
+        [
+          1986.3,
+          1180.0
+        ],
+        [
+          1994.0,
+          1180.0
+        ],
+        [
+          2009.33,
+          1180.0
+        ],
+        [
+          2024.67,
+          1180.0
+        ],
+        [
+          2040,
+          1180
+        ]
+      ],
+      "labelBBox": {
+        "x": 1902,
+        "y": 619,
+        "width": 101,
+        "height": 34
+      },
+      "parent": null,
+      "relations": [
+        "452y2q",
+        "prgqlf"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "e9zdri",
+      "source": "orders.oms",
+      "target": "kafka",
+      "label": "orders.fact.deliveries.1",
+      "points": [
+        [
+          240,
+          1290
+        ],
+        [
+          240.0,
+          1468.67
+        ],
+        [
+          240.0,
+          1647.33
+        ],
+        [
+          240.0,
+          1826.0
+        ],
+        [
+          240.0,
+          1833.7
+        ],
+        [
+          246.3,
+          1840.0
+        ],
+        [
+          254.0,
+          1840.0
+        ],
+        [
+          509.33,
+          1840.0
+        ],
+        [
+          764.67,
+          1840.0
+        ],
+        [
+          1020,
+          1840
+        ]
+      ],
+      "labelBBox": {
+        "x": 276,
+        "y": 1827,
+        "width": 145,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "togxha",
+        "2xc4bj"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "z594og",
+      "source": "sales_channels.customer_api_gateway",
+      "target": "logistic.logistic_svc",
+      "label": "POST delivery-prices:checkout\nPOST delivery-prices:search-one",
+      "points": [
+        [
+          3100,
+          150
+        ],
+        [
+          3100.0,
+          248.67
+        ],
+        [
+          3100.0,
+          347.33
+        ],
+        [
+          3100.0,
+          446.0
+        ],
+        [
+          3100.0,
+          453.7
+        ],
+        [
+          3093.7,
+          460.0
+        ],
+        [
+          3086.0,
+          460.0
+        ],
+        [
+          2482.0,
+          460.0
+        ],
+        [
+          1878.0,
+          460.0
+        ],
+        [
+          1274.0,
+          460.0
+        ],
+        [
+          1266.3,
+          460.0
+        ],
+        [
+          1260.0,
+          466.3
+        ],
+        [
+          1260.0,
+          474.0
+        ],
+        [
+          1260.0,
+          502.67
+        ],
+        [
+          1260.0,
+          531.33
+        ],
+        [
+          1260,
+          560
+        ]
+      ],
+      "labelBBox": {
+        "x": 2173,
+        "y": 438,
+        "width": 210,
+        "height": 35
+      },
+      "parent": null,
+      "relations": [
+        "1iy61vl",
+        "2ckny8"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    }
+  ],
+  "_layout": "manual"
+}

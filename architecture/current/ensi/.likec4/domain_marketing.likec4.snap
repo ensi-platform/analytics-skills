@@ -1,0 +1,1407 @@
+{
+  "_type": "element",
+  "tags": null,
+  "links": null,
+  "viewOf": "marketing",
+  "_stage": "layouted",
+  "sourcePath": "views/generated/domains.c4",
+  "description": {
+    "txt": "Снимок 1.3 от 2026-12-29. Один сервис — один элемент; стек в technology. HTTP и Kafka подтверждены кодом, контекстные и хранилищные связи — курируемые. Методы и доказательства — в docs/marketing.md."
+  },
+  "title": "Marketing: контейнеры и потоки",
+  "id": "domain_marketing",
+  "autoLayout": {
+    "direction": "TB"
+  },
+  "hash": "TzACvhqYJZMjGLZGVR4pEEfn7xo9gkFD_oypuP-2upM",
+  "bounds": {
+    "x": -560,
+    "y": -80.0,
+    "width": 3480,
+    "height": 2550.0
+  },
+  "nodes": [
+    {
+      "id": "backoffice.admin_gui_backend",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [],
+      "outEdges": [
+        "1nr5frc"
+      ],
+      "title": "Admin GUI Backend",
+      "modelRef": "backoffice.admin_gui_backend",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "BFF административной панели"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": -520,
+      "y": 0,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 48,
+        "y": 42,
+        "width": 224,
+        "height": 66
+      }
+    },
+    {
+      "id": "orders.oms",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [],
+      "outEdges": [
+        "e9zdri"
+      ],
+      "title": "OMS",
+      "modelRef": "orders.oms",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Заказы и оплаты, включая платёжные шлюзы; статусы, возвраты, отгрузки"
+      },
+      "tags": [],
+      "technology": "Go",
+      "kind": "service",
+      "x": 2040,
+      "y": 2280,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 1,
+        "y": 32,
+        "width": 317,
+        "height": 85
+      }
+    },
+    {
+      "id": "kafka",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1td97iz",
+        "e9zdri"
+      ],
+      "outEdges": [
+        "puuz8x",
+        "1v3361f",
+        "1145j6j",
+        "1nvp361",
+        "38zxaz",
+        "2yt3ie"
+      ],
+      "title": "Apache Kafka",
+      "modelRef": "kafka",
+      "shape": "queue",
+      "color": "platform_part",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Шина событий платформы"
+      },
+      "tags": [],
+      "technology": "Kafka",
+      "kind": "infra_part",
+      "x": 1020,
+      "y": 1720,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 70,
+        "y": 41,
+        "width": 179,
+        "height": 67
+      }
+    },
+    {
+      "id": "catalog.catalog_cache",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "puuz8x"
+      ],
+      "outEdges": [
+        "q0gpk0"
+      ],
+      "title": "Catalog Cache",
+      "modelRef": "catalog.catalog_cache",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Агрегированные данные каталога и индекс для поиска"
+      },
+      "tags": [],
+      "technology": "Go",
+      "kind": "service",
+      "x": 520,
+      "y": 0,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": -11,
+        "y": 33,
+        "width": 342,
+        "height": 84
+      }
+    },
+    {
+      "id": "catalog.feed",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1v3361f"
+      ],
+      "outEdges": [
+        "1m1icua"
+      ],
+      "title": "Feed",
+      "modelRef": "catalog.feed",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Товарные фиды сторонним площадкам и синхронизация с Ensi Cloud"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 1520,
+      "y": 0,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 20,
+        "y": 33,
+        "width": 279,
+        "height": 84
+      }
+    },
+    {
+      "id": "communication.communication_svc",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1145j6j"
+      ],
+      "outEdges": [],
+      "title": "Communication Manager",
+      "modelRef": "communication.communication_svc",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Уведомления по событиям платформы"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 0,
+      "y": 2280,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 26,
+        "y": 42,
+        "width": 267,
+        "height": 66
+      }
+    },
+    {
+      "id": "customers.crm",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1nvp361"
+      ],
+      "outEdges": [],
+      "title": "CRM",
+      "modelRef": "customers.crm",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Взаимодействие с покупателями и их действия"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 1020,
+      "y": 2280,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": -11,
+        "y": 42,
+        "width": 342,
+        "height": 66
+      }
+    },
+    {
+      "id": "orders.baskets",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "2yt3ie"
+      ],
+      "outEdges": [
+        "1imzw47"
+      ],
+      "title": "Baskets",
+      "modelRef": "orders.baskets",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Корзины покупателей"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 2560,
+      "y": 0,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 81,
+        "y": 42,
+        "width": 158,
+        "height": 66
+      }
+    },
+    {
+      "id": "@gr1",
+      "parent": null,
+      "kind": "@group",
+      "title": "Домен Marketing",
+      "color": "primary",
+      "shape": "rectangle",
+      "children": [
+        "marketing.marketing_svc",
+        "marketing.marketing_svc_db"
+      ],
+      "inEdges": [
+        "1nr5frc",
+        "q0gpk0",
+        "1m1icua",
+        "38zxaz",
+        "1imzw47"
+      ],
+      "outEdges": [
+        "1td97iz"
+      ],
+      "level": 0,
+      "depth": 1,
+      "tags": [],
+      "style": {
+        "border": "dashed",
+        "opacity": 15
+      },
+      "x": 900,
+      "y": 400,
+      "width": 560,
+      "height": 1010,
+      "labelBBox": {
+        "x": 24,
+        "y": 16,
+        "width": 104,
+        "height": 15
+      }
+    },
+    {
+      "id": "marketing.marketing_svc",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "1nr5frc",
+        "q0gpk0",
+        "1m1icua",
+        "38zxaz",
+        "1imzw47"
+      ],
+      "outEdges": [
+        "1td97iz",
+        "1so0lv"
+      ],
+      "title": "Marketing",
+      "modelRef": "marketing.marketing_svc",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Акции, скидки, промокоды"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 1020,
+      "y": 560,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 66,
+        "y": 42,
+        "width": 187,
+        "height": 66
+      }
+    },
+    {
+      "id": "marketing.marketing_svc_db",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "1so0lv"
+      ],
+      "outEdges": [],
+      "title": "Marketing DB",
+      "modelRef": "marketing.marketing_svc_db",
+      "shape": "cylinder",
+      "color": "platform_part",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "База marketing_marketing. Владение: database/migrations, .env.example:15,18."
+      },
+      "tags": [],
+      "technology": "PostgreSQL",
+      "kind": "datastore",
+      "x": 1020,
+      "y": 1140,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 18,
+        "y": 33,
+        "width": 283,
+        "height": 84
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "1nr5frc",
+      "source": "backoffice.admin_gui_backend",
+      "target": "marketing.marketing_svc",
+      "label": "15 методов, список по клику\ndiscounts: 10, promo-codes: 5",
+      "points": [
+        [
+          -240,
+          150
+        ],
+        [
+          -240.0,
+          295.33
+        ],
+        [
+          -240.0,
+          440.67
+        ],
+        [
+          -240.0,
+          586.0
+        ],
+        [
+          -240.0,
+          593.7
+        ],
+        [
+          -233.7,
+          600.0
+        ],
+        [
+          -226.0,
+          600.0
+        ],
+        [
+          189.33,
+          600.0
+        ],
+        [
+          604.67,
+          600.0
+        ],
+        [
+          1020,
+          600
+        ]
+      ],
+      "labelBBox": {
+        "x": 60,
+        "y": 579,
+        "width": 195,
+        "height": 34
+      },
+      "parent": null,
+      "relations": [
+        "1oj055g",
+        "1vg684y",
+        "pphkwj",
+        "hqd8mo",
+        "mz4f9t",
+        "1610x12",
+        "ac9sn",
+        "1rcbzhw",
+        "1wl3651",
+        "czd9dm",
+        "169so4b",
+        "1qmo6pf",
+        "ts8xzm",
+        "gidmb5",
+        "4om6o"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "q0gpk0",
+      "source": "catalog.catalog_cache",
+      "target": "marketing.marketing_svc",
+      "label": "POST calculators/catalog",
+      "description": {
+        "txt": "Рассчитать скидки для каталога. Вызов: app/modules/discounts/actions/calculate_discounts.go. Контракт: public/api-docs/v1/calculators/paths.yaml:5."
+      },
+      "points": [
+        [
+          840,
+          120
+        ],
+        [
+          908.67,
+          120.0
+        ],
+        [
+          977.33,
+          120.0
+        ],
+        [
+          1046.0,
+          120.0
+        ],
+        [
+          1053.7,
+          120.0
+        ],
+        [
+          1060.0,
+          126.3
+        ],
+        [
+          1060.0,
+          134.0
+        ],
+        [
+          1060.0,
+          276.0
+        ],
+        [
+          1060.0,
+          418.0
+        ],
+        [
+          1060,
+          560
+        ]
+      ],
+      "labelBBox": {
+        "x": 972,
+        "y": 217,
+        "width": 162,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "1xzqmo"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1m1icua",
+      "source": "catalog.feed",
+      "target": "marketing.marketing_svc",
+      "label": "POST calculators/catalog",
+      "description": {
+        "txt": "Рассчитать скидки для каталога. Вызов: app/Domain/Discounts/Actions/CalculateDiscountsAction.php. Контракт: public/api-docs/v1/calculators/paths.yaml:5."
+      },
+      "points": [
+        [
+          1520,
+          120
+        ],
+        [
+          1451.33,
+          120.0
+        ],
+        [
+          1382.67,
+          120.0
+        ],
+        [
+          1314.0,
+          120.0
+        ],
+        [
+          1306.3,
+          120.0
+        ],
+        [
+          1300.0,
+          126.3
+        ],
+        [
+          1300.0,
+          134.0
+        ],
+        [
+          1300.0,
+          276.0
+        ],
+        [
+          1300.0,
+          418.0
+        ],
+        [
+          1300,
+          560
+        ]
+      ],
+      "labelBBox": {
+        "x": 1262,
+        "y": 107,
+        "width": 162,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "jdk54j"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "puuz8x",
+      "source": "kafka",
+      "target": "catalog.catalog_cache",
+      "label": "marketing.command.discount-catalog-calculate.1",
+      "points": [
+        [
+          1020,
+          1800
+        ],
+        [
+          951.33,
+          1800.0
+        ],
+        [
+          882.67,
+          1800.0
+        ],
+        [
+          814.0,
+          1800.0
+        ],
+        [
+          806.3,
+          1800.0
+        ],
+        [
+          800.0,
+          1793.7
+        ],
+        [
+          800.0,
+          1786.0
+        ],
+        [
+          800.0,
+          1240.67
+        ],
+        [
+          800.0,
+          695.33
+        ],
+        [
+          800,
+          150
+        ]
+      ],
+      "labelBBox": {
+        "x": 639,
+        "y": 1452,
+        "width": 308,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "1dwtcfa",
+        "16wsyqx",
+        "1gdoqaw",
+        "16mg9he",
+        "in24lf",
+        "tmn56o",
+        "1gqfikh",
+        "1hcc7ba",
+        "tcy2fb",
+        "14cj30k",
+        "1rgbged",
+        "196ebyi",
+        "l7072j",
+        "kll2xv",
+        "17jwz8i"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1v3361f",
+      "source": "kafka",
+      "target": "catalog.feed",
+      "label": "marketing.command.discount-catalog-calculate.1",
+      "points": [
+        [
+          1340,
+          1800
+        ],
+        [
+          1408.67,
+          1800.0
+        ],
+        [
+          1477.33,
+          1800.0
+        ],
+        [
+          1546.0,
+          1800.0
+        ],
+        [
+          1553.7,
+          1800.0
+        ],
+        [
+          1560.0,
+          1793.7
+        ],
+        [
+          1560.0,
+          1786.0
+        ],
+        [
+          1560.0,
+          1240.67
+        ],
+        [
+          1560.0,
+          695.33
+        ],
+        [
+          1560,
+          150
+        ]
+      ],
+      "labelBBox": {
+        "x": 1399,
+        "y": 1452,
+        "width": 308,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "1nn641v",
+        "hoq8iq",
+        "17nt5mt",
+        "1pda3o",
+        "1egwrrb",
+        "8igw86",
+        "16zar0p",
+        "10uvhk",
+        "4w90ni",
+        "a00kmn",
+        "1x43he4",
+        "ffdu3x",
+        "e2icy2"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1145j6j",
+      "source": "kafka",
+      "target": "communication.communication_svc",
+      "label": "orders.fact.orders.1",
+      "points": [
+        [
+          1020,
+          1840
+        ],
+        [
+          778.0,
+          1840.0
+        ],
+        [
+          536.0,
+          1840.0
+        ],
+        [
+          294.0,
+          1840.0
+        ],
+        [
+          286.3,
+          1840.0
+        ],
+        [
+          280.0,
+          1846.3
+        ],
+        [
+          280.0,
+          1854.0
+        ],
+        [
+          280.0,
+          1996.0
+        ],
+        [
+          280.0,
+          2138.0
+        ],
+        [
+          280,
+          2280
+        ]
+      ],
+      "labelBBox": {
+        "x": 360,
+        "y": 1827,
+        "width": 125,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "sm4kip",
+        "1q71y0e",
+        "1bbpgfj",
+        "h9gn9j",
+        "1xniqpy",
+        "1xp2yt",
+        "1ibr6f8",
+        "1kqttxf",
+        "123rveq",
+        "15f29mp",
+        "ms0b40",
+        "1311nm7",
+        "kdzp3i"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1nvp361",
+      "source": "kafka",
+      "target": "customers.crm",
+      "label": "orders.fact.orders.1",
+      "points": [
+        [
+          1180,
+          1870
+        ],
+        [
+          1180.0,
+          2006.67
+        ],
+        [
+          1180.0,
+          2143.33
+        ],
+        [
+          1180,
+          2280
+        ]
+      ],
+      "labelBBox": {
+        "x": 1110,
+        "y": 2062,
+        "width": 125,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "i6vj9a",
+        "p7su2l"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "38zxaz",
+      "source": "kafka",
+      "target": "marketing.marketing_svc",
+      "label": "orders.fact.orders.1",
+      "description": {
+        "txt": "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/Orders/ListenOrderAction.php:11; config/kafka-consumer.php:17"
+      },
+      "points": [
+        [
+          1020,
+          1760
+        ],
+        [
+          1004.67,
+          1760.0
+        ],
+        [
+          989.33,
+          1760.0
+        ],
+        [
+          974.0,
+          1760.0
+        ],
+        [
+          966.3,
+          1760.0
+        ],
+        [
+          960.0,
+          1753.7
+        ],
+        [
+          960.0,
+          1746.0
+        ],
+        [
+          960.0,
+          1395.33
+        ],
+        [
+          960.0,
+          1044.67
+        ],
+        [
+          960.0,
+          694.0
+        ],
+        [
+          960.0,
+          686.3
+        ],
+        [
+          966.3,
+          680.0
+        ],
+        [
+          974.0,
+          680.0
+        ],
+        [
+          989.33,
+          680.0
+        ],
+        [
+          1004.67,
+          680.0
+        ],
+        [
+          1020,
+          680
+        ]
+      ],
+      "labelBBox": {
+        "x": 890,
+        "y": 1417,
+        "width": 125,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "z8prvu"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "2yt3ie",
+      "source": "kafka",
+      "target": "orders.baskets",
+      "label": "orders.fact.orders.1",
+      "description": {
+        "txt": "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/ListenOrderAction.php:13; config/kafka-consumer.php:16"
+      },
+      "points": [
+        [
+          1300,
+          1870
+        ],
+        [
+          1300.0,
+          1875.33
+        ],
+        [
+          1300.0,
+          1880.67
+        ],
+        [
+          1300.0,
+          1886.0
+        ],
+        [
+          1300.0,
+          1893.7
+        ],
+        [
+          1306.3,
+          1900.0
+        ],
+        [
+          1314.0,
+          1900.0
+        ],
+        [
+          1738.0,
+          1900.0
+        ],
+        [
+          2162.0,
+          1900.0
+        ],
+        [
+          2586.0,
+          1900.0
+        ],
+        [
+          2593.7,
+          1900.0
+        ],
+        [
+          2600.0,
+          1893.7
+        ],
+        [
+          2600.0,
+          1886.0
+        ],
+        [
+          2600.0,
+          1307.33
+        ],
+        [
+          2600.0,
+          728.67
+        ],
+        [
+          2600,
+          150
+        ]
+      ],
+      "labelBBox": {
+        "x": 2530,
+        "y": 1677,
+        "width": 125,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "1032fso"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1td97iz",
+      "source": "marketing.marketing_svc",
+      "target": "kafka",
+      "label": "marketing.command.discount-catalog-calculate.1",
+      "description": {
+        "txt": "Публикация подтверждена: app/Domain/Kafka/Messages/Send/ModelEvent/DiscountCatalogCalculateMessage.php:23"
+      },
+      "points": [
+        [
+          1340,
+          680
+        ],
+        [
+          1355.33,
+          680.0
+        ],
+        [
+          1370.67,
+          680.0
+        ],
+        [
+          1386.0,
+          680.0
+        ],
+        [
+          1393.7,
+          680.0
+        ],
+        [
+          1400.0,
+          686.3
+        ],
+        [
+          1400.0,
+          694.0
+        ],
+        [
+          1400.0,
+          1044.67
+        ],
+        [
+          1400.0,
+          1395.33
+        ],
+        [
+          1400.0,
+          1746.0
+        ],
+        [
+          1400.0,
+          1753.7
+        ],
+        [
+          1393.7,
+          1760.0
+        ],
+        [
+          1386.0,
+          1760.0
+        ],
+        [
+          1370.67,
+          1760.0
+        ],
+        [
+          1355.33,
+          1760.0
+        ],
+        [
+          1340,
+          1760
+        ]
+      ],
+      "labelBBox": {
+        "x": 1239,
+        "y": 1417,
+        "width": 308,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "lggf6r"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1so0lv",
+      "source": "marketing.marketing_svc",
+      "target": "marketing.marketing_svc_db",
+      "label": "Хранение данных",
+      "description": {
+        "txt": "Сервис владеет своей БД: подтверждено миграцией и .env.example; не отдельный сетевой вызов. Основание: database/migrations; .env.example (DB_CONNECTION, DB_DATABASE)."
+      },
+      "points": [
+        [
+          1180,
+          710
+        ],
+        [
+          1180.0,
+          853.33
+        ],
+        [
+          1180.0,
+          996.67
+        ],
+        [
+          1180,
+          1140
+        ]
+      ],
+      "labelBBox": {
+        "x": 1114,
+        "y": 912,
+        "width": 117,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "56hpwn"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1imzw47",
+      "source": "orders.baskets",
+      "target": "marketing.marketing_svc",
+      "label": "POST calculators/checkout\nPOST promo-codes:check",
+      "points": [
+        [
+          2600,
+          0
+        ],
+        [
+          2600.0,
+          -8.67
+        ],
+        [
+          2600.0,
+          -17.33
+        ],
+        [
+          2600.0,
+          -26.0
+        ],
+        [
+          2600.0,
+          -33.7
+        ],
+        [
+          2593.7,
+          -40.0
+        ],
+        [
+          2586.0,
+          -40.0
+        ],
+        [
+          2148.67,
+          -40.0
+        ],
+        [
+          1711.33,
+          -40.0
+        ],
+        [
+          1274.0,
+          -40.0
+        ],
+        [
+          1266.3,
+          -40.0
+        ],
+        [
+          1260.0,
+          -33.7
+        ],
+        [
+          1260.0,
+          -26.0
+        ],
+        [
+          1260.0,
+          169.33
+        ],
+        [
+          1260.0,
+          364.67
+        ],
+        [
+          1260,
+          560
+        ]
+      ],
+      "labelBBox": {
+        "x": 1556,
+        "y": -61,
+        "width": 173,
+        "height": 34
+      },
+      "parent": null,
+      "relations": [
+        "ppb5z5",
+        "15xw6g2"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "e9zdri",
+      "source": "orders.oms",
+      "target": "kafka",
+      "label": "orders.fact.orders.1",
+      "points": [
+        [
+          2080,
+          2280
+        ],
+        [
+          2080.0,
+          2138.0
+        ],
+        [
+          2080.0,
+          1996.0
+        ],
+        [
+          2080.0,
+          1854.0
+        ],
+        [
+          2080.0,
+          1846.3
+        ],
+        [
+          2073.7,
+          1840.0
+        ],
+        [
+          2066.0,
+          1840.0
+        ],
+        [
+          1824.0,
+          1840.0
+        ],
+        [
+          1582.0,
+          1840.0
+        ],
+        [
+          1340,
+          1840
+        ]
+      ],
+      "labelBBox": {
+        "x": 1860,
+        "y": 1827,
+        "width": 125,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "togxha",
+        "2xc4bj"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    }
+  ],
+  "_layout": "manual"
+}

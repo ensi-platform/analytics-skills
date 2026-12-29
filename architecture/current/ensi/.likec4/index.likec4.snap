@@ -1,0 +1,5978 @@
+{
+  "_type": "element",
+  "tags": null,
+  "links": null,
+  "_stage": "layouted",
+  "sourcePath": "views/birdview.c4",
+  "description": {
+    "txt": "Снимок 1.3 от 2026-12-29. Домены, пользователи и внешние системы. Синяя стрелка — HTTP, оранжевая — Kafka (в том числе направления с обоими транспортами)."
+  },
+  "title": "Ensi: домены платформы",
+  "id": "index",
+  "autoLayout": {
+    "direction": "TB"
+  },
+  "hash": "3FjK3cjua5jaSK3pScZXytbqOonxlqU745IyVRAmvVQ",
+  "bounds": {
+    "x": -40,
+    "y": -40,
+    "width": 4300,
+    "height": 2660
+  },
+  "nodes": [
+    {
+      "id": "buyer",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [],
+      "outEdges": [
+        "1tlgius"
+      ],
+      "title": "Покупатель",
+      "modelRef": "buyer",
+      "shape": "person",
+      "color": "platform_external",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Пользуется сайтом или мобильным приложением"
+      },
+      "tags": [],
+      "kind": "actor",
+      "x": 1160,
+      "y": 0,
+      "width": 320,
+      "height": 180,
+      "labelBBox": {
+        "x": -13,
+        "y": 66,
+        "width": 346,
+        "height": 47
+      }
+    },
+    {
+      "id": "employee",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [],
+      "outEdges": [
+        "6ejp37"
+      ],
+      "title": "Сотрудник",
+      "modelRef": "employee",
+      "shape": "person",
+      "color": "platform_external",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Работает в административной панели"
+      },
+      "tags": [],
+      "kind": "actor",
+      "x": 2100,
+      "y": 0,
+      "width": 320,
+      "height": 180,
+      "labelBBox": {
+        "x": 22,
+        "y": 66,
+        "width": 275,
+        "height": 47
+      }
+    },
+    {
+      "id": "seller",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [],
+      "outEdges": [
+        "2u0ao0"
+      ],
+      "title": "Продавец",
+      "modelRef": "seller",
+      "shape": "person",
+      "color": "platform_external",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Работает в кабинете продавца"
+      },
+      "tags": [],
+      "kind": "actor",
+      "x": 2580,
+      "y": 0,
+      "width": 320,
+      "height": 180,
+      "labelBBox": {
+        "x": 47,
+        "y": 66,
+        "width": 225,
+        "height": 47
+      }
+    },
+    {
+      "id": "@gr1",
+      "parent": null,
+      "kind": "@group",
+      "title": "Платформа Ensi",
+      "color": "primary",
+      "shape": "rectangle",
+      "children": [
+        "sales_channels",
+        "backoffice",
+        "orders",
+        "reviews",
+        "logistic",
+        "catalog",
+        "customers",
+        "cms",
+        "marketing",
+        "units",
+        "communication",
+        "files"
+      ],
+      "inEdges": [
+        "1tlgius",
+        "6ejp37",
+        "2u0ao0"
+      ],
+      "outEdges": [
+        "l10q12",
+        "1kwe9v9",
+        "ikvkru",
+        "3ad7nr",
+        "1apbyjd"
+      ],
+      "level": 0,
+      "depth": 1,
+      "tags": [],
+      "style": {
+        "border": "dashed",
+        "opacity": 15
+      },
+      "x": 560,
+      "y": 260,
+      "width": 3060,
+      "height": 2020,
+      "labelBBox": {
+        "x": 24,
+        "y": 16,
+        "width": 88,
+        "height": 15
+      }
+    },
+    {
+      "id": "sales_channels",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "1tlgius"
+      ],
+      "outEdges": [
+        "1b0vwn2",
+        "6s9j5c",
+        "11tmve5",
+        "ku4kd6",
+        "1iijve8",
+        "bji2uc",
+        "dx8adp",
+        "1kijqjc",
+        "1kapuxk"
+      ],
+      "title": "Sales channels",
+      "modelRef": "sales_channels",
+      "shape": "rectangle",
+      "color": "platform_domain",
+      "style": {
+        "opacity": 8,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Клиентские приложения и их собственный BFF"
+      },
+      "tags": [],
+      "kind": "domain",
+      "navigateTo": "domain_sales_channels",
+      "x": 1060,
+      "y": 480,
+      "width": 520,
+      "height": 180,
+      "labelBBox": {
+        "x": 91,
+        "y": 66,
+        "width": 337,
+        "height": 47
+      }
+    },
+    {
+      "id": "backoffice",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "6ejp37",
+        "2u0ao0"
+      ],
+      "outEdges": [
+        "1egasdu",
+        "11hafzw",
+        "7tolgh",
+        "1n171p2",
+        "1wyzy0s",
+        "11j8kg5",
+        "ez3ay0",
+        "37qzlt",
+        "vgixxw",
+        "v37oyc"
+      ],
+      "title": "Backoffice",
+      "modelRef": "backoffice",
+      "shape": "rectangle",
+      "color": "platform_domain",
+      "style": {
+        "opacity": 8,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Интерфейсы сотрудников и продавцов и их BFF"
+      },
+      "tags": [],
+      "kind": "domain",
+      "navigateTo": "domain_backoffice",
+      "x": 2200,
+      "y": 480,
+      "width": 600,
+      "height": 180,
+      "labelBBox": {
+        "x": 129,
+        "y": 66,
+        "width": 341,
+        "height": 47
+      }
+    },
+    {
+      "id": "orders",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "6s9j5c",
+        "11hafzw",
+        "68qjrr",
+        "1kzs880"
+      ],
+      "outEdges": [
+        "ikvkru",
+        "6ut3vo",
+        "1dbykdz",
+        "56z5ds",
+        "xu2ehf",
+        "16dnvb",
+        "a5m62q"
+      ],
+      "title": "Orders",
+      "modelRef": "orders",
+      "shape": "rectangle",
+      "color": "platform_domain",
+      "style": {
+        "opacity": 8,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Корзины, заказы и их оплата"
+      },
+      "tags": [],
+      "kind": "domain",
+      "navigateTo": "domain_orders",
+      "x": 2340,
+      "y": 960,
+      "width": 320,
+      "height": 180,
+      "labelBBox": {
+        "x": 56,
+        "y": 66,
+        "width": 208,
+        "height": 47
+      }
+    },
+    {
+      "id": "reviews",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "bji2uc",
+        "ez3ay0"
+      ],
+      "outEdges": [
+        "13t2oi8",
+        "6eu110"
+      ],
+      "title": "Reviews",
+      "modelRef": "reviews",
+      "shape": "rectangle",
+      "color": "platform_domain",
+      "style": {
+        "opacity": 8,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Отзывы о товарах и продавцах"
+      },
+      "tags": [],
+      "kind": "domain",
+      "navigateTo": "domain_reviews",
+      "x": 1560,
+      "y": 1440,
+      "width": 320,
+      "height": 180,
+      "labelBBox": {
+        "x": 49,
+        "y": 66,
+        "width": 221,
+        "height": 47
+      }
+    },
+    {
+      "id": "payment_gateway",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "ikvkru"
+      ],
+      "outEdges": [],
+      "title": "Внешний платёжный шлюз",
+      "modelRef": "payment_gateway",
+      "shape": "rectangle",
+      "color": "platform_external",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Sber, Tinkoff и другие"
+      },
+      "tags": [],
+      "kind": "external",
+      "x": 3900,
+      "y": 960,
+      "width": 320,
+      "height": 180,
+      "labelBBox": {
+        "x": 41,
+        "y": 66,
+        "width": 237,
+        "height": 47
+      }
+    },
+    {
+      "id": "logistic",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "11tmve5",
+        "7tolgh",
+        "1dbykdz"
+      ],
+      "outEdges": [
+        "3ad7nr",
+        "68qjrr",
+        "2r8l0f",
+        "2i4fq7"
+      ],
+      "title": "Logistic",
+      "modelRef": "logistic",
+      "shape": "rectangle",
+      "color": "platform_domain",
+      "style": {
+        "opacity": 8,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Доставка заказов"
+      },
+      "tags": [],
+      "kind": "domain",
+      "navigateTo": "domain_logistic",
+      "x": 3120,
+      "y": 1440,
+      "width": 320,
+      "height": 180,
+      "labelBBox": {
+        "x": 93,
+        "y": 66,
+        "width": 133,
+        "height": 47
+      }
+    },
+    {
+      "id": "catalog",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "1b0vwn2",
+        "1egasdu",
+        "6ut3vo",
+        "j9balq",
+        "6xb4jo",
+        "uqwc8t",
+        "13t2oi8",
+        "1lsftv0"
+      ],
+      "outEdges": [
+        "l10q12",
+        "1kwe9v9",
+        "hslb8u",
+        "ufjnic",
+        "9xtz7h",
+        "13i7zfw",
+        "13wzai4"
+      ],
+      "title": "Catalog",
+      "modelRef": "catalog",
+      "shape": "rectangle",
+      "color": "platform_domain",
+      "style": {
+        "opacity": 8,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Товарный контент, предложения, поиск и фиды"
+      },
+      "tags": [],
+      "kind": "domain",
+      "navigateTo": "domain_catalog",
+      "x": 740,
+      "y": 960,
+      "width": 400,
+      "height": 180,
+      "labelBBox": {
+        "x": 33,
+        "y": 66,
+        "width": 333,
+        "height": 47
+      }
+    },
+    {
+      "id": "delivery_services",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "3ad7nr"
+      ],
+      "outEdges": [],
+      "title": "Службы доставки",
+      "modelRef": "delivery_services",
+      "shape": "rectangle",
+      "color": "platform_external",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "СДЭК, 5Post, Boxberry и другие"
+      },
+      "tags": [],
+      "kind": "external",
+      "x": 3900,
+      "y": 1440,
+      "width": 320,
+      "height": 180,
+      "labelBBox": {
+        "x": 50,
+        "y": 66,
+        "width": 219,
+        "height": 47
+      }
+    },
+    {
+      "id": "ensi_cloud",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "l10q12"
+      ],
+      "outEdges": [],
+      "title": "Ensi Cloud",
+      "modelRef": "ensi_cloud",
+      "shape": "rectangle",
+      "color": "platform_external",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Облачная платформа Ensi"
+      },
+      "tags": [],
+      "kind": "external",
+      "x": 0,
+      "y": 960,
+      "width": 320,
+      "height": 180,
+      "labelBBox": {
+        "x": 68,
+        "y": 66,
+        "width": 183,
+        "height": 47
+      }
+    },
+    {
+      "id": "marketplaces",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1kwe9v9"
+      ],
+      "outEdges": [],
+      "title": "Сторонние площадки",
+      "modelRef": "marketplaces",
+      "shape": "rectangle",
+      "color": "platform_external",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Внешние площадки, куда публикуются фиды"
+      },
+      "tags": [],
+      "kind": "external",
+      "x": 0,
+      "y": 1440,
+      "width": 320,
+      "height": 180,
+      "labelBBox": {
+        "x": 6,
+        "y": 66,
+        "width": 308,
+        "height": 47
+      }
+    },
+    {
+      "id": "customers",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "ku4kd6",
+        "1n171p2",
+        "hslb8u",
+        "56z5ds",
+        "6eu110",
+        "1wfgah4"
+      ],
+      "outEdges": [
+        "j9balq",
+        "1kzs880",
+        "3m8bvh",
+        "7x6kqw",
+        "8by2bs"
+      ],
+      "title": "Customers",
+      "modelRef": "customers",
+      "shape": "rectangle",
+      "color": "platform_domain",
+      "style": {
+        "opacity": 8,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Покупатели и их контекст"
+      },
+      "tags": [],
+      "kind": "domain",
+      "navigateTo": "domain_customers",
+      "x": 2340,
+      "y": 1440,
+      "width": 320,
+      "height": 180,
+      "labelBBox": {
+        "x": 64,
+        "y": 66,
+        "width": 192,
+        "height": 47
+      }
+    },
+    {
+      "id": "cms",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "1iijve8",
+        "1wyzy0s",
+        "ufjnic"
+      ],
+      "outEdges": [
+        "6xb4jo",
+        "1ln20pu"
+      ],
+      "title": "CMS",
+      "modelRef": "cms",
+      "shape": "rectangle",
+      "color": "platform_domain",
+      "style": {
+        "opacity": 8,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Нетоварный контент"
+      },
+      "tags": [],
+      "kind": "domain",
+      "navigateTo": "domain_cms",
+      "x": 780,
+      "y": 1440,
+      "width": 320,
+      "height": 180,
+      "labelBBox": {
+        "x": 85,
+        "y": 66,
+        "width": 150,
+        "height": 47
+      }
+    },
+    {
+      "id": "marketing",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "11j8kg5",
+        "9xtz7h",
+        "xu2ehf"
+      ],
+      "outEdges": [
+        "uqwc8t"
+      ],
+      "title": "Marketing",
+      "modelRef": "marketing",
+      "shape": "rectangle",
+      "color": "platform_domain",
+      "style": {
+        "opacity": 8,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Маркетинговые активности"
+      },
+      "tags": [],
+      "kind": "domain",
+      "navigateTo": "domain_marketing",
+      "x": 1560,
+      "y": 960,
+      "width": 320,
+      "height": 180,
+      "labelBBox": {
+        "x": 60,
+        "y": 66,
+        "width": 200,
+        "height": 47
+      }
+    },
+    {
+      "id": "units",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "1kijqjc",
+        "vgixxw",
+        "13i7zfw",
+        "2r8l0f",
+        "7x6kqw"
+      ],
+      "outEdges": [
+        "1lsftv0",
+        "1wfgah4",
+        "1hi1na7",
+        "10t05l6"
+      ],
+      "title": "Units",
+      "modelRef": "units",
+      "shape": "rectangle",
+      "color": "platform_domain",
+      "style": {
+        "opacity": 8,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Магазины, склады, сотрудники и продавцы"
+      },
+      "tags": [],
+      "kind": "domain",
+      "navigateTo": "domain_units",
+      "x": 1560,
+      "y": 1920,
+      "width": 320,
+      "height": 180,
+      "labelBBox": {
+        "x": 8,
+        "y": 66,
+        "width": 304,
+        "height": 47
+      }
+    },
+    {
+      "id": "communication",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "dx8adp",
+        "37qzlt",
+        "16dnvb",
+        "3m8bvh",
+        "1hi1na7"
+      ],
+      "outEdges": [
+        "1apbyjd",
+        "g5k4f3"
+      ],
+      "title": "Communication",
+      "modelRef": "communication",
+      "shape": "rectangle",
+      "color": "platform_domain",
+      "style": {
+        "opacity": 8,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Коммуникации с пользователями"
+      },
+      "tags": [],
+      "kind": "domain",
+      "navigateTo": "domain_communication",
+      "x": 2340,
+      "y": 1920,
+      "width": 320,
+      "height": 180,
+      "labelBBox": {
+        "x": 41,
+        "y": 66,
+        "width": 237,
+        "height": 47
+      }
+    },
+    {
+      "id": "mail_server",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1apbyjd"
+      ],
+      "outEdges": [],
+      "title": "Почтовый сервер",
+      "modelRef": "mail_server",
+      "shape": "rectangle",
+      "color": "platform_external",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Отправка электронной почты"
+      },
+      "tags": [],
+      "kind": "external",
+      "x": 2340,
+      "y": 2400,
+      "width": 320,
+      "height": 180,
+      "labelBBox": {
+        "x": 54,
+        "y": 66,
+        "width": 212,
+        "height": 47
+      }
+    },
+    {
+      "id": "files",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "1kapuxk",
+        "v37oyc",
+        "13wzai4",
+        "a5m62q",
+        "2i4fq7",
+        "8by2bs",
+        "1ln20pu",
+        "g5k4f3",
+        "10t05l6"
+      ],
+      "outEdges": [],
+      "title": "Files",
+      "modelRef": "files",
+      "shape": "rectangle",
+      "color": "platform_domain",
+      "style": {
+        "opacity": 8,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Хранение файлов и выдача изображений с ресайзом"
+      },
+      "tags": [],
+      "kind": "domain",
+      "navigateTo": "domain_files",
+      "x": 780,
+      "y": 1920,
+      "width": 320,
+      "height": 180,
+      "labelBBox": {
+        "x": 10,
+        "y": 57,
+        "width": 300,
+        "height": 65
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "1tlgius",
+      "source": "buyer",
+      "target": "sales_channels",
+      "label": "Покупки",
+      "description": {
+        "txt": "Доменная пара buyer -> sales_channels: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): buyer -> sales_channels.customer_apps (ARCHITECTURE.md:35; PROJECT-MAP.md:33)"
+      },
+      "points": [
+        [
+          1160,
+          160
+        ],
+        [
+          1144.67,
+          160.0
+        ],
+        [
+          1129.33,
+          160.0
+        ],
+        [
+          1114.0,
+          160.0
+        ],
+        [
+          1106.3,
+          160.0
+        ],
+        [
+          1100.0,
+          166.3
+        ],
+        [
+          1100.0,
+          174.0
+        ],
+        [
+          1100.0,
+          276.0
+        ],
+        [
+          1100.0,
+          378.0
+        ],
+        [
+          1100,
+          480
+        ]
+      ],
+      "labelBBox": {
+        "x": 1064,
+        "y": 277,
+        "width": 58,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "160iorg",
+        "151waw5"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "6ejp37",
+      "source": "employee",
+      "target": "backoffice",
+      "label": "Управление платформой",
+      "description": {
+        "txt": "Доменная пара employee -> backoffice: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): employee -> backoffice.admin_gui_frontend (ARCHITECTURE.md:35; PROJECT-MAP.md:33)"
+      },
+      "points": [
+        [
+          2420,
+          160
+        ],
+        [
+          2435.33,
+          160.0
+        ],
+        [
+          2450.67,
+          160.0
+        ],
+        [
+          2466.0,
+          160.0
+        ],
+        [
+          2473.7,
+          160.0
+        ],
+        [
+          2480.0,
+          166.3
+        ],
+        [
+          2480.0,
+          174.0
+        ],
+        [
+          2480.0,
+          276.0
+        ],
+        [
+          2480.0,
+          378.0
+        ],
+        [
+          2480,
+          480
+        ]
+      ],
+      "labelBBox": {
+        "x": 2392,
+        "y": 277,
+        "width": 163,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "1sohn3",
+        "7n36ma"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "2u0ao0",
+      "source": "seller",
+      "target": "backoffice",
+      "label": "Товары и заказы продавца",
+      "description": {
+        "txt": "Доменная пара seller -> backoffice: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): seller -> backoffice.seller_gui_frontend (ARCHITECTURE.md:35; PROJECT-MAP.md:33)"
+      },
+      "points": [
+        [
+          2580,
+          160
+        ],
+        [
+          2564.67,
+          160.0
+        ],
+        [
+          2549.33,
+          160.0
+        ],
+        [
+          2534.0,
+          160.0
+        ],
+        [
+          2526.3,
+          160.0
+        ],
+        [
+          2520.0,
+          166.3
+        ],
+        [
+          2520.0,
+          174.0
+        ],
+        [
+          2520.0,
+          276.0
+        ],
+        [
+          2520.0,
+          378.0
+        ],
+        [
+          2520,
+          480
+        ]
+      ],
+      "labelBBox": {
+        "x": 2424,
+        "y": 307,
+        "width": 179,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "gieub1",
+        "ktnpvy"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1b0vwn2",
+      "source": "sales_channels",
+      "target": "catalog",
+      "label": "Каталог",
+      "description": {
+        "txt": "Доменная пара sales_channels -> catalog: 6 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          1060,
+          640
+        ],
+        [
+          1038.0,
+          640.0
+        ],
+        [
+          1016.0,
+          640.0
+        ],
+        [
+          994.0,
+          640.0
+        ],
+        [
+          986.3,
+          640.0
+        ],
+        [
+          980.0,
+          646.3
+        ],
+        [
+          980.0,
+          654.0
+        ],
+        [
+          980.0,
+          756.0
+        ],
+        [
+          980.0,
+          858.0
+        ],
+        [
+          980,
+          960
+        ]
+      ],
+      "labelBBox": {
+        "x": 944,
+        "y": 747,
+        "width": 58,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "10jck1",
+        "1a9lcdh",
+        "1v9e7he",
+        "10efxoo",
+        "1pkesyc",
+        "1vcmac5",
+        "1lj6wm2"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1egasdu",
+      "source": "backoffice",
+      "target": "catalog",
+      "label": "Каталог",
+      "description": {
+        "txt": "Доменная пара backoffice -> catalog: 117 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          2200,
+          600
+        ],
+        [
+          2011.33,
+          600.0
+        ],
+        [
+          1822.67,
+          600.0
+        ],
+        [
+          1634.0,
+          600.0
+        ],
+        [
+          1626.3,
+          600.0
+        ],
+        [
+          1620.0,
+          606.3
+        ],
+        [
+          1620.0,
+          614.0
+        ],
+        [
+          1620.0,
+          638.0
+        ],
+        [
+          1620.0,
+          662.0
+        ],
+        [
+          1620.0,
+          686.0
+        ],
+        [
+          1620.0,
+          693.7
+        ],
+        [
+          1613.7,
+          700.0
+        ],
+        [
+          1606.0,
+          700.0
+        ],
+        [
+          1388.67,
+          700.0
+        ],
+        [
+          1171.33,
+          700.0
+        ],
+        [
+          954.0,
+          700.0
+        ],
+        [
+          946.3,
+          700.0
+        ],
+        [
+          940.0,
+          706.3
+        ],
+        [
+          940.0,
+          714.0
+        ],
+        [
+          940.0,
+          796.0
+        ],
+        [
+          940.0,
+          878.0
+        ],
+        [
+          940,
+          960
+        ]
+      ],
+      "labelBBox": {
+        "x": 1384,
+        "y": 687,
+        "width": 58,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "1xuzrwr",
+        "5n2ngy",
+        "8464xf",
+        "3536vk",
+        "1uz950x",
+        "z39ql2",
+        "11kd81j",
+        "wla9zo",
+        "pec65x",
+        "1c26yca",
+        "1ejafsr",
+        "lj35yb",
+        "j1zohu",
+        "9d242p",
+        "gk07wg",
+        "1eza92f",
+        "1ci6rly",
+        "12t976t",
+        "1a07b0k",
+        "1ry7gtn",
+        "x00y4o",
+        "1sycmjm",
+        "1qlf52b",
+        "16qgluo",
+        "17r197l",
+        "1iyaazq",
+        "1glctif",
+        "wqeaas",
+        "xqyxnp",
+        "4j71nu",
+        "269k6j",
+        "efsvey",
+        "10b1d57",
+        "12ft4lk",
+        "1317ih",
+        "1p8xuz2",
+        "c32aq7",
+        "e7u26k",
+        "1bw672l",
+        "1fam48y",
+        "1i5o56k",
+        "1ewbxjm",
+        "19vg94j",
+        "i0de8",
+        "h3p0mp",
+        "tocrva",
+        "onh3g7",
+        "1eb59p0",
+        "1uwtwxh",
+        "1s4u2e2",
+        "1n3ydyz",
+        "1pmdu4z",
+        "g9y1f6",
+        "wimb69",
+        "1au0p2o",
+        "14eeogn",
+        "1u32xpy",
+        "ban5hx",
+        "pm1jec",
+        "3trx0b",
+        "tig69m",
+        "1339ats",
+        "1v015m9",
+        "1uedaky",
+        "18wlf1v",
+        "hva55g",
+        "19s1zxx",
+        "196e4wm",
+        "nom9dj",
+        "1gbrfo8",
+        "97f8hl",
+        "1w2mpg1",
+        "1otnfhs",
+        "19n6oer",
+        "r0xj3m",
+        "1aunjrp",
+        "13lo9tg",
+        "of7iqf",
+        "5sydfa",
+        "aa0sbd",
+        "311id4",
+        "1avc49q",
+        "15ugfun",
+        "1vi4m3g",
+        "d2p7ct",
+        "1w3b9y2",
+        "1r2fliz",
+        "hozpso",
+        "yaod15",
+        "xmtzfa",
+        "slyb07",
+        "1lle0v3",
+        "c8y85a",
+        "shmhwd",
+        "16t0vss",
+        "7s94kb",
+        "xgxdtm",
+        "1dplnkp",
+        "1s101h4",
+        "18cvw0n",
+        "1y1k59y",
+        "p21zk7",
+        "1eqq8ti",
+        "1uzeikl",
+        "a9ouhw",
+        "1aa158j",
+        "xlciq",
+        "h69m9t",
+        "vho068",
+        "12ak4en",
+        "1rz8dny",
+        "ec02yu",
+        "9b4ejr",
+        "yysksk",
+        "1fkh811",
+        "zjz8n6",
+        "uj3k83",
+        "1k6rqgw"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "l10q12",
+      "source": "catalog",
+      "target": "ensi_cloud",
+      "label": "Синхронизация каталога",
+      "description": {
+        "txt": "Доменная пара catalog -> ensi_cloud: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): catalog.feed -> ensi_cloud (PROJECT-MAP.md:90; projects/ensi/model/birdview-relations.c4)"
+      },
+      "points": [
+        [
+          740,
+          1040
+        ],
+        [
+          600.0,
+          1040.0
+        ],
+        [
+          460.0,
+          1040.0
+        ],
+        [
+          320,
+          1040
+        ]
+      ],
+      "labelBBox": {
+        "x": 368,
+        "y": 1027,
+        "width": 171,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "1ra1bkd",
+        "iibrqs"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1kwe9v9",
+      "source": "catalog",
+      "target": "marketplaces",
+      "label": "Товарные фиды",
+      "description": {
+        "txt": "Доменная пара catalog -> marketplaces: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): catalog.feed -> marketplaces (PROJECT-MAP.md:90; projects/ensi/model/birdview-relations.c4)"
+      },
+      "points": [
+        [
+          740,
+          1080
+        ],
+        [
+          624.67,
+          1080.0
+        ],
+        [
+          509.33,
+          1080.0
+        ],
+        [
+          394.0,
+          1080.0
+        ],
+        [
+          386.3,
+          1080.0
+        ],
+        [
+          380.0,
+          1086.3
+        ],
+        [
+          380.0,
+          1094.0
+        ],
+        [
+          380.0,
+          1218.0
+        ],
+        [
+          380.0,
+          1342.0
+        ],
+        [
+          380.0,
+          1466.0
+        ],
+        [
+          380.0,
+          1473.7
+        ],
+        [
+          373.7,
+          1480.0
+        ],
+        [
+          366.0,
+          1480.0
+        ],
+        [
+          350.67,
+          1480.0
+        ],
+        [
+          335.33,
+          1480.0
+        ],
+        [
+          320,
+          1480
+        ]
+      ],
+      "labelBBox": {
+        "x": 322,
+        "y": 1117,
+        "width": 101,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "1kmdoij",
+        "1hvl0ml"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "6s9j5c",
+      "source": "sales_channels",
+      "target": "orders",
+      "label": "Корзины и заказы",
+      "description": {
+        "txt": "Доменная пара sales_channels -> orders: 7 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          1540,
+          660
+        ],
+        [
+          1540.0,
+          682.0
+        ],
+        [
+          1540.0,
+          704.0
+        ],
+        [
+          1540.0,
+          726.0
+        ],
+        [
+          1540.0,
+          733.7
+        ],
+        [
+          1546.3,
+          740.0
+        ],
+        [
+          1554.0,
+          740.0
+        ],
+        [
+          1851.33,
+          740.0
+        ],
+        [
+          2148.67,
+          740.0
+        ],
+        [
+          2446.0,
+          740.0
+        ],
+        [
+          2453.7,
+          740.0
+        ],
+        [
+          2460.0,
+          746.3
+        ],
+        [
+          2460.0,
+          754.0
+        ],
+        [
+          2460.0,
+          822.67
+        ],
+        [
+          2460.0,
+          891.33
+        ],
+        [
+          2460,
+          960
+        ]
+      ],
+      "labelBBox": {
+        "x": 2002,
+        "y": 727,
+        "width": 121,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "1deqcdx",
+        "1173iqm",
+        "1fi7fjz",
+        "1rj4l3k",
+        "18fapwx",
+        "1gz5koh",
+        "9os79s",
+        "b38v5f"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "11hafzw",
+      "source": "backoffice",
+      "target": "orders",
+      "label": "Корзины и заказы",
+      "description": {
+        "txt": "Доменная пара backoffice -> orders: 28 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          2520,
+          660
+        ],
+        [
+          2520.0,
+          736.67
+        ],
+        [
+          2520.0,
+          813.33
+        ],
+        [
+          2520.0,
+          890.0
+        ],
+        [
+          2520.0,
+          895.5
+        ],
+        [
+          2515.5,
+          900.0
+        ],
+        [
+          2510.0,
+          900.0
+        ],
+        [
+          2510.0,
+          900.0
+        ],
+        [
+          2510.0,
+          900.0
+        ],
+        [
+          2510.0,
+          900.0
+        ],
+        [
+          2504.5,
+          900.0
+        ],
+        [
+          2500.0,
+          904.5
+        ],
+        [
+          2500.0,
+          910.0
+        ],
+        [
+          2500.0,
+          926.67
+        ],
+        [
+          2500.0,
+          943.33
+        ],
+        [
+          2500,
+          960
+        ]
+      ],
+      "labelBBox": {
+        "x": 2452,
+        "y": 707,
+        "width": 121,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "eah1wi",
+        "1y4nfoq",
+        "1r6jjl7",
+        "bnyn54",
+        "mu57jd",
+        "1lwqetq",
+        "18idvdb",
+        "1x96c6m",
+        "atmpbj",
+        "wbml9o",
+        "co550t",
+        "1bio65m",
+        "1o48l9n",
+        "al4f8o",
+        "1pyr0yx",
+        "pvx8va",
+        "12hhnzb",
+        "dix1lb",
+        "4ca0um",
+        "42dop9",
+        "oczemk",
+        "1qtixjf",
+        "1hmvwsq",
+        "1hczknd",
+        "2mh8lk",
+        "156s093",
+        "w04zie",
+        "1d7zey4",
+        "1wpt0j1"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "ikvkru",
+      "source": "orders",
+      "target": "payment_gateway",
+      "label": "Оплата заказов",
+      "description": {
+        "txt": "Доменная пара orders -> payment_gateway: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): orders.oms -> payment_gateway (PROJECT-MAP.md:90; projects/ensi/model/birdview-relations.c4)"
+      },
+      "points": [
+        [
+          2660,
+          1000
+        ],
+        [
+          3073.33,
+          1000.0
+        ],
+        [
+          3486.67,
+          1000.0
+        ],
+        [
+          3900,
+          1000
+        ]
+      ],
+      "labelBBox": {
+        "x": 3288,
+        "y": 987,
+        "width": 109,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "166gokp",
+        "1ptb285"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "6ut3vo",
+      "source": "orders",
+      "target": "catalog",
+      "label": "Товары и остатки",
+      "description": {
+        "txt": "Доменная пара orders -> catalog: 6 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          2380,
+          960
+        ],
+        [
+          2380.0,
+          944.67
+        ],
+        [
+          2380.0,
+          929.33
+        ],
+        [
+          2380.0,
+          914.0
+        ],
+        [
+          2380.0,
+          906.3
+        ],
+        [
+          2373.7,
+          900.0
+        ],
+        [
+          2366.0,
+          900.0
+        ],
+        [
+          1948.67,
+          900.0
+        ],
+        [
+          1531.33,
+          900.0
+        ],
+        [
+          1114.0,
+          900.0
+        ],
+        [
+          1106.3,
+          900.0
+        ],
+        [
+          1100.0,
+          906.3
+        ],
+        [
+          1100.0,
+          914.0
+        ],
+        [
+          1100.0,
+          929.33
+        ],
+        [
+          1100.0,
+          944.67
+        ],
+        [
+          1100,
+          960
+        ]
+      ],
+      "labelBBox": {
+        "x": 1672,
+        "y": 887,
+        "width": 121,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "8y9o6l",
+        "14qz40c",
+        "1ig6ume",
+        "13bfx6m",
+        "mztl5x",
+        "1tpm1t0",
+        "1d8vgwt"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "11tmve5",
+      "source": "sales_channels",
+      "target": "logistic",
+      "label": "Доставка",
+      "description": {
+        "txt": "Доменная пара sales_channels -> logistic: 2 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          1060,
+          520
+        ],
+        [
+          1051.33,
+          520.0
+        ],
+        [
+          1042.67,
+          520.0
+        ],
+        [
+          1034.0,
+          520.0
+        ],
+        [
+          1026.3,
+          520.0
+        ],
+        [
+          1020.0,
+          513.7
+        ],
+        [
+          1020.0,
+          506.0
+        ],
+        [
+          1020.0,
+          475.33
+        ],
+        [
+          1020.0,
+          444.67
+        ],
+        [
+          1020.0,
+          414.0
+        ],
+        [
+          1020.0,
+          406.3
+        ],
+        [
+          1026.3,
+          400.0
+        ],
+        [
+          1034.0,
+          400.0
+        ],
+        [
+          1778.0,
+          400.0
+        ],
+        [
+          2522.0,
+          400.0
+        ],
+        [
+          3266.0,
+          400.0
+        ],
+        [
+          3273.7,
+          400.0
+        ],
+        [
+          3280.0,
+          406.3
+        ],
+        [
+          3280.0,
+          414.0
+        ],
+        [
+          3280.0,
+          756.0
+        ],
+        [
+          3280.0,
+          1098.0
+        ],
+        [
+          3280,
+          1440
+        ]
+      ],
+      "labelBBox": {
+        "x": 2550,
+        "y": 387,
+        "width": 66,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "10nyv53",
+        "1iy61vl",
+        "2ckny8"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "7tolgh",
+      "source": "backoffice",
+      "target": "logistic",
+      "label": "Доставка",
+      "description": {
+        "txt": "Доменная пара backoffice -> logistic: 63 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          2800,
+          600
+        ],
+        [
+          2942.0,
+          600.0
+        ],
+        [
+          3084.0,
+          600.0
+        ],
+        [
+          3226.0,
+          600.0
+        ],
+        [
+          3233.7,
+          600.0
+        ],
+        [
+          3240.0,
+          606.3
+        ],
+        [
+          3240.0,
+          614.0
+        ],
+        [
+          3240.0,
+          889.33
+        ],
+        [
+          3240.0,
+          1164.67
+        ],
+        [
+          3240,
+          1440
+        ]
+      ],
+      "labelBBox": {
+        "x": 3190,
+        "y": 587,
+        "width": 66,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "nqgoql",
+        "149plg2",
+        "11fh4o",
+        "60zcyh",
+        "1tahb22",
+        "1fjgo4b",
+        "192dq0s",
+        "1e1xlul",
+        "12abhz2",
+        "ojav1b",
+        "gtjlgw",
+        "lt3hap",
+        "11sbpo9",
+        "1jpwsew",
+        "1hrsl7",
+        "1n8fct6",
+        "as5wl9",
+        "spqzbw",
+        "19iq1hb",
+        "w89jq6",
+        "1hkfu0h",
+        "gwus0",
+        "103baf2",
+        "1rvfrkv",
+        "1pw9kfw",
+        "1yxtiu5",
+        "1r3h3i2",
+        "juhior",
+        "hvbbjs",
+        "qwv9y1",
+        "1fvfera",
+        "8mftxz",
+        "1t3gzj",
+        "16j9526",
+        "1x4o3y5",
+        "7lo5jw",
+        "st9a2j",
+        "1xjey56",
+        "p3pv21",
+        "yltymw",
+        "hl7lbr",
+        "1mbd9ee",
+        "j33530",
+        "o2n0wt",
+        "cb0x1a",
+        "1xl4c2n",
+        "1a38y60",
+        "1f2stzt",
+        "13b6q4a",
+        "pk636j",
+        "yv79f8",
+        "13ur591",
+        "1jtzdml",
+        "2qgee4",
+        "jjfgjj",
+        "68yyse",
+        "bt14qh",
+        "tqm7h4",
+        "1ajl9mj",
+        "x94rve",
+        "kzfzp",
+        "xcwum7",
+        "1p4062g",
+        "1l147sp"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1dbykdz",
+      "source": "orders",
+      "target": "logistic",
+      "label": "Отправления",
+      "description": {
+        "txt": "Доменная пара orders -> logistic: 0 HTTP-вызовов, 1 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          2660,
+          1080
+        ],
+        [
+          2822.0,
+          1080.0
+        ],
+        [
+          2984.0,
+          1080.0
+        ],
+        [
+          3146.0,
+          1080.0
+        ],
+        [
+          3153.7,
+          1080.0
+        ],
+        [
+          3160.0,
+          1086.3
+        ],
+        [
+          3160.0,
+          1094.0
+        ],
+        [
+          3160.0,
+          1209.33
+        ],
+        [
+          3160.0,
+          1324.67
+        ],
+        [
+          3160,
+          1440
+        ]
+      ],
+      "labelBBox": {
+        "x": 3038,
+        "y": 1067,
+        "width": 90,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "10lgd5m"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "3ad7nr",
+      "source": "logistic",
+      "target": "delivery_services",
+      "label": "Заказы на доставку",
+      "description": {
+        "txt": "Доменная пара logistic -> delivery_services: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): logistic.logistic_svc -> delivery_services (PROJECT-MAP.md:90; projects/ensi/model/birdview-relations.c4)"
+      },
+      "points": [
+        [
+          3440,
+          1520
+        ],
+        [
+          3593.33,
+          1520.0
+        ],
+        [
+          3746.67,
+          1520.0
+        ],
+        [
+          3900,
+          1520
+        ]
+      ],
+      "labelBBox": {
+        "x": 3625,
+        "y": 1507,
+        "width": 136,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "8qdobo",
+        "72ernz"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "68qjrr",
+      "source": "logistic",
+      "target": "orders",
+      "label": "Заказы, статусы доставки",
+      "description": {
+        "txt": "Доменная пара logistic -> orders: 2 HTTP-вызовов, 1 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          3200,
+          1440
+        ],
+        [
+          3200.0,
+          1311.33
+        ],
+        [
+          3200.0,
+          1182.67
+        ],
+        [
+          3200.0,
+          1054.0
+        ],
+        [
+          3200.0,
+          1046.3
+        ],
+        [
+          3193.7,
+          1040.0
+        ],
+        [
+          3186.0,
+          1040.0
+        ],
+        [
+          3010.67,
+          1040.0
+        ],
+        [
+          2835.33,
+          1040.0
+        ],
+        [
+          2660,
+          1040
+        ]
+      ],
+      "labelBBox": {
+        "x": 3034,
+        "y": 1027,
+        "width": 179,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "12h17lp",
+        "ya0nc5",
+        "1duq2f8"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "ku4kd6",
+      "source": "sales_channels",
+      "target": "customers",
+      "label": "Покупатели",
+      "description": {
+        "txt": "Доменная пара sales_channels -> customers: 10 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          1580,
+          640
+        ],
+        [
+          1648.67,
+          640.0
+        ],
+        [
+          1717.33,
+          640.0
+        ],
+        [
+          1786.0,
+          640.0
+        ],
+        [
+          1793.7,
+          640.0
+        ],
+        [
+          1800.0,
+          646.3
+        ],
+        [
+          1800.0,
+          654.0
+        ],
+        [
+          1800.0,
+          664.67
+        ],
+        [
+          1800.0,
+          675.33
+        ],
+        [
+          1800.0,
+          686.0
+        ],
+        [
+          1800.0,
+          693.7
+        ],
+        [
+          1806.3,
+          700.0
+        ],
+        [
+          1814.0,
+          700.0
+        ],
+        [
+          2104.67,
+          700.0
+        ],
+        [
+          2395.33,
+          700.0
+        ],
+        [
+          2686.0,
+          700.0
+        ],
+        [
+          2693.7,
+          700.0
+        ],
+        [
+          2700.0,
+          706.3
+        ],
+        [
+          2700.0,
+          714.0
+        ],
+        [
+          2700.0,
+          864.67
+        ],
+        [
+          2700.0,
+          1015.33
+        ],
+        [
+          2700.0,
+          1166.0
+        ],
+        [
+          2700.0,
+          1173.7
+        ],
+        [
+          2693.7,
+          1180.0
+        ],
+        [
+          2686.0,
+          1180.0
+        ],
+        [
+          2668.67,
+          1180.0
+        ],
+        [
+          2651.33,
+          1180.0
+        ],
+        [
+          2634.0,
+          1180.0
+        ],
+        [
+          2626.3,
+          1180.0
+        ],
+        [
+          2620.0,
+          1186.3
+        ],
+        [
+          2620.0,
+          1194.0
+        ],
+        [
+          2620.0,
+          1276.0
+        ],
+        [
+          2620.0,
+          1358.0
+        ],
+        [
+          2620,
+          1440
+        ]
+      ],
+      "labelBBox": {
+        "x": 2352,
+        "y": 687,
+        "width": 82,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "o30eky",
+        "2fplh7",
+        "13xom9m",
+        "e1o1rt",
+        "if90on",
+        "1pass6w",
+        "hg0hbt",
+        "zi3sgo",
+        "1orjzdl",
+        "1ifjmbr",
+        "17uwpza"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1n171p2",
+      "source": "backoffice",
+      "target": "customers",
+      "label": "Покупатели",
+      "description": {
+        "txt": "Доменная пара backoffice -> customers: 41 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          2760,
+          660
+        ],
+        [
+          2760.0,
+          928.67
+        ],
+        [
+          2760.0,
+          1197.33
+        ],
+        [
+          2760.0,
+          1466.0
+        ],
+        [
+          2760.0,
+          1473.7
+        ],
+        [
+          2753.7,
+          1480.0
+        ],
+        [
+          2746.0,
+          1480.0
+        ],
+        [
+          2717.33,
+          1480.0
+        ],
+        [
+          2688.67,
+          1480.0
+        ],
+        [
+          2660,
+          1480
+        ]
+      ],
+      "labelBBox": {
+        "x": 2712,
+        "y": 1087,
+        "width": 82,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "1ru7nyk",
+        "1mdb8g4",
+        "14w4b39",
+        "1ck1cn7",
+        "bzeko2",
+        "1f4juo1",
+        "1p7kp9c",
+        "11gggjr",
+        "vtokm",
+        "140yykl",
+        "1e3zt5w",
+        "1rxgjt7",
+        "rctru2",
+        "188mvsy",
+        "y9zd43",
+        "18fbt4w",
+        "3s2m75",
+        "x51zpi",
+        "n6eh0n",
+        "xbqx1g",
+        "1fuybsa",
+        "v266dh",
+        "11uouzo",
+        "u67tgn",
+        "zqqpza",
+        "1invo6d",
+        "15vtmx0",
+        "1wnpowz",
+        "2iuavz",
+        "mmfcos",
+        "8nu8d9",
+        "48xhyq",
+        "8n3aqb",
+        "61a16j",
+        "1a8rqca",
+        "fq15tl",
+        "1d51lk",
+        "18o8wzj",
+        "dumk66",
+        "1id01ml",
+        "1403xek",
+        "1eshwtv"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "hslb8u",
+      "source": "catalog",
+      "target": "customers",
+      "label": "Изменения товаров",
+      "description": {
+        "txt": "Доменная пара catalog -> customers: 0 HTTP-вызовов, 1 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          1060,
+          960
+        ],
+        [
+          1060.0,
+          931.33
+        ],
+        [
+          1060.0,
+          902.67
+        ],
+        [
+          1060.0,
+          874.0
+        ],
+        [
+          1060.0,
+          866.3
+        ],
+        [
+          1066.3,
+          860.0
+        ],
+        [
+          1074.0,
+          860.0
+        ],
+        [
+          1471.33,
+          860.0
+        ],
+        [
+          1868.67,
+          860.0
+        ],
+        [
+          2266.0,
+          860.0
+        ],
+        [
+          2273.7,
+          860.0
+        ],
+        [
+          2280.0,
+          866.3
+        ],
+        [
+          2280.0,
+          874.0
+        ],
+        [
+          2280.0,
+          1071.33
+        ],
+        [
+          2280.0,
+          1268.67
+        ],
+        [
+          2280.0,
+          1466.0
+        ],
+        [
+          2280.0,
+          1473.7
+        ],
+        [
+          2286.3,
+          1480.0
+        ],
+        [
+          2294.0,
+          1480.0
+        ],
+        [
+          2309.33,
+          1480.0
+        ],
+        [
+          2324.67,
+          1480.0
+        ],
+        [
+          2340,
+          1480
+        ]
+      ],
+      "labelBBox": {
+        "x": 1887,
+        "y": 847,
+        "width": 132,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "1hhzjwk"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "56z5ds",
+      "source": "orders",
+      "target": "customers",
+      "label": "События заказов",
+      "description": {
+        "txt": "Доменная пара orders -> customers: 0 HTTP-вызовов, 1 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          2500,
+          1140
+        ],
+        [
+          2500.0,
+          1240.0
+        ],
+        [
+          2500.0,
+          1340.0
+        ],
+        [
+          2500,
+          1440
+        ]
+      ],
+      "labelBBox": {
+        "x": 2434,
+        "y": 1277,
+        "width": 117,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "zavzkf"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "j9balq",
+      "source": "customers",
+      "target": "catalog",
+      "label": "Товары",
+      "description": {
+        "txt": "Доменная пара customers -> catalog: 1 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          2380,
+          1440
+        ],
+        [
+          2380.0,
+          1358.0
+        ],
+        [
+          2380.0,
+          1276.0
+        ],
+        [
+          2380.0,
+          1194.0
+        ],
+        [
+          2380.0,
+          1186.3
+        ],
+        [
+          2373.7,
+          1180.0
+        ],
+        [
+          2366.0,
+          1180.0
+        ],
+        [
+          2348.67,
+          1180.0
+        ],
+        [
+          2331.33,
+          1180.0
+        ],
+        [
+          2314.0,
+          1180.0
+        ],
+        [
+          2306.3,
+          1180.0
+        ],
+        [
+          2300.0,
+          1173.7
+        ],
+        [
+          2300.0,
+          1166.0
+        ],
+        [
+          2300.0,
+          1055.33
+        ],
+        [
+          2300.0,
+          944.67
+        ],
+        [
+          2300.0,
+          834.0
+        ],
+        [
+          2300.0,
+          826.3
+        ],
+        [
+          2293.7,
+          820.0
+        ],
+        [
+          2286.0,
+          820.0
+        ],
+        [
+          1868.67,
+          820.0
+        ],
+        [
+          1451.33,
+          820.0
+        ],
+        [
+          1034.0,
+          820.0
+        ],
+        [
+          1026.3,
+          820.0
+        ],
+        [
+          1020.0,
+          826.3
+        ],
+        [
+          1020.0,
+          834.0
+        ],
+        [
+          1020.0,
+          876.0
+        ],
+        [
+          1020.0,
+          918.0
+        ],
+        [
+          1020,
+          960
+        ]
+      ],
+      "labelBBox": {
+        "x": 1908,
+        "y": 807,
+        "width": 51,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "1o0uo4n",
+        "170duq8"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1kzs880",
+      "source": "customers",
+      "target": "orders",
+      "label": "Заказы покупателя",
+      "description": {
+        "txt": "Доменная пара customers -> orders: 3 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          2460,
+          1440
+        ],
+        [
+          2460.0,
+          1340.0
+        ],
+        [
+          2460.0,
+          1240.0
+        ],
+        [
+          2460,
+          1140
+        ]
+      ],
+      "labelBBox": {
+        "x": 2387,
+        "y": 1307,
+        "width": 132,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "l9vsdq",
+        "1iuep3p",
+        "of0min",
+        "wzvm16"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1iijve8",
+      "source": "sales_channels",
+      "target": "cms",
+      "label": "Контент",
+      "description": {
+        "txt": "Доменная пара sales_channels -> cms: 3 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          1060,
+          600
+        ],
+        [
+          918.0,
+          600.0
+        ],
+        [
+          776.0,
+          600.0
+        ],
+        [
+          634.0,
+          600.0
+        ],
+        [
+          626.3,
+          600.0
+        ],
+        [
+          620.0,
+          606.3
+        ],
+        [
+          620.0,
+          614.0
+        ],
+        [
+          620.0,
+          898.0
+        ],
+        [
+          620.0,
+          1182.0
+        ],
+        [
+          620.0,
+          1466.0
+        ],
+        [
+          620.0,
+          1473.7
+        ],
+        [
+          626.3,
+          1480.0
+        ],
+        [
+          634.0,
+          1480.0
+        ],
+        [
+          682.67,
+          1480.0
+        ],
+        [
+          731.33,
+          1480.0
+        ],
+        [
+          780,
+          1480
+        ]
+      ],
+      "labelBBox": {
+        "x": 584,
+        "y": 887,
+        "width": 58,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "1f3sp4u",
+        "1fk34xx",
+        "25pnl9",
+        "u9f84s"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1wyzy0s",
+      "source": "backoffice",
+      "target": "cms",
+      "label": "Контент",
+      "description": {
+        "txt": "Доменная пара backoffice -> cms: 37 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          2200,
+          520
+        ],
+        [
+          2011.33,
+          520.0
+        ],
+        [
+          1822.67,
+          520.0
+        ],
+        [
+          1634.0,
+          520.0
+        ],
+        [
+          1626.3,
+          520.0
+        ],
+        [
+          1620.0,
+          513.7
+        ],
+        [
+          1620.0,
+          506.0
+        ],
+        [
+          1620.0,
+          488.67
+        ],
+        [
+          1620.0,
+          471.33
+        ],
+        [
+          1620.0,
+          454.0
+        ],
+        [
+          1620.0,
+          446.3
+        ],
+        [
+          1613.7,
+          440.0
+        ],
+        [
+          1606.0,
+          440.0
+        ],
+        [
+          1302.0,
+          440.0
+        ],
+        [
+          998.0,
+          440.0
+        ],
+        [
+          694.0,
+          440.0
+        ],
+        [
+          686.3,
+          440.0
+        ],
+        [
+          680.0,
+          446.3
+        ],
+        [
+          680.0,
+          454.0
+        ],
+        [
+          680.0,
+          691.33
+        ],
+        [
+          680.0,
+          928.67
+        ],
+        [
+          680.0,
+          1166.0
+        ],
+        [
+          680.0,
+          1173.7
+        ],
+        [
+          686.3,
+          1180.0
+        ],
+        [
+          694.0,
+          1180.0
+        ],
+        [
+          731.33,
+          1180.0
+        ],
+        [
+          768.67,
+          1180.0
+        ],
+        [
+          806.0,
+          1180.0
+        ],
+        [
+          813.7,
+          1180.0
+        ],
+        [
+          820.0,
+          1186.3
+        ],
+        [
+          820.0,
+          1194.0
+        ],
+        [
+          820.0,
+          1276.0
+        ],
+        [
+          820.0,
+          1358.0
+        ],
+        [
+          820,
+          1440
+        ]
+      ],
+      "labelBBox": {
+        "x": 874,
+        "y": 427,
+        "width": 58,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "tkx10k",
+        "okd6wv",
+        "1u63c40",
+        "q286wh",
+        "1rswziz",
+        "gp381m",
+        "1latcm1",
+        "8vdwoo",
+        "1e9nq73",
+        "35typq",
+        "17rk3a5",
+        "1ud8pbw",
+        "3n87gz",
+        "rkihyq",
+        "1j867fe",
+        "1hk8q2j",
+        "y1nwbc",
+        "1i0gpix",
+        "15owy3i",
+        "140zgqn",
+        "kiemzg",
+        "14h7g71",
+        "1u3lhci",
+        "1sfnzzn",
+        "p3kul9",
+        "gfoqyk",
+        "1522rhb",
+        "v2kzem",
+        "12mu3x5",
+        "tyy0ag",
+        "1ilc0t7",
+        "18lu8qi",
+        "zz04id",
+        "rb40vo",
+        "14fx2cc",
+        "c1x4t",
+        "15q0b1a",
+        "n8vge7"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "ufjnic",
+      "source": "catalog",
+      "target": "cms",
+      "label": "Шильдики",
+      "description": {
+        "txt": "Доменная пара catalog -> cms: 1 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          940,
+          1140
+        ],
+        [
+          940.0,
+          1240.0
+        ],
+        [
+          940.0,
+          1340.0
+        ],
+        [
+          940,
+          1440
+        ]
+      ],
+      "labelBBox": {
+        "x": 900,
+        "y": 1277,
+        "width": 66,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "8difu5",
+        "2sw2qb"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "6xb4jo",
+      "source": "cms",
+      "target": "catalog",
+      "label": "Товары и шильдики",
+      "description": {
+        "txt": "Доменная пара cms -> catalog: 3 HTTP-вызовов, 2 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          900,
+          1440
+        ],
+        [
+          900.0,
+          1340.0
+        ],
+        [
+          900.0,
+          1240.0
+        ],
+        [
+          900,
+          1140
+        ]
+      ],
+      "labelBBox": {
+        "x": 829,
+        "y": 1307,
+        "width": 128,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "19u5jqc",
+        "16ajmri",
+        "1536q3o",
+        "3kpfhh"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "11j8kg5",
+      "source": "backoffice",
+      "target": "marketing",
+      "label": "Акции",
+      "description": {
+        "txt": "Доменная пара backoffice -> marketing: 15 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          2200,
+          640
+        ],
+        [
+          2084.67,
+          640.0
+        ],
+        [
+          1969.33,
+          640.0
+        ],
+        [
+          1854.0,
+          640.0
+        ],
+        [
+          1846.3,
+          640.0
+        ],
+        [
+          1840.0,
+          646.3
+        ],
+        [
+          1840.0,
+          654.0
+        ],
+        [
+          1840.0,
+          756.0
+        ],
+        [
+          1840.0,
+          858.0
+        ],
+        [
+          1840,
+          960
+        ]
+      ],
+      "labelBBox": {
+        "x": 1832,
+        "y": 627,
+        "width": 43,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "1uihyy",
+        "1oj055g",
+        "1vg684y",
+        "pphkwj",
+        "hqd8mo",
+        "mz4f9t",
+        "1610x12",
+        "ac9sn",
+        "1rcbzhw",
+        "1wl3651",
+        "czd9dm",
+        "169so4b",
+        "1qmo6pf",
+        "ts8xzm",
+        "gidmb5",
+        "4om6o"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "9xtz7h",
+      "source": "catalog",
+      "target": "marketing",
+      "label": "Расчёт скидок",
+      "description": {
+        "txt": "Доменная пара catalog -> marketing: 2 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          1140,
+          1040
+        ],
+        [
+          1280.0,
+          1040.0
+        ],
+        [
+          1420.0,
+          1040.0
+        ],
+        [
+          1560,
+          1040
+        ]
+      ],
+      "labelBBox": {
+        "x": 1292,
+        "y": 1027,
+        "width": 101,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "11f6sy8",
+        "1xzqmo",
+        "jdk54j"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "xu2ehf",
+      "source": "orders",
+      "target": "marketing",
+      "label": "Промокоды, скидки, события заказов",
+      "description": {
+        "txt": "Доменная пара orders -> marketing: 2 HTTP-вызовов, 1 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          2340,
+          1040
+        ],
+        [
+          2186.67,
+          1040.0
+        ],
+        [
+          2033.33,
+          1040.0
+        ],
+        [
+          1880,
+          1040
+        ]
+      ],
+      "labelBBox": {
+        "x": 1968,
+        "y": 1027,
+        "width": 249,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "xkhd69",
+        "ppb5z5",
+        "15xw6g2"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "uqwc8t",
+      "source": "marketing",
+      "target": "catalog",
+      "label": "Пересчёт скидок",
+      "description": {
+        "txt": "Доменная пара marketing -> catalog: 0 HTTP-вызовов, 1 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          1560,
+          1000
+        ],
+        [
+          1420.0,
+          1000.0
+        ],
+        [
+          1280.0,
+          1000.0
+        ],
+        [
+          1140,
+          1000
+        ]
+      ],
+      "labelBBox": {
+        "x": 1284,
+        "y": 987,
+        "width": 117,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "e3wdg5"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "bji2uc",
+      "source": "sales_channels",
+      "target": "reviews",
+      "label": "Отзывы",
+      "description": {
+        "txt": "Доменная пара sales_channels -> reviews: 4 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          1500,
+          660
+        ],
+        [
+          1500.0,
+          895.33
+        ],
+        [
+          1500.0,
+          1130.67
+        ],
+        [
+          1500.0,
+          1366.0
+        ],
+        [
+          1500.0,
+          1373.7
+        ],
+        [
+          1506.3,
+          1380.0
+        ],
+        [
+          1514.0,
+          1380.0
+        ],
+        [
+          1538.0,
+          1380.0
+        ],
+        [
+          1562.0,
+          1380.0
+        ],
+        [
+          1586.0,
+          1380.0
+        ],
+        [
+          1593.7,
+          1380.0
+        ],
+        [
+          1600.0,
+          1386.3
+        ],
+        [
+          1600.0,
+          1394.0
+        ],
+        [
+          1600.0,
+          1409.33
+        ],
+        [
+          1600.0,
+          1424.67
+        ],
+        [
+          1600,
+          1440
+        ]
+      ],
+      "labelBBox": {
+        "x": 1468,
+        "y": 1087,
+        "width": 51,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "zwom5c",
+        "yqilpj",
+        "lroexs",
+        "1mgumht",
+        "15h16ea"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "ez3ay0",
+      "source": "backoffice",
+      "target": "reviews",
+      "label": "Отзывы",
+      "description": {
+        "txt": "Доменная пара backoffice -> reviews: 5 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          2240,
+          660
+        ],
+        [
+          2240.0,
+          928.67
+        ],
+        [
+          2240.0,
+          1197.33
+        ],
+        [
+          2240.0,
+          1466.0
+        ],
+        [
+          2240.0,
+          1473.7
+        ],
+        [
+          2233.7,
+          1480.0
+        ],
+        [
+          2226.0,
+          1480.0
+        ],
+        [
+          2110.67,
+          1480.0
+        ],
+        [
+          1995.33,
+          1480.0
+        ],
+        [
+          1880,
+          1480
+        ]
+      ],
+      "labelBBox": {
+        "x": 2208,
+        "y": 1237,
+        "width": 51,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "1nlqsk9",
+        "1rwtc2j",
+        "il5qey",
+        "18e6c65",
+        "e0lqrg",
+        "1njtuqn"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "13t2oi8",
+      "source": "reviews",
+      "target": "catalog",
+      "label": "Товары",
+      "description": {
+        "txt": "Доменная пара reviews -> catalog: 1 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          1560,
+          1480
+        ],
+        [
+          1444.67,
+          1480.0
+        ],
+        [
+          1329.33,
+          1480.0
+        ],
+        [
+          1214.0,
+          1480.0
+        ],
+        [
+          1206.3,
+          1480.0
+        ],
+        [
+          1200.0,
+          1473.7
+        ],
+        [
+          1200.0,
+          1466.0
+        ],
+        [
+          1200.0,
+          1355.33
+        ],
+        [
+          1200.0,
+          1244.67
+        ],
+        [
+          1200.0,
+          1134.0
+        ],
+        [
+          1200.0,
+          1126.3
+        ],
+        [
+          1193.7,
+          1120.0
+        ],
+        [
+          1186.0,
+          1120.0
+        ],
+        [
+          1170.67,
+          1120.0
+        ],
+        [
+          1155.33,
+          1120.0
+        ],
+        [
+          1140,
+          1120
+        ]
+      ],
+      "labelBBox": {
+        "x": 1168,
+        "y": 1437,
+        "width": 51,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "wl7u59",
+        "qexhux"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "6eu110",
+      "source": "reviews",
+      "target": "customers",
+      "label": "Покупатели",
+      "description": {
+        "txt": "Доменная пара reviews -> customers: 1 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          1880,
+          1520
+        ],
+        [
+          2033.33,
+          1520.0
+        ],
+        [
+          2186.67,
+          1520.0
+        ],
+        [
+          2340,
+          1520
+        ]
+      ],
+      "labelBBox": {
+        "x": 2062,
+        "y": 1507,
+        "width": 82,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "tkcrg8",
+        "1eamqno"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "dx8adp",
+      "source": "sales_channels",
+      "target": "communication",
+      "label": "Уведомления",
+      "description": {
+        "txt": "Доменная пара sales_channels -> communication: 2 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          1580,
+          560
+        ],
+        [
+          1768.67,
+          560.0
+        ],
+        [
+          1957.33,
+          560.0
+        ],
+        [
+          2146.0,
+          560.0
+        ],
+        [
+          2153.7,
+          560.0
+        ],
+        [
+          2160.0,
+          553.7
+        ],
+        [
+          2160.0,
+          546.0
+        ],
+        [
+          2160.0,
+          515.33
+        ],
+        [
+          2160.0,
+          484.67
+        ],
+        [
+          2160.0,
+          454.0
+        ],
+        [
+          2160.0,
+          446.3
+        ],
+        [
+          2166.3,
+          440.0
+        ],
+        [
+          2174.0,
+          440.0
+        ],
+        [
+          2418.0,
+          440.0
+        ],
+        [
+          2662.0,
+          440.0
+        ],
+        [
+          2906.0,
+          440.0
+        ],
+        [
+          2913.7,
+          440.0
+        ],
+        [
+          2920.0,
+          446.3
+        ],
+        [
+          2920.0,
+          454.0
+        ],
+        [
+          2920.0,
+          978.0
+        ],
+        [
+          2920.0,
+          1502.0
+        ],
+        [
+          2920.0,
+          2026.0
+        ],
+        [
+          2920.0,
+          2033.7
+        ],
+        [
+          2913.7,
+          2040.0
+        ],
+        [
+          2906.0,
+          2040.0
+        ],
+        [
+          2824.0,
+          2040.0
+        ],
+        [
+          2742.0,
+          2040.0
+        ],
+        [
+          2660,
+          2040
+        ]
+      ],
+      "labelBBox": {
+        "x": 2868,
+        "y": 487,
+        "width": 90,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "1jkfjdw",
+        "1gmr7sf",
+        "1b5nasu"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "37qzlt",
+      "source": "backoffice",
+      "target": "communication",
+      "label": "Уведомления",
+      "description": {
+        "txt": "Доменная пара backoffice -> communication: 24 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          2800,
+          640
+        ],
+        [
+          2808.67,
+          640.0
+        ],
+        [
+          2817.33,
+          640.0
+        ],
+        [
+          2826.0,
+          640.0
+        ],
+        [
+          2833.7,
+          640.0
+        ],
+        [
+          2840.0,
+          646.3
+        ],
+        [
+          2840.0,
+          654.0
+        ],
+        [
+          2840.0,
+          1098.0
+        ],
+        [
+          2840.0,
+          1542.0
+        ],
+        [
+          2840.0,
+          1986.0
+        ],
+        [
+          2840.0,
+          1993.7
+        ],
+        [
+          2833.7,
+          2000.0
+        ],
+        [
+          2826.0,
+          2000.0
+        ],
+        [
+          2770.67,
+          2000.0
+        ],
+        [
+          2715.33,
+          2000.0
+        ],
+        [
+          2660,
+          2000
+        ]
+      ],
+      "labelBBox": {
+        "x": 2788,
+        "y": 1377,
+        "width": 90,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "15qwjp6",
+        "d8vnko",
+        "177cfll",
+        "1htka8q",
+        "19kigfv",
+        "1up8590",
+        "pmkvat",
+        "1ihg5sv",
+        "e2on3y",
+        "ap90gt",
+        "ltcqws",
+        "17616fv",
+        "2r9nqy",
+        "1yey32x",
+        "ahxrjs",
+        "pl9m53",
+        "1k7m5fa",
+        "rvdq5a",
+        "1nof7nj",
+        "1f2whcs",
+        "18ofd19",
+        "gjyqsa",
+        "1cd08aj",
+        "13rhhzs",
+        "xd0do9"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "16dnvb",
+      "source": "orders",
+      "target": "communication",
+      "label": "События заказов",
+      "description": {
+        "txt": "Доменная пара orders -> communication: 0 HTTP-вызовов, 2 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          2660,
+          1120
+        ],
+        [
+          2675.33,
+          1120.0
+        ],
+        [
+          2690.67,
+          1120.0
+        ],
+        [
+          2706.0,
+          1120.0
+        ],
+        [
+          2713.7,
+          1120.0
+        ],
+        [
+          2720.0,
+          1126.3
+        ],
+        [
+          2720.0,
+          1134.0
+        ],
+        [
+          2720.0,
+          1404.67
+        ],
+        [
+          2720.0,
+          1675.33
+        ],
+        [
+          2720.0,
+          1946.0
+        ],
+        [
+          2720.0,
+          1953.7
+        ],
+        [
+          2713.7,
+          1960.0
+        ],
+        [
+          2706.0,
+          1960.0
+        ],
+        [
+          2690.67,
+          1960.0
+        ],
+        [
+          2675.33,
+          1960.0
+        ],
+        [
+          2660,
+          1960
+        ]
+      ],
+      "labelBBox": {
+        "x": 2654,
+        "y": 1627,
+        "width": 117,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "13uwmux"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "3m8bvh",
+      "source": "customers",
+      "target": "communication",
+      "label": "События покупателей",
+      "description": {
+        "txt": "Доменная пара customers -> communication: 0 HTTP-вызовов, 4 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          2500,
+          1620
+        ],
+        [
+          2500.0,
+          1720.0
+        ],
+        [
+          2500.0,
+          1820.0
+        ],
+        [
+          2500,
+          1920
+        ]
+      ],
+      "labelBBox": {
+        "x": 2419,
+        "y": 1757,
+        "width": 148,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "ad6ej9"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1apbyjd",
+      "source": "communication",
+      "target": "mail_server",
+      "label": "Письма",
+      "description": {
+        "txt": "Доменная пара communication -> mail_server: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): communication.communication_svc -> mail_server (PROJECT-MAP.md:90; projects/ensi/model/birdview-relations.c4)"
+      },
+      "points": [
+        [
+          2500,
+          2100
+        ],
+        [
+          2500.0,
+          2200.0
+        ],
+        [
+          2500.0,
+          2300.0
+        ],
+        [
+          2500,
+          2400
+        ]
+      ],
+      "labelBBox": {
+        "x": 2468,
+        "y": 2247,
+        "width": 51,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "11x4tqr",
+        "xfq2yj"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1kijqjc",
+      "source": "sales_channels",
+      "target": "units",
+      "label": "Магазины",
+      "description": {
+        "txt": "Доменная пара sales_channels -> units: 4 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          1460,
+          660
+        ],
+        [
+          1460.0,
+          1042.0
+        ],
+        [
+          1460.0,
+          1424.0
+        ],
+        [
+          1460.0,
+          1806.0
+        ],
+        [
+          1460.0,
+          1813.7
+        ],
+        [
+          1466.3,
+          1820.0
+        ],
+        [
+          1474.0,
+          1820.0
+        ],
+        [
+          1524.67,
+          1820.0
+        ],
+        [
+          1575.33,
+          1820.0
+        ],
+        [
+          1626.0,
+          1820.0
+        ],
+        [
+          1633.7,
+          1820.0
+        ],
+        [
+          1640.0,
+          1826.3
+        ],
+        [
+          1640.0,
+          1834.0
+        ],
+        [
+          1640.0,
+          1862.67
+        ],
+        [
+          1640.0,
+          1891.33
+        ],
+        [
+          1640,
+          1920
+        ]
+      ],
+      "labelBBox": {
+        "x": 1420,
+        "y": 1387,
+        "width": 66,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "pox3lg",
+        "1rktrso",
+        "sqbaqf",
+        "181r5py",
+        "1olzeak"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "vgixxw",
+      "source": "backoffice",
+      "target": "units",
+      "label": "Магазины, сотрудники, аудит",
+      "description": {
+        "txt": "Доменная пара backoffice -> units: 88 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          2800,
+          560
+        ],
+        [
+          2822.0,
+          560.0
+        ],
+        [
+          2844.0,
+          560.0
+        ],
+        [
+          2866.0,
+          560.0
+        ],
+        [
+          2873.7,
+          560.0
+        ],
+        [
+          2880.0,
+          566.3
+        ],
+        [
+          2880.0,
+          574.0
+        ],
+        [
+          2880.0,
+          1091.33
+        ],
+        [
+          2880.0,
+          1608.67
+        ],
+        [
+          2880.0,
+          2126.0
+        ],
+        [
+          2880.0,
+          2133.7
+        ],
+        [
+          2873.7,
+          2140.0
+        ],
+        [
+          2866.0,
+          2140.0
+        ],
+        [
+          2682.0,
+          2140.0
+        ],
+        [
+          2498.0,
+          2140.0
+        ],
+        [
+          2314.0,
+          2140.0
+        ],
+        [
+          2306.3,
+          2140.0
+        ],
+        [
+          2300.0,
+          2133.7
+        ],
+        [
+          2300.0,
+          2126.0
+        ],
+        [
+          2300.0,
+          2115.33
+        ],
+        [
+          2300.0,
+          2104.67
+        ],
+        [
+          2300.0,
+          2094.0
+        ],
+        [
+          2300.0,
+          2086.3
+        ],
+        [
+          2293.7,
+          2080.0
+        ],
+        [
+          2286.0,
+          2080.0
+        ],
+        [
+          2150.67,
+          2080.0
+        ],
+        [
+          2015.33,
+          2080.0
+        ],
+        [
+          1880,
+          2080
+        ]
+      ],
+      "labelBBox": {
+        "x": 2744,
+        "y": 2127,
+        "width": 198,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "xqeeo4",
+        "1ciqtem",
+        "rq3xch",
+        "1w1brgw",
+        "1oh8tvc",
+        "pvihvd",
+        "11hbt8a",
+        "524cqj",
+        "hrxtyg",
+        "1w7c02x",
+        "1jrmga2",
+        "kif97v",
+        "da8vs4",
+        "1rpn1wl",
+        "u3rf7v",
+        "3it616",
+        "1sqcouh",
+        "14fttjc",
+        "1ldlrrj",
+        "usniku",
+        "kz2zf1",
+        "1vpo630",
+        "1xdc6gz",
+        "16sdxaa",
+        "1a08mju",
+        "xrj2uc",
+        "16b05wn",
+        "4t7tie",
+        "1i1d529",
+        "46t1k0",
+        "cqa4mb",
+        "1a9lu76",
+        "1u8oe0d",
+        "ge4ai4",
+        "18rlpae",
+        "1h0w13b",
+        "1ktcf2c",
+        "p97mo5",
+        "f6vo02",
+        "ng5zsz",
+        "r8mds0",
+        "1uplncx",
+        "re6wy6",
+        "znh8r3",
+        "1xtte7b",
+        "1mlenom",
+        "1awb2n9",
+        "1c0o38k",
+        "1493cwz",
+        "t0omea",
+        "hbl1cx",
+        "ify1y8",
+        "1ggelv3",
+        "157zvce",
+        "1nazi4o",
+        "z5b4y1",
+        "1gz5j0q",
+        "1o163m3",
+        "hulhfw",
+        "1jufvnw",
+        "1t7d5bj",
+        "ub5d1q",
+        "16zw40x",
+        "1senvy8",
+        "f2zovc",
+        "algih5",
+        "qex6ne",
+        "127sakh",
+        "17ziotc",
+        "1erebin",
+        "1kj4pri",
+        "9vljjd",
+        "1fn3rrc",
+        "17wu4ff",
+        "1cewqh6",
+        "ixxp65",
+        "1opfxe4",
+        "1gz6a27",
+        "1lh8w3y",
+        "tg99gh",
+        "6nfpc",
+        "1et0hyg",
+        "1fgun0o",
+        "8yzzd7",
+        "8r8cy2",
+        "pb08ct",
+        "p8pz4c",
+        "1hrzdfz",
+        "1hk7r0u"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "13i7zfw",
+      "source": "catalog",
+      "target": "units",
+      "label": "Магазины",
+      "description": {
+        "txt": "Доменная пара catalog -> units: 1 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          1100,
+          1140
+        ],
+        [
+          1100.0,
+          1222.0
+        ],
+        [
+          1100.0,
+          1304.0
+        ],
+        [
+          1100.0,
+          1386.0
+        ],
+        [
+          1100.0,
+          1393.7
+        ],
+        [
+          1106.3,
+          1400.0
+        ],
+        [
+          1114.0,
+          1400.0
+        ],
+        [
+          1124.67,
+          1400.0
+        ],
+        [
+          1135.33,
+          1400.0
+        ],
+        [
+          1146.0,
+          1400.0
+        ],
+        [
+          1153.7,
+          1400.0
+        ],
+        [
+          1160.0,
+          1406.3
+        ],
+        [
+          1160.0,
+          1414.0
+        ],
+        [
+          1160.0,
+          1591.33
+        ],
+        [
+          1160.0,
+          1768.67
+        ],
+        [
+          1160.0,
+          1946.0
+        ],
+        [
+          1160.0,
+          1953.7
+        ],
+        [
+          1166.3,
+          1960.0
+        ],
+        [
+          1174.0,
+          1960.0
+        ],
+        [
+          1302.67,
+          1960.0
+        ],
+        [
+          1431.33,
+          1960.0
+        ],
+        [
+          1560,
+          1960
+        ]
+      ],
+      "labelBBox": {
+        "x": 1120,
+        "y": 1707,
+        "width": 66,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "1ujai0z",
+        "f6uj7z"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "2r8l0f",
+      "source": "logistic",
+      "target": "units",
+      "label": "Продавцы и магазины",
+      "description": {
+        "txt": "Доменная пара logistic -> units: 2 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          3160,
+          1620
+        ],
+        [
+          3160.0,
+          1808.67
+        ],
+        [
+          3160.0,
+          1997.33
+        ],
+        [
+          3160.0,
+          2186.0
+        ],
+        [
+          3160.0,
+          2193.7
+        ],
+        [
+          3153.7,
+          2200.0
+        ],
+        [
+          3146.0,
+          2200.0
+        ],
+        [
+          2715.33,
+          2200.0
+        ],
+        [
+          2284.67,
+          2200.0
+        ],
+        [
+          1854.0,
+          2200.0
+        ],
+        [
+          1846.3,
+          2200.0
+        ],
+        [
+          1840.0,
+          2193.7
+        ],
+        [
+          1840.0,
+          2186.0
+        ],
+        [
+          1840.0,
+          2157.33
+        ],
+        [
+          1840.0,
+          2128.67
+        ],
+        [
+          1840,
+          2100
+        ]
+      ],
+      "labelBBox": {
+        "x": 2661,
+        "y": 2187,
+        "width": 144,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "k40wlw",
+        "452y2q",
+        "prgqlf"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "7x6kqw",
+      "source": "customers",
+      "target": "units",
+      "label": "B2B-клиенты",
+      "description": {
+        "txt": "Доменная пара customers -> units: 1 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          2340,
+          1600
+        ],
+        [
+          2211.33,
+          1600.0
+        ],
+        [
+          2082.67,
+          1600.0
+        ],
+        [
+          1954.0,
+          1600.0
+        ],
+        [
+          1946.3,
+          1600.0
+        ],
+        [
+          1940.0,
+          1606.3
+        ],
+        [
+          1940.0,
+          1614.0
+        ],
+        [
+          1940.0,
+          1724.67
+        ],
+        [
+          1940.0,
+          1835.33
+        ],
+        [
+          1940.0,
+          1946.0
+        ],
+        [
+          1940.0,
+          1953.7
+        ],
+        [
+          1933.7,
+          1960.0
+        ],
+        [
+          1926.0,
+          1960.0
+        ],
+        [
+          1910.67,
+          1960.0
+        ],
+        [
+          1895.33,
+          1960.0
+        ],
+        [
+          1880,
+          1960
+        ]
+      ],
+      "labelBBox": {
+        "x": 1928,
+        "y": 1587,
+        "width": 90,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "wgy3r9",
+        "pgcnp6"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1lsftv0",
+      "source": "units",
+      "target": "catalog",
+      "label": "Изменения магазинов",
+      "description": {
+        "txt": "Доменная пара units -> catalog: 0 HTTP-вызовов, 1 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          1600,
+          1920
+        ],
+        [
+          1600.0,
+          1838.0
+        ],
+        [
+          1600.0,
+          1756.0
+        ],
+        [
+          1600.0,
+          1674.0
+        ],
+        [
+          1600.0,
+          1666.3
+        ],
+        [
+          1593.7,
+          1660.0
+        ],
+        [
+          1586.0,
+          1660.0
+        ],
+        [
+          1475.33,
+          1660.0
+        ],
+        [
+          1364.67,
+          1660.0
+        ],
+        [
+          1254.0,
+          1660.0
+        ],
+        [
+          1246.3,
+          1660.0
+        ],
+        [
+          1240.0,
+          1653.7
+        ],
+        [
+          1240.0,
+          1646.0
+        ],
+        [
+          1240.0,
+          1462.0
+        ],
+        [
+          1240.0,
+          1278.0
+        ],
+        [
+          1240.0,
+          1094.0
+        ],
+        [
+          1240.0,
+          1086.3
+        ],
+        [
+          1233.7,
+          1080.0
+        ],
+        [
+          1226.0,
+          1080.0
+        ],
+        [
+          1197.33,
+          1080.0
+        ],
+        [
+          1168.67,
+          1080.0
+        ],
+        [
+          1140,
+          1080
+        ]
+      ],
+      "labelBBox": {
+        "x": 1169,
+        "y": 1647,
+        "width": 148,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "b7mif6"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1wfgah4",
+      "source": "units",
+      "target": "customers",
+      "label": "Заявки B2B",
+      "description": {
+        "txt": "Доменная пара units -> customers: 0 HTTP-вызовов, 1 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          1840,
+          1920
+        ],
+        [
+          1840.0,
+          1838.0
+        ],
+        [
+          1840.0,
+          1756.0
+        ],
+        [
+          1840.0,
+          1674.0
+        ],
+        [
+          1840.0,
+          1666.3
+        ],
+        [
+          1846.3,
+          1660.0
+        ],
+        [
+          1854.0,
+          1660.0
+        ],
+        [
+          1871.33,
+          1660.0
+        ],
+        [
+          1888.67,
+          1660.0
+        ],
+        [
+          1906.0,
+          1660.0
+        ],
+        [
+          1913.7,
+          1660.0
+        ],
+        [
+          1920.0,
+          1653.7
+        ],
+        [
+          1920.0,
+          1646.0
+        ],
+        [
+          1920.0,
+          1622.0
+        ],
+        [
+          1920.0,
+          1598.0
+        ],
+        [
+          1920.0,
+          1574.0
+        ],
+        [
+          1920.0,
+          1566.3
+        ],
+        [
+          1926.3,
+          1560.0
+        ],
+        [
+          1934.0,
+          1560.0
+        ],
+        [
+          2069.33,
+          1560.0
+        ],
+        [
+          2204.67,
+          1560.0
+        ],
+        [
+          2340,
+          1560
+        ]
+      ],
+      "labelBBox": {
+        "x": 1882,
+        "y": 1547,
+        "width": 81,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "u6zrog"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1hi1na7",
+      "source": "units",
+      "target": "communication",
+      "label": "События сотрудников и B2B",
+      "description": {
+        "txt": "Доменная пара units -> communication: 0 HTTP-вызовов, 4 Kafka-топиков. Подробности в docs/."
+      },
+      "points": [
+        [
+          1880,
+          2000
+        ],
+        [
+          2033.33,
+          2000.0
+        ],
+        [
+          2186.67,
+          2000.0
+        ],
+        [
+          2340,
+          2000
+        ]
+      ],
+      "labelBBox": {
+        "x": 2008,
+        "y": 1987,
+        "width": 190,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "c8vtgw"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1kapuxk",
+      "source": "sales_channels",
+      "target": "files",
+      "label": "Изображения с ресайзом",
+      "description": {
+        "txt": "Доменная пара sales_channels -> files: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): sales_channels.customer_apps -> files.files_cache (ARCHITECTURE.md:147; projects/ensi/model/birdview-relations.c4); sales_channels.customer_api_gateway -> files.files_cache (Storage::disk/EnsiFilesystemManager в app/Domain/Common/Actions/GetProtectedFilePathAction.php; app/Domain/Orders/Actions/Oms/GetQrImageAction.php)"
+      },
+      "points": [
+        [
+          1060,
+          560
+        ],
+        [
+          911.33,
+          560.0
+        ],
+        [
+          762.67,
+          560.0
+        ],
+        [
+          614.0,
+          560.0
+        ],
+        [
+          606.3,
+          560.0
+        ],
+        [
+          600.0,
+          566.3
+        ],
+        [
+          600.0,
+          574.0
+        ],
+        [
+          600.0,
+          1058.0
+        ],
+        [
+          600.0,
+          1542.0
+        ],
+        [
+          600.0,
+          2026.0
+        ],
+        [
+          600.0,
+          2033.7
+        ],
+        [
+          606.3,
+          2040.0
+        ],
+        [
+          614.0,
+          2040.0
+        ],
+        [
+          669.33,
+          2040.0
+        ],
+        [
+          724.67,
+          2040.0
+        ],
+        [
+          780,
+          2040
+        ]
+      ],
+      "labelBBox": {
+        "x": 690,
+        "y": 547,
+        "width": 167,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "ys21gz",
+        "peggw1",
+        "8jrkx3"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "v37oyc",
+      "source": "backoffice",
+      "target": "files",
+      "label": "Загрузка файлов и защищённые файлы",
+      "description": {
+        "txt": "Доменная пара backoffice -> files: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): backoffice.admin_gui_backend -> files.files_cache (Storage::disk в app/Domain/Common/Actions/GetProtectedFilePathAction.php; 12 upload/attach/preload HTTP-вызовов в PIM/CMS/Logistic/OMS/BU (flows.json))"
+      },
+      "points": [
+        [
+          2800,
+          520
+        ],
+        [
+          2848.67,
+          520.0
+        ],
+        [
+          2897.33,
+          520.0
+        ],
+        [
+          2946.0,
+          520.0
+        ],
+        [
+          2953.7,
+          520.0
+        ],
+        [
+          2960.0,
+          526.3
+        ],
+        [
+          2960.0,
+          534.0
+        ],
+        [
+          2960.0,
+          1078.0
+        ],
+        [
+          2960.0,
+          1622.0
+        ],
+        [
+          2960.0,
+          2166.0
+        ],
+        [
+          2960.0,
+          2173.7
+        ],
+        [
+          2953.7,
+          2180.0
+        ],
+        [
+          2946.0,
+          2180.0
+        ],
+        [
+          2295.33,
+          2180.0
+        ],
+        [
+          1644.67,
+          2180.0
+        ],
+        [
+          994.0,
+          2180.0
+        ],
+        [
+          986.3,
+          2180.0
+        ],
+        [
+          980.0,
+          2173.7
+        ],
+        [
+          980.0,
+          2166.0
+        ],
+        [
+          980.0,
+          2144.0
+        ],
+        [
+          980.0,
+          2122.0
+        ],
+        [
+          980,
+          2100
+        ]
+      ],
+      "labelBBox": {
+        "x": 2826,
+        "y": 2167,
+        "width": 253,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "18cj221",
+        "17ncpg5"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "13wzai4",
+      "source": "catalog",
+      "target": "files",
+      "label": "Файлы и изображения товаров",
+      "description": {
+        "txt": "Доменная пара catalog -> files: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): catalog.pim -> files.files_cache (ARCHITECTURE.md:147; projects/ensi/model/birdview-relations.c4); catalog.feed -> files.files_cache (ARCHITECTURE.md:147; projects/ensi/model/birdview-relations.c4)"
+      },
+      "points": [
+        [
+          740,
+          1120
+        ],
+        [
+          731.33,
+          1120.0
+        ],
+        [
+          722.67,
+          1120.0
+        ],
+        [
+          714.0,
+          1120.0
+        ],
+        [
+          706.3,
+          1120.0
+        ],
+        [
+          700.0,
+          1126.3
+        ],
+        [
+          700.0,
+          1134.0
+        ],
+        [
+          700.0,
+          1404.67
+        ],
+        [
+          700.0,
+          1675.33
+        ],
+        [
+          700.0,
+          1946.0
+        ],
+        [
+          700.0,
+          1953.7
+        ],
+        [
+          706.3,
+          1960.0
+        ],
+        [
+          714.0,
+          1960.0
+        ],
+        [
+          736.0,
+          1960.0
+        ],
+        [
+          758.0,
+          1960.0
+        ],
+        [
+          780,
+          1960
+        ]
+      ],
+      "labelBBox": {
+        "x": 592,
+        "y": 1627,
+        "width": 202,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "dl3lmo",
+        "57u9vt",
+        "18iz6zc"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "a5m62q",
+      "source": "orders",
+      "target": "files",
+      "label": "Файлы заказов и возвратов",
+      "description": {
+        "txt": "Доменная пара orders -> files: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): orders.oms -> files.files_cache (Storage::disk в app/Domain/Orders/Actions/Order/AttachOrderFileAction.php; app/Domain/Refunds/Actions/Refund/AttachRefundFileAction.php)"
+      },
+      "points": [
+        [
+          2420,
+          960
+        ],
+        [
+          2420.0,
+          904.67
+        ],
+        [
+          2420.0,
+          849.33
+        ],
+        [
+          2420.0,
+          794.0
+        ],
+        [
+          2420.0,
+          786.3
+        ],
+        [
+          2413.7,
+          780.0
+        ],
+        [
+          2406.0,
+          780.0
+        ],
+        [
+          1828.67,
+          780.0
+        ],
+        [
+          1251.33,
+          780.0
+        ],
+        [
+          674.0,
+          780.0
+        ],
+        [
+          666.3,
+          780.0
+        ],
+        [
+          660.0,
+          786.3
+        ],
+        [
+          660.0,
+          794.0
+        ],
+        [
+          660.0,
+          1191.33
+        ],
+        [
+          660.0,
+          1588.67
+        ],
+        [
+          660.0,
+          1986.0
+        ],
+        [
+          660.0,
+          1993.7
+        ],
+        [
+          666.3,
+          2000.0
+        ],
+        [
+          674.0,
+          2000.0
+        ],
+        [
+          709.33,
+          2000.0
+        ],
+        [
+          744.67,
+          2000.0
+        ],
+        [
+          780,
+          2000
+        ]
+      ],
+      "labelBBox": {
+        "x": 730,
+        "y": 767,
+        "width": 187,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "130oi3y",
+        "o2mulj"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "2i4fq7",
+      "source": "logistic",
+      "target": "files",
+      "label": "Документы доставки",
+      "description": {
+        "txt": "Доменная пара logistic -> files: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): logistic.logistic_svc -> files.files_cache (Storage::disk в app/Domain/DeliveryServices/Actions/DeliveryServiceDocument/SaveDeliveryServiceDocumentFileAction.php)"
+      },
+      "points": [
+        [
+          3200,
+          1620
+        ],
+        [
+          3200.0,
+          1822.0
+        ],
+        [
+          3200.0,
+          2024.0
+        ],
+        [
+          3200.0,
+          2226.0
+        ],
+        [
+          3200.0,
+          2233.7
+        ],
+        [
+          3193.7,
+          2240.0
+        ],
+        [
+          3186.0,
+          2240.0
+        ],
+        [
+          2468.67,
+          2240.0
+        ],
+        [
+          1751.33,
+          2240.0
+        ],
+        [
+          1034.0,
+          2240.0
+        ],
+        [
+          1026.3,
+          2240.0
+        ],
+        [
+          1020.0,
+          2233.7
+        ],
+        [
+          1020.0,
+          2226.0
+        ],
+        [
+          1020.0,
+          2184.0
+        ],
+        [
+          1020.0,
+          2142.0
+        ],
+        [
+          1020,
+          2100
+        ]
+      ],
+      "labelBBox": {
+        "x": 2273,
+        "y": 2227,
+        "width": 140,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "94pw7x",
+        "1n740pf"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "8by2bs",
+      "source": "customers",
+      "target": "files",
+      "label": "Аватары клиентов",
+      "description": {
+        "txt": "Доменная пара customers -> files: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): customers.customers_svc -> files.files_cache (Storage::disk в app/Domain/Customers/Actions/Customers/SaveAvatarAction.php)"
+      },
+      "points": [
+        [
+          2380,
+          1620
+        ],
+        [
+          2380.0,
+          1695.33
+        ],
+        [
+          2380.0,
+          1770.67
+        ],
+        [
+          2380.0,
+          1846.0
+        ],
+        [
+          2380.0,
+          1853.7
+        ],
+        [
+          2373.7,
+          1860.0
+        ],
+        [
+          2366.0,
+          1860.0
+        ],
+        [
+          1935.33,
+          1860.0
+        ],
+        [
+          1504.67,
+          1860.0
+        ],
+        [
+          1074.0,
+          1860.0
+        ],
+        [
+          1066.3,
+          1860.0
+        ],
+        [
+          1060.0,
+          1866.3
+        ],
+        [
+          1060.0,
+          1874.0
+        ],
+        [
+          1060.0,
+          1889.33
+        ],
+        [
+          1060.0,
+          1904.67
+        ],
+        [
+          1060,
+          1920
+        ]
+      ],
+      "labelBBox": {
+        "x": 1690,
+        "y": 1847,
+        "width": 125,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "11y9tjb",
+        "4gozz0"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1ln20pu",
+      "source": "cms",
+      "target": "files",
+      "label": "Изображения контента",
+      "description": {
+        "txt": "Доменная пара cms -> files: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): cms.cms_svc -> files.files_cache (ARCHITECTURE.md:147; projects/ensi/model/birdview-relations.c4)"
+      },
+      "points": [
+        [
+          940,
+          1620
+        ],
+        [
+          940.0,
+          1720.0
+        ],
+        [
+          940.0,
+          1820.0
+        ],
+        [
+          940,
+          1920
+        ]
+      ],
+      "labelBBox": {
+        "x": 855,
+        "y": 1757,
+        "width": 156,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "m68ipv",
+        "j2qmdt"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "g5k4f3",
+      "source": "communication",
+      "target": "files",
+      "label": "Вложения сообщений",
+      "description": {
+        "txt": "Доменная пара communication -> files: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): communication.internal_messenger -> files.files_cache (Storage::disk в app/Domain/Messages/Actions/CreateAttachmentAction.php)"
+      },
+      "points": [
+        [
+          2380,
+          2100
+        ],
+        [
+          2380.0,
+          2115.33
+        ],
+        [
+          2380.0,
+          2130.67
+        ],
+        [
+          2380.0,
+          2146.0
+        ],
+        [
+          2380.0,
+          2153.7
+        ],
+        [
+          2373.7,
+          2160.0
+        ],
+        [
+          2366.0,
+          2160.0
+        ],
+        [
+          1935.33,
+          2160.0
+        ],
+        [
+          1504.67,
+          2160.0
+        ],
+        [
+          1074.0,
+          2160.0
+        ],
+        [
+          1066.3,
+          2160.0
+        ],
+        [
+          1060.0,
+          2153.7
+        ],
+        [
+          1060.0,
+          2146.0
+        ],
+        [
+          1060.0,
+          2130.67
+        ],
+        [
+          1060.0,
+          2115.33
+        ],
+        [
+          1060,
+          2100
+        ]
+      ],
+      "labelBBox": {
+        "x": 1643,
+        "y": 2147,
+        "width": 140,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "ekcqtw",
+        "5e2e6f"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "10t05l6",
+      "source": "units",
+      "target": "files",
+      "label": "Документы B2B",
+      "description": {
+        "txt": "Доменная пара units -> files: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): units.bu -> files.files_cache (Storage::disk в app/Domain/Support/Actions/CreateTempFileAction.php)"
+      },
+      "points": [
+        [
+          1560,
+          2000
+        ],
+        [
+          1406.67,
+          2000.0
+        ],
+        [
+          1253.33,
+          2000.0
+        ],
+        [
+          1100,
+          2000
+        ]
+      ],
+      "labelBBox": {
+        "x": 1271,
+        "y": 1987,
+        "width": 104,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "u8zvab",
+        "1y705db"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    }
+  ],
+  "_layout": "manual"
+}

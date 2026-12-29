@@ -1,0 +1,65 @@
+{
+  "node": {
+    "width": 320,
+    "height": 150
+  },
+  "gap": {
+    "x": 700,
+    "y": 420
+  },
+  "groupPadding": 120,
+  "routeLast": [
+    "backoffice.admin_gui_backend",
+    "sales_channels.customer_api_gateway"
+  ],
+  "cells": {
+    "logistic.logistic_svc": [
+      1,
+      1
+    ],
+    "logistic.logistic_svc_db": [
+      1,
+      2
+    ],
+    "kafka": [
+      1.0,
+      3
+    ],
+    "files.files_cache": [
+      0,
+      1
+    ],
+    "orders.oms": [
+      0,
+      2
+    ],
+    "delivery_services": [
+      2,
+      1
+    ],
+    "units.bu": [
+      2,
+      2
+    ],
+    "backoffice.admin_gui_backend": [
+      -1.0,
+      0
+    ],
+    "backoffice.seller_gui_backend": [
+      0.0,
+      0
+    ],
+    "communication.communication_svc": [
+      1.0,
+      0
+    ],
+    "customers.customers_svc": [
+      2.0,
+      0
+    ],
+    "sales_channels.customer_api_gateway": [
+      3.0,
+      0
+    ]
+  }
+}

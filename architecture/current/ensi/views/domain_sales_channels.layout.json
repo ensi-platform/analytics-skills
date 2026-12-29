@@ -1,0 +1,84 @@
+{
+  "node": {
+    "width": 320,
+    "height": 150
+  },
+  "gap": {
+    "x": 700,
+    "y": 420
+  },
+  "groupPadding": 120,
+  "routeLast": [
+    "sales_channels.customer_api_gateway"
+  ],
+  "cells": {
+    "sales_channels.customer_apps": [
+      1,
+      1
+    ],
+    "sales_channels.customer_api_gateway": [
+      1,
+      2
+    ],
+    "catalog.catalog_cache": [
+      0,
+      1
+    ],
+    "catalog.offers": [
+      0,
+      2
+    ],
+    "catalog.pim": [
+      0,
+      3
+    ],
+    "units.bu": [
+      2,
+      1
+    ],
+    "reviews.reviews_svc": [
+      2,
+      2
+    ],
+    "orders.oms": [
+      2,
+      3
+    ],
+    "buyer": [
+      1.0,
+      0
+    ],
+    "cms.cms_svc": [
+      -1.5,
+      4
+    ],
+    "communication.communication_svc": [
+      -0.5,
+      4
+    ],
+    "customers.crm": [
+      0.5,
+      4
+    ],
+    "customers.customer_auth": [
+      1.5,
+      4
+    ],
+    "customers.customers_svc": [
+      2.5,
+      4
+    ],
+    "files.files_cache": [
+      3.5,
+      4
+    ],
+    "logistic.logistic_svc": [
+      0.5,
+      5
+    ],
+    "orders.baskets": [
+      1.5,
+      5
+    ]
+  }
+}

@@ -1,0 +1,881 @@
+{
+ "generated_at": "2026-12-28T13:41:32.560869+00:00",
+ "method": "Кандидаты из facts.json проверены по коду: Go Produce/Register и PHP message/action + config/kafka-consumer.php с существующим классом обработчика. config-only отброшен.",
+ "topics": [
+  {
+   "topic": "action-audit.fact.events.1",
+   "publishers": [],
+   "consumers": [
+    {
+     "service": "action-audit",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/AuditEventListenAction.php:9",
+      "config/kafka-consumer.php:16"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "admin-auth.fact.deactivated-user.1",
+   "publishers": [
+    {
+     "service": "admin-auth",
+     "evidence": [
+      "app/Domain/Kafka/Messages/Send/Events/DeactivatedUserMessage.php:23"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "communication",
+     "evidence": [
+      "app/Domain/Events/Actions/Units/AdminAuth/SendEmail/DeactivatedAction.php:13",
+      "config/kafka-consumer.php:61"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "admin-auth.fact.generated-password-token.1",
+   "publishers": [
+    {
+     "service": "admin-auth",
+     "evidence": [
+      "app/Domain/Kafka/Messages/Send/Events/PasswordTokenMessage.php:24"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "communication",
+     "evidence": [
+      "app/Domain/Events/Actions/Units/AdminAuth/SendEmail/SettingPasswordAction.php:13",
+      "config/kafka-consumer.php:29"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "admin-auth.fact.users.1",
+   "publishers": [
+    {
+     "service": "admin-auth",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Send/Events/SendUserEventAction.php:19"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "communication",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/Units/ListenAdminUserAction.php:10",
+      "config/kafka-consumer.php:69"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "catalog.fact.actual-category-properties.1",
+   "publishers": [
+    {
+     "service": "pim",
+     "evidence": [
+      "app/modules/categories/kafka/category.go:77"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "catalog-cache",
+     "evidence": [
+      "app/modules/categories/kafka/messages.go:7",
+      "bootstrap/kafka.go:27"
+     ]
+    },
+    {
+     "service": "feed",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/ListenActualCategoryPropertyAction.php:9",
+      "config/kafka-consumer.php:77"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "catalog.fact.brands.1",
+   "publishers": [
+    {
+     "service": "pim",
+     "evidence": [
+      "app/modules/classifiers/kafka/brand.go:13",
+      "app/modules/classifiers/kafka/brand.go:51"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "catalog-cache",
+     "evidence": [
+      "app/modules/brands/kafka/message.go:5",
+      "bootstrap/kafka.go:21"
+     ]
+    },
+    {
+     "service": "feed",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/ListenBrandAction.php:9",
+      "config/kafka-consumer.php:45"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "catalog.fact.categories.1",
+   "publishers": [
+    {
+     "service": "pim",
+     "evidence": [
+      "app/modules/categories/kafka/category.go:53"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "catalog-cache",
+     "evidence": [
+      "app/modules/categories/kafka/messages.go:6",
+      "bootstrap/kafka.go:22"
+     ]
+    },
+    {
+     "service": "feed",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/ListenCategoryAction.php:9",
+      "config/kafka-consumer.php:53"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "catalog.fact.category-product-links.1",
+   "publishers": [
+    {
+     "service": "pim",
+     "evidence": [
+      "app/modules/categories/kafka/category_product_link.go:28"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "catalog-cache",
+     "evidence": [
+      "app/modules/categories/kafka/messages.go:8",
+      "bootstrap/kafka.go:26"
+     ]
+    },
+    {
+     "service": "feed",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/ListenCategoryProductLinkAction.php:9",
+      "config/kafka-consumer.php:93"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "catalog.fact.customer-updated.1",
+   "publishers": [
+    {
+     "service": "customers",
+     "evidence": [
+      "app/Domain/Kafka/Messages/Send/CustomerUpdatedEventMessage.php:34"
+     ]
+    }
+   ],
+   "consumers": []
+  },
+  {
+   "topic": "catalog.fact.offers.1",
+   "publishers": [
+    {
+     "service": "offers",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Send/SendOfferEventAction.php:17"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "catalog-cache",
+     "evidence": [
+      "app/modules/offers/kafka/message.go:5",
+      "bootstrap/kafka.go:32"
+     ]
+    },
+    {
+     "service": "feed",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/ListenOfferAction.php:9",
+      "config/kafka-consumer.php:29"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "catalog.fact.product-group-products.1",
+   "publishers": [
+    {
+     "service": "pim",
+     "evidence": [
+      "app/modules/products/kafka/group.go:56"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "catalog-cache",
+     "evidence": [
+      "app/modules/product_groups/kafka/messages.go:7",
+      "bootstrap/kafka.go:35"
+     ]
+    },
+    {
+     "service": "feed",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/ListenProductGroupProductAction.php:9",
+      "config/kafka-consumer.php:117"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "catalog.fact.product-groups.1",
+   "publishers": [
+    {
+     "service": "pim",
+     "evidence": [
+      "app/modules/products/kafka/group.go:36"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "catalog-cache",
+     "evidence": [
+      "app/modules/product_groups/kafka/messages.go:6",
+      "bootstrap/kafka.go:34"
+     ]
+    },
+    {
+     "service": "feed",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/ListenProductGroupAction.php:9",
+      "config/kafka-consumer.php:109"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "catalog.fact.products.1",
+   "publishers": [
+    {
+     "service": "pim",
+     "evidence": [
+      "app/modules/products/kafka/product.go:177"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "crm",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/ListenProductAction.php:9",
+      "config/kafka-consumer.php:26"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "catalog.fact.properties.1",
+   "publishers": [
+    {
+     "service": "pim",
+     "evidence": [
+      "app/modules/categories/kafka/property.go:42"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "catalog-cache",
+     "evidence": [
+      "app/modules/properties/kafka/message.go:5",
+      "bootstrap/kafka.go:23"
+     ]
+    },
+    {
+     "service": "feed",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/ListenPropertyAction.php:9",
+      "config/kafka-consumer.php:69"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "catalog.fact.property-directory-values.1",
+   "publishers": [
+    {
+     "service": "pim",
+     "evidence": [
+      "app/modules/categories/kafka/directory_value.go:28"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "catalog-cache",
+     "evidence": [
+      "app/modules/property_directory_values/kafka/message.go:5",
+      "bootstrap/kafka.go:24"
+     ]
+    },
+    {
+     "service": "feed",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/ListenPropertyDirectoryValueAction.php:9",
+      "config/kafka-consumer.php:61"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "catalog.fact.published-images.1",
+   "publishers": [
+    {
+     "service": "pim",
+     "evidence": [
+      "app/modules/products/kafka/image.go:30"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "catalog-cache",
+     "evidence": [
+      "app/modules/products/kafka/messages.go:6",
+      "bootstrap/kafka.go:29"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "catalog.fact.published-products.1",
+   "publishers": [
+    {
+     "service": "pim",
+     "evidence": [
+      "app/modules/products/kafka/product.go:246"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "catalog-cache",
+     "evidence": [
+      "app/modules/products/kafka/messages.go:7",
+      "bootstrap/kafka.go:31"
+     ]
+    },
+    {
+     "service": "feed",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/ListenPublishedProductAction.php:9",
+      "config/kafka-consumer.php:85"
+     ]
+    },
+    {
+     "service": "offers",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/ListenPublishedProductAction.php:12",
+      "config/kafka-consumer.php:18"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "catalog.fact.published-property-values.1",
+   "publishers": [
+    {
+     "service": "pim",
+     "evidence": [
+      "app/modules/products/kafka/property_value.go:50"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "catalog-cache",
+     "evidence": [
+      "app/modules/products/kafka/messages.go:8",
+      "bootstrap/kafka.go:30"
+     ]
+    },
+    {
+     "service": "feed",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/ListenPublishedPropertyValueAction.php:9",
+      "config/kafka-consumer.php:101"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "catalog.fact.stocks.1",
+   "publishers": [
+    {
+     "service": "offers",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Send/SendStockEventAction.php:17"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "feed",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/ListenStockAction.php:9",
+      "config/kafka-consumer.php:37"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "cms.fact.nameplate-product-links.1",
+   "publishers": [
+    {
+     "service": "cms",
+     "evidence": [
+      "app/modules/nameplates/kafka/events.go:22",
+      "app/modules/nameplates/kafka/messages.go:7"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "catalog-cache",
+     "evidence": [
+      "app/modules/nameplates/kafka/messages.go:7",
+      "bootstrap/kafka.go:28"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "cms.fact.nameplates.1",
+   "publishers": [
+    {
+     "service": "cms",
+     "evidence": [
+      "app/modules/nameplates/kafka/events.go:16",
+      "app/modules/nameplates/kafka/messages.go:6"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "catalog-cache",
+     "evidence": [
+      "app/modules/nameplates/kafka/messages.go:6",
+      "bootstrap/kafka.go:25"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "communication.fact.create-message.1",
+   "publishers": [
+    {
+     "service": "communication",
+     "evidence": [
+      "app/Domain/Kafka/Messages/Send/Messages/InternalMessage.php:20"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "internal-messenger",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/ListenCreateMessageAction.php:12",
+      "config/kafka-consumer.php:13"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "customer-auth.command.send-confirmation-code.1",
+   "publishers": [
+    {
+     "service": "customer-auth",
+     "evidence": [
+      "app/Domain/Kafka/Messages/Send/SendConfirmationCodeEventMessage.php:23"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "communication",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/Customers/ListenSendConfirmationCodeAction.php:11",
+      "config/kafka-consumer.php:117"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "customer-auth.fact.generated-password-token.1",
+   "publishers": [
+    {
+     "service": "customer-auth",
+     "evidence": [
+      "app/Domain/Kafka/Messages/Send/SendGeneratedPasswordTokenEventMessage.php:23"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "communication",
+     "evidence": [
+      "app/Domain/Events/Actions/Customers/CustomerAuth/CustomerAuthGeneratePasswordTokenAction.php:14",
+      "config/kafka-consumer.php:53"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "customer-auth.fact.password-reset-first.1",
+   "publishers": [
+    {
+     "service": "customer-auth",
+     "evidence": [
+      "app/Domain/Kafka/Messages/Send/PasswordResetFirstEventMessage.php:39"
+     ]
+    }
+   ],
+   "consumers": []
+  },
+  {
+   "topic": "customer-auth.fact.password-reset-second.1",
+   "publishers": [
+    {
+     "service": "customer-auth",
+     "evidence": [
+      "app/Domain/Kafka/Messages/Send/PasswordResetSecondEventMessage.php:23"
+     ]
+    }
+   ],
+   "consumers": []
+  },
+  {
+   "topic": "customer-auth.fact.password-reset-success.1",
+   "publishers": [],
+   "consumers": [
+    {
+     "service": "communication",
+     "evidence": [
+      "app/Domain/Events/Actions/Customers/ResetPasswordSuccessAction.php:12",
+      "config/kafka-consumer.php:45"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "customer-auth.fact.password-reset.1",
+   "publishers": [],
+   "consumers": [
+    {
+     "service": "communication",
+     "evidence": [
+      "app/Domain/Events/Actions/Customers/ResetPasswordAction.php:15",
+      "config/kafka-consumer.php:37"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "customer-auth.fact.user-updated.1",
+   "publishers": [
+    {
+     "service": "customer-auth",
+     "evidence": [
+      "app/Domain/Kafka/Messages/Send/UserUpdatedEventMessage.php:38"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "communication",
+     "evidence": [
+      "app/Domain/Events/Actions/Customers/CustomerAuth/SendMail/UserUpdatedAction.php:12",
+      "config/kafka-consumer.php:85"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "customers.fact.changes-email.1",
+   "publishers": [
+    {
+     "service": "customers",
+     "evidence": [
+      "app/Domain/Kafka/Messages/Send/CustomerChangeEmailMessage.php:24"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "communication",
+     "evidence": [
+      "app/Domain/Events/Actions/Customers/Customers/ChangeEmailAction.php:14",
+      "config/kafka-consumer.php:77"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "customers.fact.changes-phone.1",
+   "publishers": [
+    {
+     "service": "customers",
+     "evidence": [
+      "app/Domain/Kafka/Messages/Send/CustomerChangePhoneMessage.php:23"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "customer-auth",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/UserPhoneChangeListenAction.php:10",
+      "config/kafka-consumer.php:14"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "customers.fact.customer-updated.1",
+   "publishers": [],
+   "consumers": [
+    {
+     "service": "communication",
+     "evidence": [
+      "app/Domain/Events/Actions/Customers/Customers/SendMail/CustomerUpdatedAction.php:10",
+      "config/kafka-consumer.php:93"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "logistic.fact.delivery-orders.1",
+   "publishers": [
+    {
+     "service": "logistic",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Send/SendDeliveryOrderEventAction.php:17"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "oms",
+     "evidence": [
+      "app/modules/orders/kafka/messages.go:15",
+      "bootstrap/kafka.go:14"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "marketing.command.discount-catalog-calculate.1",
+   "publishers": [
+    {
+     "service": "marketing",
+     "evidence": [
+      "app/Domain/Kafka/Messages/Send/ModelEvent/DiscountCatalogCalculateMessage.php:23"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "catalog-cache",
+     "evidence": [
+      "app/modules/discounts/kafka/message.go:3",
+      "bootstrap/kafka.go:33"
+     ]
+    },
+    {
+     "service": "feed",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/ListenDiscountCatalogCalculateAction.php:12",
+      "config/kafka-consumer.php:125"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "orders.fact.deliveries.1",
+   "publishers": [
+    {
+     "service": "oms",
+     "evidence": [
+      "app/modules/orders/commands/test.go:53",
+      "app/modules/orders/kafka/events.go:84",
+      "app/modules/orders/kafka/messages.go:14"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "communication",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/Orders/ListenDeliveryAction.php:13",
+      "config/kafka-consumer.php:109"
+     ]
+    },
+    {
+     "service": "logistic",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/DeliveryListenAction.php:14",
+      "config/kafka-consumer.php:26"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "orders.fact.orders.1",
+   "publishers": [
+    {
+     "service": "oms",
+     "evidence": [
+      "app/modules/orders/kafka/events.go:60",
+      "app/modules/orders/kafka/messages.go:13"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "baskets",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/ListenOrderAction.php:13",
+      "config/kafka-consumer.php:16"
+     ]
+    },
+    {
+     "service": "communication",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/Orders/ListenOrderAction.php:15",
+      "config/kafka-consumer.php:101"
+     ]
+    },
+    {
+     "service": "crm",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/ListenOrderAction.php:17",
+      "config/kafka-consumer.php:18"
+     ]
+    },
+    {
+     "service": "marketing",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/Orders/ListenOrderAction.php:11",
+      "config/kafka-consumer.php:17"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "units.fact.b2b-registration-applications.1",
+   "publishers": [
+    {
+     "service": "bu",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Send/SendB2BRegistrationApplicationEventAction.php:17"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "communication",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/Units/ListenB2BRegistrationApplicationAction.php:13",
+      "config/kafka-consumer.php:125"
+     ]
+    },
+    {
+     "service": "customer-auth",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/ListenB2BRegistrationApplicationAction.php:11",
+      "config/kafka-consumer.php:22"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "units.fact.store-pickup-times.1",
+   "publishers": [],
+   "consumers": [
+    {
+     "service": "logistic",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/StorePickupTimeListenAction.php:12",
+      "config/kafka-consumer.php:18"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "units.fact.stores.1",
+   "publishers": [
+    {
+     "service": "bu",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Send/SendStoreEventAction.php:17"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "service": "offers",
+     "evidence": [
+      "app/Domain/Kafka/Actions/Listen/ListenStoreAction.php:11",
+      "config/kafka-consumer.php:26"
+     ]
+    }
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "service": "admin-gui-backend",
+   "role": "publisher",
+   "topic": "action-audit.fact.events.1",
+   "reason": "config-only: нет вызова publish в коде"
+  }
+ ],
+ "topics_without_consumer": [
+  "catalog.fact.customer-updated.1",
+  "customer-auth.fact.password-reset-first.1",
+  "customer-auth.fact.password-reset-second.1"
+ ],
+ "topics_without_publisher": [
+  "action-audit.fact.events.1",
+  "customer-auth.fact.password-reset-success.1",
+  "customer-auth.fact.password-reset.1",
+  "customers.fact.customer-updated.1",
+  "units.fact.store-pickup-times.1"
+ ],
+ "confirmed_publisher_sides": 34,
+ "confirmed_consumer_sides": 54
+}

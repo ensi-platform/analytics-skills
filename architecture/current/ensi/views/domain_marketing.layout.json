@@ -1,0 +1,56 @@
+{
+  "node": {
+    "width": 320,
+    "height": 150
+  },
+  "gap": {
+    "x": 700,
+    "y": 420
+  },
+  "groupPadding": 120,
+  "routeLast": [
+    "backoffice.admin_gui_backend"
+  ],
+  "cells": {
+    "marketing.marketing_svc": [
+      1,
+      1
+    ],
+    "marketing.marketing_svc_db": [
+      1,
+      2
+    ],
+    "kafka": [
+      1.0,
+      3
+    ],
+    "backoffice.admin_gui_backend": [
+      -0.5,
+      0
+    ],
+    "catalog.catalog_cache": [
+      0.5,
+      0
+    ],
+    "catalog.feed": [
+      1.5,
+      0
+    ],
+    "orders.baskets": [
+      2.5,
+      0
+    ],
+    "communication.communication_svc": [
+      0.0,
+      4
+    ],
+    "customers.crm": [
+      1.0,
+      4
+    ],
+    "orders.oms": [
+      2.0,
+      4
+    ]
+  }
+}

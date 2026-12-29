@@ -1,0 +1,3454 @@
+{
+  "_type": "element",
+  "tags": null,
+  "links": null,
+  "viewOf": "backoffice",
+  "_stage": "layouted",
+  "sourcePath": "views/generated/domains.c4",
+  "description": {
+    "txt": "Снимок 1.3 от 2026-12-29. Один сервис — один элемент; стек в technology. HTTP и Kafka подтверждены кодом, контекстные и хранилищные связи — курируемые. Методы и доказательства — в docs/backoffice.md."
+  },
+  "title": "Backoffice: контейнеры и потоки",
+  "id": "domain_backoffice",
+  "autoLayout": {
+    "direction": "TB"
+  },
+  "hash": "JWxXPrPZlq3Mu-n-1NFQEwSgeChjzMXg2YDHFMHdWbY",
+  "bounds": {
+    "x": -1060,
+    "y": -40,
+    "width": 5500,
+    "height": 3650
+  },
+  "nodes": [
+    {
+      "id": "employee",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [],
+      "outEdges": [
+        "xd8czb"
+      ],
+      "title": "Сотрудник",
+      "modelRef": "employee",
+      "shape": "person",
+      "color": "platform_external",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Работает в административной панели"
+      },
+      "tags": [],
+      "kind": "actor",
+      "x": 1020,
+      "y": 0,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 22,
+        "y": 51,
+        "width": 275,
+        "height": 47
+      }
+    },
+    {
+      "id": "seller",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [],
+      "outEdges": [
+        "1ntz2je"
+      ],
+      "title": "Продавец",
+      "modelRef": "seller",
+      "shape": "person",
+      "color": "platform_external",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Работает в кабинете продавца"
+      },
+      "tags": [],
+      "kind": "actor",
+      "x": 2040,
+      "y": 0,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 47,
+        "y": 51,
+        "width": 225,
+        "height": 47
+      }
+    },
+    {
+      "id": "@gr1",
+      "parent": null,
+      "kind": "@group",
+      "title": "Домен Backoffice",
+      "color": "primary",
+      "shape": "rectangle",
+      "children": [
+        "backoffice.admin_gui_frontend",
+        "backoffice.seller_gui_frontend",
+        "backoffice.admin_gui_backend",
+        "backoffice.seller_gui_backend"
+      ],
+      "inEdges": [
+        "xd8czb",
+        "1ntz2je"
+      ],
+      "outEdges": [
+        "upvrz6",
+        "1t9g1k0",
+        "18iz4q1",
+        "1yutr4m",
+        "15eae88",
+        "l5bqx4",
+        "1vj3l0a",
+        "pngi1h",
+        "ouf9c8",
+        "1rr21nm",
+        "1y0726g",
+        "1nr5frc",
+        "1j3d3g5",
+        "rgdtul",
+        "w63qx4",
+        "oj1620",
+        "spnlj0",
+        "1fr1wtv",
+        "1loculu",
+        "1ux7spy",
+        "4hnj8d",
+        "1kdgpgc"
+      ],
+      "level": 0,
+      "depth": 1,
+      "tags": [],
+      "style": {
+        "border": "dashed",
+        "opacity": 15
+      },
+      "x": 600,
+      "y": 400,
+      "width": 1880,
+      "height": 1010,
+      "labelBBox": {
+        "x": 24,
+        "y": 16,
+        "width": 110,
+        "height": 15
+      }
+    },
+    {
+      "id": "backoffice.admin_gui_frontend",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "xd8czb"
+      ],
+      "outEdges": [
+        "1z0o3eo"
+      ],
+      "title": "Admin GUI",
+      "modelRef": "backoffice.admin_gui_frontend",
+      "shape": "browser",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Административная панель"
+      },
+      "tags": [],
+      "technology": "React, Next.js",
+      "kind": "frontend",
+      "x": 1020,
+      "y": 560,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 64,
+        "y": 41,
+        "width": 192,
+        "height": 67
+      }
+    },
+    {
+      "id": "backoffice.seller_gui_frontend",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "1ntz2je"
+      ],
+      "outEdges": [
+        "1p3h6u8"
+      ],
+      "title": "Seller GUI",
+      "modelRef": "backoffice.seller_gui_frontend",
+      "shape": "browser",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Кабинет продавца"
+      },
+      "tags": [],
+      "technology": "React, Next.js",
+      "kind": "frontend",
+      "x": 2040,
+      "y": 560,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 93,
+        "y": 41,
+        "width": 133,
+        "height": 67
+      }
+    },
+    {
+      "id": "backoffice.admin_gui_backend",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "1z0o3eo"
+      ],
+      "outEdges": [
+        "upvrz6",
+        "1t9g1k0",
+        "18iz4q1",
+        "1yutr4m",
+        "15eae88",
+        "l5bqx4",
+        "1vj3l0a",
+        "pngi1h",
+        "ouf9c8",
+        "1rr21nm",
+        "1y0726g",
+        "1nr5frc",
+        "1j3d3g5",
+        "rgdtul",
+        "w63qx4",
+        "oj1620",
+        "spnlj0",
+        "1fr1wtv",
+        "1loculu"
+      ],
+      "title": "Admin GUI Backend",
+      "modelRef": "backoffice.admin_gui_backend",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "BFF административной панели"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 720,
+      "y": 1140,
+      "width": 920,
+      "height": 150,
+      "labelBBox": {
+        "x": 348,
+        "y": 41,
+        "width": 224,
+        "height": 67
+      }
+    },
+    {
+      "id": "backoffice.seller_gui_backend",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "1p3h6u8"
+      ],
+      "outEdges": [
+        "1ux7spy",
+        "4hnj8d",
+        "1kdgpgc"
+      ],
+      "title": "Seller GUI Backend",
+      "modelRef": "backoffice.seller_gui_backend",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "BFF кабинета продавца"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 2040,
+      "y": 1140,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 70,
+        "y": 41,
+        "width": 180,
+        "height": 67
+      }
+    },
+    {
+      "id": "catalog.catalog_cache",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "upvrz6"
+      ],
+      "outEdges": [],
+      "title": "Catalog Cache",
+      "modelRef": "catalog.catalog_cache",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Агрегированные данные каталога и индекс для поиска"
+      },
+      "tags": [],
+      "technology": "Go",
+      "kind": "service",
+      "x": 0,
+      "y": 560,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": -11,
+        "y": 32,
+        "width": 342,
+        "height": 85
+      }
+    },
+    {
+      "id": "catalog.feed",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1t9g1k0"
+      ],
+      "outEdges": [],
+      "title": "Feed",
+      "modelRef": "catalog.feed",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Товарные фиды сторонним площадкам и синхронизация с Ensi Cloud"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 0,
+      "y": 1140,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 20,
+        "y": 32,
+        "width": 279,
+        "height": 85
+      }
+    },
+    {
+      "id": "catalog.offers",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "18iz4q1"
+      ],
+      "outEdges": [],
+      "title": "Offers",
+      "modelRef": "catalog.offers",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Торговые предложения: остатки, цены, импорт"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 0,
+      "y": 1720,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": -7,
+        "y": 41,
+        "width": 333,
+        "height": 67
+      }
+    },
+    {
+      "id": "catalog.pim",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1yutr4m"
+      ],
+      "outEdges": [],
+      "title": "PIM",
+      "modelRef": "catalog.pim",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Карточки, категории, атрибуты, бренды, модерация и массовые операции"
+      },
+      "tags": [],
+      "technology": "Go",
+      "kind": "service",
+      "x": -1020,
+      "y": 2280,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 14,
+        "y": 32,
+        "width": 292,
+        "height": 85
+      }
+    },
+    {
+      "id": "cms.cms_svc",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "15eae88"
+      ],
+      "outEdges": [],
+      "title": "CMS",
+      "modelRef": "cms.cms_svc",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Страницы, баннеры, меню, шильдики, SEO-шаблоны"
+      },
+      "tags": [],
+      "technology": "Go",
+      "kind": "service",
+      "x": 0,
+      "y": 2280,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 31,
+        "y": 32,
+        "width": 258,
+        "height": 85
+      }
+    },
+    {
+      "id": "communication.communication_svc",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "l5bqx4"
+      ],
+      "outEdges": [],
+      "title": "Communication Manager",
+      "modelRef": "communication.communication_svc",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Уведомления по событиям платформы"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 1020,
+      "y": 2280,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 26,
+        "y": 41,
+        "width": 267,
+        "height": 67
+      }
+    },
+    {
+      "id": "customers.crm",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1vj3l0a"
+      ],
+      "outEdges": [],
+      "title": "CRM",
+      "modelRef": "customers.crm",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Взаимодействие с покупателями и их действия"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 2040,
+      "y": 2280,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": -11,
+        "y": 41,
+        "width": 342,
+        "height": 67
+      }
+    },
+    {
+      "id": "customers.customer_auth",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "pngi1h"
+      ],
+      "outEdges": [],
+      "title": "Customer Auth",
+      "modelRef": "customers.customer_auth",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Регистрация и авторизация покупателей"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 3060,
+      "y": 2280,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 10,
+        "y": 41,
+        "width": 300,
+        "height": 67
+      }
+    },
+    {
+      "id": "customers.customers_svc",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "ouf9c8"
+      ],
+      "outEdges": [],
+      "title": "Customers",
+      "modelRef": "customers.customers_svc",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Покупательские данные и контекст"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 4080,
+      "y": 2280,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 31,
+        "y": 41,
+        "width": 258,
+        "height": 67
+      }
+    },
+    {
+      "id": "files.files_cache",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1rr21nm"
+      ],
+      "outEdges": [],
+      "title": "Кэш ресайза",
+      "modelRef": "files.files_cache",
+      "shape": "rectangle",
+      "color": "platform_part",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Кэширует изображения после ресайза"
+      },
+      "tags": [],
+      "technology": "nginx",
+      "kind": "infra_part",
+      "x": -1020,
+      "y": 2840,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 22,
+        "y": 41,
+        "width": 275,
+        "height": 67
+      }
+    },
+    {
+      "id": "marketing.marketing_svc",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1nr5frc"
+      ],
+      "outEdges": [],
+      "title": "Marketing",
+      "modelRef": "marketing.marketing_svc",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Акции, скидки, промокоды"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 1020,
+      "y": 2840,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 66,
+        "y": 41,
+        "width": 187,
+        "height": 67
+      }
+    },
+    {
+      "id": "orders.baskets",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1j3d3g5"
+      ],
+      "outEdges": [],
+      "title": "Baskets",
+      "modelRef": "orders.baskets",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Корзины покупателей"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 2040,
+      "y": 2840,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 81,
+        "y": 41,
+        "width": 158,
+        "height": 67
+      }
+    },
+    {
+      "id": "orders.oms",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "rgdtul"
+      ],
+      "outEdges": [],
+      "title": "OMS",
+      "modelRef": "orders.oms",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Заказы и оплаты, включая платёжные шлюзы; статусы, возвраты, отгрузки"
+      },
+      "tags": [],
+      "technology": "Go",
+      "kind": "service",
+      "x": 3060,
+      "y": 2840,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 1,
+        "y": 32,
+        "width": 317,
+        "height": 85
+      }
+    },
+    {
+      "id": "reviews.reviews_svc",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "w63qx4"
+      ],
+      "outEdges": [],
+      "title": "Reviews",
+      "modelRef": "reviews.reviews_svc",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Хранение и управление отзывами"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 4080,
+      "y": 2840,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 39,
+        "y": 41,
+        "width": 242,
+        "height": 67
+      }
+    },
+    {
+      "id": "units.action_audit",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "oj1620"
+      ],
+      "outEdges": [],
+      "title": "Action Audit",
+      "modelRef": "units.action_audit",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Журнал действий пользователей"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 1520,
+      "y": 3420,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 41,
+        "y": 41,
+        "width": 237,
+        "height": 67
+      }
+    },
+    {
+      "id": "units.admin_auth",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "spnlj0"
+      ],
+      "outEdges": [],
+      "title": "Admin Auth",
+      "modelRef": "units.admin_auth",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Авторизация сотрудников, роли и права"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 3060,
+      "y": 1720,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 14,
+        "y": 41,
+        "width": 292,
+        "height": 67
+      }
+    },
+    {
+      "id": "logistic.logistic_svc",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1y0726g",
+        "1ux7spy"
+      ],
+      "outEdges": [],
+      "title": "Logistic",
+      "modelRef": "logistic.logistic_svc",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Расчёт и условия доставки, службы доставки, геоданные"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 0,
+      "y": 2840,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": -7,
+        "y": 32,
+        "width": 333,
+        "height": 85
+      }
+    },
+    {
+      "id": "units.bu",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1fr1wtv",
+        "4hnj8d"
+      ],
+      "outEdges": [],
+      "title": "Business Units",
+      "modelRef": "units.bu",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Магазины, склады, продавцы, операторы"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 3060,
+      "y": 1140,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 16,
+        "y": 41,
+        "width": 287,
+        "height": 67
+      }
+    },
+    {
+      "id": "units.seller_auth",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1loculu",
+        "1kdgpgc"
+      ],
+      "outEdges": [],
+      "title": "Seller Auth",
+      "modelRef": "units.seller_auth",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Регистрация и авторизация продавцов, роли и права"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 3060,
+      "y": 560,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": -9,
+        "y": 32,
+        "width": 337,
+        "height": 85
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "upvrz6",
+      "source": "backoffice.admin_gui_backend",
+      "target": "catalog.catalog_cache",
+      "label": "19 методов, список по клику\nproducts: 5, elastic: 3, categories: 2, \ncommon: 2, nameplates: 2, properties: 2",
+      "points": [
+        [
+          720,
+          1220
+        ],
+        [
+          611.33,
+          1220.0
+        ],
+        [
+          502.67,
+          1220.0
+        ],
+        [
+          394.0,
+          1220.0
+        ],
+        [
+          386.3,
+          1220.0
+        ],
+        [
+          380.0,
+          1213.7
+        ],
+        [
+          380.0,
+          1206.0
+        ],
+        [
+          380.0,
+          1035.33
+        ],
+        [
+          380.0,
+          864.67
+        ],
+        [
+          380.0,
+          694.0
+        ],
+        [
+          380.0,
+          686.3
+        ],
+        [
+          373.7,
+          680.0
+        ],
+        [
+          366.0,
+          680.0
+        ],
+        [
+          350.67,
+          680.0
+        ],
+        [
+          335.33,
+          680.0
+        ],
+        [
+          320,
+          680
+        ]
+      ],
+      "labelBBox": {
+        "x": 246,
+        "y": 1060,
+        "width": 255,
+        "height": 51
+      },
+      "parent": null,
+      "relations": [
+        "5n2ngy",
+        "8464xf",
+        "3536vk",
+        "1uz950x",
+        "z39ql2",
+        "11kd81j",
+        "wla9zo",
+        "pec65x",
+        "1c26yca",
+        "1ejafsr",
+        "lj35yb",
+        "j1zohu",
+        "9d242p",
+        "gk07wg",
+        "1eza92f",
+        "1ci6rly",
+        "12t976t",
+        "1a07b0k",
+        "1ry7gtn"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1t9g1k0",
+      "source": "backoffice.admin_gui_backend",
+      "target": "catalog.feed",
+      "label": "11 методов, список по клику\nfeeds: 6, cloud: 3, categories: 1, \ncommon: 1",
+      "points": [
+        [
+          720,
+          1180
+        ],
+        [
+          586.67,
+          1180.0
+        ],
+        [
+          453.33,
+          1180.0
+        ],
+        [
+          320,
+          1180
+        ]
+      ],
+      "labelBBox": {
+        "x": 382,
+        "y": 1150,
+        "width": 202,
+        "height": 51
+      },
+      "parent": null,
+      "relations": [
+        "x00y4o",
+        "1sycmjm",
+        "1qlf52b",
+        "16qgluo",
+        "17r197l",
+        "1iyaazq",
+        "1glctif",
+        "wqeaas",
+        "xqyxnp",
+        "4j71nu",
+        "269k6j"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "18iz4q1",
+      "source": "backoffice.admin_gui_backend",
+      "target": "catalog.offers",
+      "label": "9 методов, список по клику\noffers: 4, stocks: 3, common: 2",
+      "points": [
+        [
+          760,
+          1290
+        ],
+        [
+          760.0,
+          1442.0
+        ],
+        [
+          760.0,
+          1594.0
+        ],
+        [
+          760.0,
+          1746.0
+        ],
+        [
+          760.0,
+          1753.7
+        ],
+        [
+          753.7,
+          1760.0
+        ],
+        [
+          746.0,
+          1760.0
+        ],
+        [
+          604.0,
+          1760.0
+        ],
+        [
+          462.0,
+          1760.0
+        ],
+        [
+          320,
+          1760
+        ]
+      ],
+      "labelBBox": {
+        "x": 580,
+        "y": 1738,
+        "width": 195,
+        "height": 35
+      },
+      "parent": null,
+      "relations": [
+        "efsvey",
+        "10b1d57",
+        "12ft4lk",
+        "1317ih",
+        "1p8xuz2",
+        "c32aq7",
+        "e7u26k",
+        "1bw672l",
+        "1fam48y"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1yutr4m",
+      "source": "backoffice.admin_gui_backend",
+      "target": "catalog.pim",
+      "label": "78 методов, список по клику\nproducts: 28, categories: 23, \nclassifiers: 19, imports: 5, common: 2, \nsupport: 1",
+      "points": [
+        [
+          720,
+          1260
+        ],
+        [
+          604.67,
+          1260.0
+        ],
+        [
+          489.33,
+          1260.0
+        ],
+        [
+          374.0,
+          1260.0
+        ],
+        [
+          366.3,
+          1260.0
+        ],
+        [
+          360.0,
+          1266.3
+        ],
+        [
+          360.0,
+          1274.0
+        ],
+        [
+          360.0,
+          1404.67
+        ],
+        [
+          360.0,
+          1535.33
+        ],
+        [
+          360.0,
+          1666.0
+        ],
+        [
+          360.0,
+          1673.7
+        ],
+        [
+          353.7,
+          1680.0
+        ],
+        [
+          346.0,
+          1680.0
+        ],
+        [
+          -11.33,
+          1680.0
+        ],
+        [
+          -368.67,
+          1680.0
+        ],
+        [
+          -726.0,
+          1680.0
+        ],
+        [
+          -733.7,
+          1680.0
+        ],
+        [
+          -740.0,
+          1686.3
+        ],
+        [
+          -740.0,
+          1694.0
+        ],
+        [
+          -740.0,
+          1889.33
+        ],
+        [
+          -740.0,
+          2084.67
+        ],
+        [
+          -740,
+          2280
+        ]
+      ],
+      "labelBBox": {
+        "x": -226,
+        "y": 1642,
+        "width": 239,
+        "height": 69
+      },
+      "parent": null,
+      "relations": [
+        "1i5o56k",
+        "1ewbxjm",
+        "19vg94j",
+        "i0de8",
+        "h3p0mp",
+        "tocrva",
+        "onh3g7",
+        "1eb59p0",
+        "1uwtwxh",
+        "1s4u2e2",
+        "1n3ydyz",
+        "1pmdu4z",
+        "g9y1f6",
+        "wimb69",
+        "1au0p2o",
+        "14eeogn",
+        "1u32xpy",
+        "ban5hx",
+        "pm1jec",
+        "3trx0b",
+        "tig69m",
+        "1339ats",
+        "1v015m9",
+        "1uedaky",
+        "18wlf1v",
+        "hva55g",
+        "19s1zxx",
+        "196e4wm",
+        "nom9dj",
+        "1gbrfo8",
+        "97f8hl",
+        "1w2mpg1",
+        "1otnfhs",
+        "19n6oer",
+        "r0xj3m",
+        "1aunjrp",
+        "13lo9tg",
+        "of7iqf",
+        "5sydfa",
+        "aa0sbd",
+        "311id4",
+        "1avc49q",
+        "15ugfun",
+        "1vi4m3g",
+        "d2p7ct",
+        "1w3b9y2",
+        "1r2fliz",
+        "hozpso",
+        "yaod15",
+        "xmtzfa",
+        "slyb07",
+        "1lle0v3",
+        "c8y85a",
+        "shmhwd",
+        "16t0vss",
+        "7s94kb",
+        "xgxdtm",
+        "1dplnkp",
+        "1s101h4",
+        "18cvw0n",
+        "1y1k59y",
+        "p21zk7",
+        "1eqq8ti",
+        "1uzeikl",
+        "a9ouhw",
+        "1aa158j",
+        "xlciq",
+        "h69m9t",
+        "vho068",
+        "12ak4en",
+        "1rz8dny",
+        "ec02yu",
+        "9b4ejr",
+        "yysksk",
+        "1fkh811",
+        "zjz8n6",
+        "uj3k83",
+        "1k6rqgw"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "15eae88",
+      "source": "backoffice.admin_gui_backend",
+      "target": "cms.cms_svc",
+      "label": "37 методов, список по клику\ncontents: 17, nameplates: 9, seo: 9, \nproducts: 2",
+      "points": [
+        [
+          800,
+          1290
+        ],
+        [
+          800.0,
+          1628.67
+        ],
+        [
+          800.0,
+          1967.33
+        ],
+        [
+          800.0,
+          2306.0
+        ],
+        [
+          800.0,
+          2313.7
+        ],
+        [
+          793.7,
+          2320.0
+        ],
+        [
+          786.0,
+          2320.0
+        ],
+        [
+          630.67,
+          2320.0
+        ],
+        [
+          475.33,
+          2320.0
+        ],
+        [
+          320,
+          2320
+        ]
+      ],
+      "labelBBox": {
+        "x": 595,
+        "y": 2290,
+        "width": 226,
+        "height": 51
+      },
+      "parent": null,
+      "relations": [
+        "okd6wv",
+        "1u63c40",
+        "q286wh",
+        "1rswziz",
+        "gp381m",
+        "1latcm1",
+        "8vdwoo",
+        "1e9nq73",
+        "35typq",
+        "17rk3a5",
+        "1ud8pbw",
+        "3n87gz",
+        "rkihyq",
+        "1j867fe",
+        "1hk8q2j",
+        "y1nwbc",
+        "1i0gpix",
+        "15owy3i",
+        "140zgqn",
+        "kiemzg",
+        "14h7g71",
+        "1u3lhci",
+        "1sfnzzn",
+        "p3kul9",
+        "gfoqyk",
+        "1522rhb",
+        "v2kzem",
+        "12mu3x5",
+        "tyy0ag",
+        "1ilc0t7",
+        "18lu8qi",
+        "zz04id",
+        "rb40vo",
+        "14fx2cc",
+        "c1x4t",
+        "15q0b1a",
+        "n8vge7"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "l5bqx4",
+      "source": "backoffice.admin_gui_backend",
+      "target": "communication.communication_svc",
+      "label": "24 метода, список по клику\nnotification-settings: 5, channels: 4, \nstatuses: 4, themes: 4, types: 4, \nnotification-setting-variables: 1",
+      "points": [
+        [
+          960,
+          1290
+        ],
+        [
+          960.0,
+          1628.67
+        ],
+        [
+          960.0,
+          1967.33
+        ],
+        [
+          960.0,
+          2306.0
+        ],
+        [
+          960.0,
+          2313.7
+        ],
+        [
+          966.3,
+          2320.0
+        ],
+        [
+          974.0,
+          2320.0
+        ],
+        [
+          989.33,
+          2320.0
+        ],
+        [
+          1004.67,
+          2320.0
+        ],
+        [
+          1020,
+          2320
+        ]
+      ],
+      "labelBBox": {
+        "x": 842,
+        "y": 1796,
+        "width": 223,
+        "height": 69
+      },
+      "parent": null,
+      "relations": [
+        "d8vnko",
+        "177cfll",
+        "1htka8q",
+        "19kigfv",
+        "1up8590",
+        "pmkvat",
+        "1ihg5sv",
+        "e2on3y",
+        "ap90gt",
+        "ltcqws",
+        "17616fv",
+        "2r9nqy",
+        "1yey32x",
+        "ahxrjs",
+        "pl9m53",
+        "1k7m5fa",
+        "rvdq5a",
+        "1nof7nj",
+        "1f2whcs",
+        "18ofd19",
+        "gjyqsa",
+        "1cd08aj",
+        "13rhhzs",
+        "xd0do9"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1vj3l0a",
+      "source": "backoffice.admin_gui_backend",
+      "target": "customers.crm",
+      "label": "19 методов, список по клику\ncustomers: 19",
+      "points": [
+        [
+          1560,
+          1290
+        ],
+        [
+          1560.0,
+          1628.67
+        ],
+        [
+          1560.0,
+          1967.33
+        ],
+        [
+          1560.0,
+          2306.0
+        ],
+        [
+          1560.0,
+          2313.7
+        ],
+        [
+          1566.3,
+          2320.0
+        ],
+        [
+          1574.0,
+          2320.0
+        ],
+        [
+          1729.33,
+          2320.0
+        ],
+        [
+          1884.67,
+          2320.0
+        ],
+        [
+          2040,
+          2320
+        ]
+      ],
+      "labelBBox": {
+        "x": 1456,
+        "y": 2024,
+        "width": 195,
+        "height": 35
+      },
+      "parent": null,
+      "relations": [
+        "1mdb8g4",
+        "14w4b39",
+        "1ck1cn7",
+        "bzeko2",
+        "1f4juo1",
+        "1p7kp9c",
+        "11gggjr",
+        "vtokm",
+        "140yykl",
+        "1e3zt5w",
+        "1rxgjt7",
+        "rctru2",
+        "188mvsy",
+        "y9zd43",
+        "18fbt4w",
+        "3s2m75",
+        "x51zpi",
+        "n6eh0n",
+        "xbqx1g"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "pngi1h",
+      "source": "backoffice.admin_gui_backend",
+      "target": "customers.customer_auth",
+      "label": "8 методов, список по клику\nusers: 7, confirmation-codes: 1",
+      "points": [
+        [
+          1480,
+          1290
+        ],
+        [
+          1480.0,
+          1682.0
+        ],
+        [
+          1480.0,
+          2074.0
+        ],
+        [
+          1480.0,
+          2466.0
+        ],
+        [
+          1480.0,
+          2473.7
+        ],
+        [
+          1486.3,
+          2480.0
+        ],
+        [
+          1494.0,
+          2480.0
+        ],
+        [
+          2024.67,
+          2480.0
+        ],
+        [
+          2555.33,
+          2480.0
+        ],
+        [
+          3086.0,
+          2480.0
+        ],
+        [
+          3093.7,
+          2480.0
+        ],
+        [
+          3100.0,
+          2473.7
+        ],
+        [
+          3100.0,
+          2466.0
+        ],
+        [
+          3100.0,
+          2454.0
+        ],
+        [
+          3100.0,
+          2442.0
+        ],
+        [
+          3100,
+          2430
+        ]
+      ],
+      "labelBBox": {
+        "x": 1686,
+        "y": 2458,
+        "width": 195,
+        "height": 35
+      },
+      "parent": null,
+      "relations": [
+        "1fuybsa",
+        "v266dh",
+        "11uouzo",
+        "u67tgn",
+        "zqqpza",
+        "1invo6d",
+        "15vtmx0",
+        "1wnpowz"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "ouf9c8",
+      "source": "backoffice.admin_gui_backend",
+      "target": "customers.customers_svc",
+      "label": "14 методов, список по клику\ncustomers: 14",
+      "points": [
+        [
+          1360,
+          1290
+        ],
+        [
+          1360.0,
+          1603.33
+        ],
+        [
+          1360.0,
+          1916.67
+        ],
+        [
+          1360.0,
+          2230.0
+        ],
+        [
+          1360.0,
+          2235.5
+        ],
+        [
+          1364.5,
+          2240.0
+        ],
+        [
+          1370.0,
+          2240.0
+        ],
+        [
+          1370.0,
+          2240.0
+        ],
+        [
+          1370.0,
+          2240.0
+        ],
+        [
+          1370.0,
+          2240.0
+        ],
+        [
+          1375.5,
+          2240.0
+        ],
+        [
+          1380.0,
+          2244.5
+        ],
+        [
+          1380.0,
+          2250.0
+        ],
+        [
+          1380.0,
+          2335.33
+        ],
+        [
+          1380.0,
+          2420.67
+        ],
+        [
+          1380.0,
+          2506.0
+        ],
+        [
+          1380.0,
+          2513.7
+        ],
+        [
+          1386.3,
+          2520.0
+        ],
+        [
+          1394.0,
+          2520.0
+        ],
+        [
+          2298.0,
+          2520.0
+        ],
+        [
+          3202.0,
+          2520.0
+        ],
+        [
+          4106.0,
+          2520.0
+        ],
+        [
+          4113.7,
+          2520.0
+        ],
+        [
+          4120.0,
+          2513.7
+        ],
+        [
+          4120.0,
+          2506.0
+        ],
+        [
+          4120.0,
+          2480.67
+        ],
+        [
+          4120.0,
+          2455.33
+        ],
+        [
+          4120,
+          2430
+        ]
+      ],
+      "labelBBox": {
+        "x": 2066,
+        "y": 2498,
+        "width": 195,
+        "height": 35
+      },
+      "parent": null,
+      "relations": [
+        "2iuavz",
+        "mmfcos",
+        "8nu8d9",
+        "48xhyq",
+        "8n3aqb",
+        "61a16j",
+        "1a8rqca",
+        "fq15tl",
+        "1d51lk",
+        "18o8wzj",
+        "dumk66",
+        "1id01ml",
+        "1403xek",
+        "1eshwtv"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1rr21nm",
+      "source": "backoffice.admin_gui_backend",
+      "target": "files.files_cache",
+      "label": "Загрузка файлов и защищённые файлы",
+      "description": {
+        "txt": "Admin GUI Backend читает защищённые файлы из shared storage; изображения и файлы загружаются через PIM (7), OMS (2), BU (1), CMS (1) и Logistic (1). Прямого HTTP-вызова Files нет. Основание: Storage::disk в app/Domain/Common/Actions/GetProtectedFilePathAction.php; 12 upload/attach/preload HTTP-вызовов в PIM/CMS/Logistic/OMS/BU (flows.json)."
+      },
+      "points": [
+        [
+          880,
+          1290
+        ],
+        [
+          880.0,
+          1755.33
+        ],
+        [
+          880.0,
+          2220.67
+        ],
+        [
+          880.0,
+          2686.0
+        ],
+        [
+          880.0,
+          2693.7
+        ],
+        [
+          873.7,
+          2700.0
+        ],
+        [
+          866.0,
+          2700.0
+        ],
+        [
+          335.33,
+          2700.0
+        ],
+        [
+          -195.33,
+          2700.0
+        ],
+        [
+          -726.0,
+          2700.0
+        ],
+        [
+          -733.7,
+          2700.0
+        ],
+        [
+          -740.0,
+          2706.3
+        ],
+        [
+          -740.0,
+          2714.0
+        ],
+        [
+          -740.0,
+          2756.0
+        ],
+        [
+          -740.0,
+          2798.0
+        ],
+        [
+          -740,
+          2840
+        ]
+      ],
+      "labelBBox": {
+        "x": 402,
+        "y": 2687,
+        "width": 253,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "17ncpg5"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1y0726g",
+      "source": "backoffice.admin_gui_backend",
+      "target": "logistic.logistic_svc",
+      "label": "60 методов, список по клику\ndelivery-services: 20, geos: 15, \ndelivery-kpis: 14, delivery-prices: 6, \ncargo-orders: 5",
+      "points": [
+        [
+          840,
+          1290
+        ],
+        [
+          840.0,
+          1768.67
+        ],
+        [
+          840.0,
+          2247.33
+        ],
+        [
+          840.0,
+          2726.0
+        ],
+        [
+          840.0,
+          2733.7
+        ],
+        [
+          833.7,
+          2740.0
+        ],
+        [
+          826.0,
+          2740.0
+        ],
+        [
+          635.33,
+          2740.0
+        ],
+        [
+          444.67,
+          2740.0
+        ],
+        [
+          254.0,
+          2740.0
+        ],
+        [
+          246.3,
+          2740.0
+        ],
+        [
+          240.0,
+          2746.3
+        ],
+        [
+          240.0,
+          2754.0
+        ],
+        [
+          240.0,
+          2782.67
+        ],
+        [
+          240.0,
+          2811.33
+        ],
+        [
+          240,
+          2840
+        ]
+      ],
+      "labelBBox": {
+        "x": 676,
+        "y": 2702,
+        "width": 223,
+        "height": 69
+      },
+      "parent": null,
+      "relations": [
+        "149plg2",
+        "11fh4o",
+        "60zcyh",
+        "1tahb22",
+        "1fjgo4b",
+        "192dq0s",
+        "1e1xlul",
+        "12abhz2",
+        "ojav1b",
+        "gtjlgw",
+        "lt3hap",
+        "11sbpo9",
+        "1jpwsew",
+        "1hrsl7",
+        "1n8fct6",
+        "as5wl9",
+        "spqzbw",
+        "19iq1hb",
+        "w89jq6",
+        "1hkfu0h",
+        "gwus0",
+        "103baf2",
+        "1rvfrkv",
+        "1pw9kfw",
+        "1yxtiu5",
+        "1r3h3i2",
+        "juhior",
+        "hvbbjs",
+        "qwv9y1",
+        "1fvfera",
+        "8mftxz",
+        "1t3gzj",
+        "16j9526",
+        "1x4o3y5",
+        "7lo5jw",
+        "st9a2j",
+        "1xjey56",
+        "p3pv21",
+        "yltymw",
+        "hl7lbr",
+        "1mbd9ee",
+        "j33530",
+        "o2n0wt",
+        "cb0x1a",
+        "1xl4c2n",
+        "1a38y60",
+        "1f2stzt",
+        "13b6q4a",
+        "pk636j",
+        "yv79f8",
+        "13ur591",
+        "1jtzdml",
+        "2qgee4",
+        "jjfgjj",
+        "68yyse",
+        "bt14qh",
+        "tqm7h4",
+        "1ajl9mj",
+        "x94rve",
+        "kzfzp"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1nr5frc",
+      "source": "backoffice.admin_gui_backend",
+      "target": "marketing.marketing_svc",
+      "label": "15 методов, список по клику\ndiscounts: 10, promo-codes: 5",
+      "points": [
+        [
+          1400,
+          1290
+        ],
+        [
+          1400.0,
+          1815.33
+        ],
+        [
+          1400.0,
+          2340.67
+        ],
+        [
+          1400.0,
+          2866.0
+        ],
+        [
+          1400.0,
+          2873.7
+        ],
+        [
+          1393.7,
+          2880.0
+        ],
+        [
+          1386.0,
+          2880.0
+        ],
+        [
+          1370.67,
+          2880.0
+        ],
+        [
+          1355.33,
+          2880.0
+        ],
+        [
+          1340,
+          2880
+        ]
+      ],
+      "labelBBox": {
+        "x": 1296,
+        "y": 2524,
+        "width": 195,
+        "height": 35
+      },
+      "parent": null,
+      "relations": [
+        "1oj055g",
+        "1vg684y",
+        "pphkwj",
+        "hqd8mo",
+        "mz4f9t",
+        "1610x12",
+        "ac9sn",
+        "1rcbzhw",
+        "1wl3651",
+        "czd9dm",
+        "169so4b",
+        "1qmo6pf",
+        "ts8xzm",
+        "gidmb5",
+        "4om6o"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1j3d3g5",
+      "source": "backoffice.admin_gui_backend",
+      "target": "orders.baskets",
+      "label": "GET common/settings\nPATCH common/settings\nPOST baskets/basket-items:search\nPOST baskets:search",
+      "points": [
+        [
+          1520,
+          1290
+        ],
+        [
+          1520.0,
+          1815.33
+        ],
+        [
+          1520.0,
+          2340.67
+        ],
+        [
+          1520.0,
+          2866.0
+        ],
+        [
+          1520.0,
+          2873.7
+        ],
+        [
+          1526.3,
+          2880.0
+        ],
+        [
+          1534.0,
+          2880.0
+        ],
+        [
+          1702.67,
+          2880.0
+        ],
+        [
+          1871.33,
+          2880.0
+        ],
+        [
+          2040,
+          2880
+        ]
+      ],
+      "labelBBox": {
+        "x": 1402,
+        "y": 2566,
+        "width": 223,
+        "height": 69
+      },
+      "parent": null,
+      "relations": [
+        "1y4nfoq",
+        "1r6jjl7",
+        "bnyn54",
+        "mu57jd"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "rgdtul",
+      "source": "backoffice.admin_gui_backend",
+      "target": "orders.oms",
+      "label": "24 метода, список по клику\norders: 13, refunds: 9, common: 2",
+      "points": [
+        [
+          920,
+          1290
+        ],
+        [
+          920.0,
+          1868.67
+        ],
+        [
+          920.0,
+          2447.33
+        ],
+        [
+          920.0,
+          3026.0
+        ],
+        [
+          920.0,
+          3033.7
+        ],
+        [
+          926.3,
+          3040.0
+        ],
+        [
+          934.0,
+          3040.0
+        ],
+        [
+          1651.33,
+          3040.0
+        ],
+        [
+          2368.67,
+          3040.0
+        ],
+        [
+          3086.0,
+          3040.0
+        ],
+        [
+          3093.7,
+          3040.0
+        ],
+        [
+          3100.0,
+          3033.7
+        ],
+        [
+          3100.0,
+          3026.0
+        ],
+        [
+          3100.0,
+          3014.0
+        ],
+        [
+          3100.0,
+          3002.0
+        ],
+        [
+          3100,
+          2990
+        ]
+      ],
+      "labelBBox": {
+        "x": 1046,
+        "y": 3018,
+        "width": 214,
+        "height": 35
+      },
+      "parent": null,
+      "relations": [
+        "1lwqetq",
+        "18idvdb",
+        "1x96c6m",
+        "atmpbj",
+        "wbml9o",
+        "co550t",
+        "1bio65m",
+        "1o48l9n",
+        "al4f8o",
+        "1pyr0yx",
+        "pvx8va",
+        "12hhnzb",
+        "dix1lb",
+        "4ca0um",
+        "42dop9",
+        "oczemk",
+        "1qtixjf",
+        "1hmvwsq",
+        "1hczknd",
+        "2mh8lk",
+        "156s093",
+        "w04zie",
+        "1d7zey4",
+        "1wpt0j1"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "w63qx4",
+      "source": "backoffice.admin_gui_backend",
+      "target": "reviews.reviews_svc",
+      "label": "DELETE reviews/{id}\nGET reviews/{id}\nPATCH reviews/{id}\nPOST reviews:mass-delete\nPOST reviews:search",
+      "points": [
+        [
+          1000,
+          1290
+        ],
+        [
+          1000.0,
+          1603.33
+        ],
+        [
+          1000.0,
+          1916.67
+        ],
+        [
+          1000.0,
+          2230.0
+        ],
+        [
+          1000.0,
+          2235.5
+        ],
+        [
+          995.5,
+          2240.0
+        ],
+        [
+          990.0,
+          2240.0
+        ],
+        [
+          990.0,
+          2240.0
+        ],
+        [
+          990.0,
+          2240.0
+        ],
+        [
+          990.0,
+          2240.0
+        ],
+        [
+          984.5,
+          2240.0
+        ],
+        [
+          980.0,
+          2244.5
+        ],
+        [
+          980.0,
+          2250.0
+        ],
+        [
+          980.0,
+          2522.0
+        ],
+        [
+          980.0,
+          2794.0
+        ],
+        [
+          980.0,
+          3066.0
+        ],
+        [
+          980.0,
+          3073.7
+        ],
+        [
+          986.3,
+          3080.0
+        ],
+        [
+          994.0,
+          3080.0
+        ],
+        [
+          2031.33,
+          3080.0
+        ],
+        [
+          3068.67,
+          3080.0
+        ],
+        [
+          4106.0,
+          3080.0
+        ],
+        [
+          4113.7,
+          3080.0
+        ],
+        [
+          4120.0,
+          3073.7
+        ],
+        [
+          4120.0,
+          3066.0
+        ],
+        [
+          4120.0,
+          3040.67
+        ],
+        [
+          4120.0,
+          3015.33
+        ],
+        [
+          4120,
+          2990
+        ]
+      ],
+      "labelBBox": {
+        "x": 1596,
+        "y": 3034,
+        "width": 174,
+        "height": 85
+      },
+      "parent": null,
+      "relations": [
+        "1rwtc2j",
+        "il5qey",
+        "18e6c65",
+        "e0lqrg",
+        "1njtuqn"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "oj1620",
+      "source": "backoffice.admin_gui_backend",
+      "target": "units.action_audit",
+      "label": "7 методов, список по клику\naudit: 7",
+      "points": [
+        [
+          1440,
+          1290
+        ],
+        [
+          1440.0,
+          2008.67
+        ],
+        [
+          1440.0,
+          2727.33
+        ],
+        [
+          1440.0,
+          3446.0
+        ],
+        [
+          1440.0,
+          3453.7
+        ],
+        [
+          1446.3,
+          3460.0
+        ],
+        [
+          1454.0,
+          3460.0
+        ],
+        [
+          1476.0,
+          3460.0
+        ],
+        [
+          1498.0,
+          3460.0
+        ],
+        [
+          1520,
+          3460
+        ]
+      ],
+      "labelBBox": {
+        "x": 1340,
+        "y": 2994,
+        "width": 187,
+        "height": 35
+      },
+      "parent": null,
+      "relations": [
+        "1ciqtem",
+        "rq3xch",
+        "1w1brgw",
+        "1oh8tvc",
+        "pvihvd",
+        "11hbt8a",
+        "524cqj"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "spnlj0",
+      "source": "backoffice.admin_gui_backend",
+      "target": "units.admin_auth",
+      "label": "17 методов, список по клику\nusers: 9, roles: 5, oauth: 2, enums: 1",
+      "points": [
+        [
+          1640,
+          1220
+        ],
+        [
+          1755.33,
+          1220.0
+        ],
+        [
+          1870.67,
+          1220.0
+        ],
+        [
+          1986.0,
+          1220.0
+        ],
+        [
+          1993.7,
+          1220.0
+        ],
+        [
+          2000.0,
+          1226.3
+        ],
+        [
+          2000.0,
+          1234.0
+        ],
+        [
+          2000.0,
+          1404.67
+        ],
+        [
+          2000.0,
+          1575.33
+        ],
+        [
+          2000.0,
+          1746.0
+        ],
+        [
+          2000.0,
+          1753.7
+        ],
+        [
+          2006.3,
+          1760.0
+        ],
+        [
+          2014.0,
+          1760.0
+        ],
+        [
+          2362.67,
+          1760.0
+        ],
+        [
+          2711.33,
+          1760.0
+        ],
+        [
+          3060,
+          1760
+        ]
+      ],
+      "labelBBox": {
+        "x": 1958,
+        "y": 1738,
+        "width": 231,
+        "height": 35
+      },
+      "parent": null,
+      "relations": [
+        "hrxtyg",
+        "1w7c02x",
+        "1jrmga2",
+        "kif97v",
+        "da8vs4",
+        "1rpn1wl",
+        "u3rf7v",
+        "3it616",
+        "1sqcouh",
+        "14fttjc",
+        "1ldlrrj",
+        "usniku",
+        "kz2zf1",
+        "1vpo630",
+        "1xdc6gz",
+        "16sdxaa",
+        "1a08mju"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1fr1wtv",
+      "source": "backoffice.admin_gui_backend",
+      "target": "units.bu",
+      "label": "34 метода, список по клику\nb2b-clients: 17, stores: 13, sellers: 4",
+      "points": [
+        [
+          1600,
+          1290
+        ],
+        [
+          1600.0,
+          1302.0
+        ],
+        [
+          1600.0,
+          1314.0
+        ],
+        [
+          1600.0,
+          1326.0
+        ],
+        [
+          1600.0,
+          1333.7
+        ],
+        [
+          1606.3,
+          1340.0
+        ],
+        [
+          1614.0,
+          1340.0
+        ],
+        [
+          2104.67,
+          1340.0
+        ],
+        [
+          2595.33,
+          1340.0
+        ],
+        [
+          3086.0,
+          1340.0
+        ],
+        [
+          3093.7,
+          1340.0
+        ],
+        [
+          3100.0,
+          1333.7
+        ],
+        [
+          3100.0,
+          1326.0
+        ],
+        [
+          3100.0,
+          1314.0
+        ],
+        [
+          3100.0,
+          1302.0
+        ],
+        [
+          3100,
+          1290
+        ]
+      ],
+      "labelBBox": {
+        "x": 2229,
+        "y": 1318,
+        "width": 228,
+        "height": 35
+      },
+      "parent": null,
+      "relations": [
+        "xrj2uc",
+        "16b05wn",
+        "4t7tie",
+        "1i1d529",
+        "46t1k0",
+        "cqa4mb",
+        "1a9lu76",
+        "1u8oe0d",
+        "ge4ai4",
+        "18rlpae",
+        "1h0w13b",
+        "1ktcf2c",
+        "p97mo5",
+        "f6vo02",
+        "ng5zsz",
+        "r8mds0",
+        "1uplncx",
+        "re6wy6",
+        "znh8r3",
+        "1xtte7b",
+        "1mlenom",
+        "1awb2n9",
+        "1c0o38k",
+        "1493cwz",
+        "t0omea",
+        "hbl1cx",
+        "ify1y8",
+        "1ggelv3",
+        "157zvce",
+        "1nazi4o",
+        "z5b4y1",
+        "1gz5j0q",
+        "1o163m3",
+        "hulhfw"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1loculu",
+      "source": "backoffice.admin_gui_backend",
+      "target": "units.seller_auth",
+      "label": "8 методов, список по клику\nusers: 6, roles: 2",
+      "points": [
+        [
+          1640,
+          1180
+        ],
+        [
+          1755.33,
+          1180.0
+        ],
+        [
+          1870.67,
+          1180.0
+        ],
+        [
+          1986.0,
+          1180.0
+        ],
+        [
+          1993.7,
+          1180.0
+        ],
+        [
+          2000.0,
+          1173.7
+        ],
+        [
+          2000.0,
+          1166.0
+        ],
+        [
+          2000.0,
+          948.67
+        ],
+        [
+          2000.0,
+          731.33
+        ],
+        [
+          2000.0,
+          514.0
+        ],
+        [
+          2000.0,
+          506.3
+        ],
+        [
+          2006.3,
+          500.0
+        ],
+        [
+          2014.0,
+          500.0
+        ],
+        [
+          2371.33,
+          500.0
+        ],
+        [
+          2728.67,
+          500.0
+        ],
+        [
+          3086.0,
+          500.0
+        ],
+        [
+          3093.7,
+          500.0
+        ],
+        [
+          3100.0,
+          506.3
+        ],
+        [
+          3100.0,
+          514.0
+        ],
+        [
+          3100.0,
+          529.33
+        ],
+        [
+          3100.0,
+          544.67
+        ],
+        [
+          3100,
+          560
+        ]
+      ],
+      "labelBBox": {
+        "x": 1960,
+        "y": 478,
+        "width": 187,
+        "height": 35
+      },
+      "parent": null,
+      "relations": [
+        "1jufvnw",
+        "1t7d5bj",
+        "ub5d1q",
+        "16zw40x",
+        "1senvy8",
+        "f2zovc",
+        "algih5",
+        "qex6ne"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1z0o3eo",
+      "source": "backoffice.admin_gui_frontend",
+      "target": "backoffice.admin_gui_backend",
+      "label": "API панели",
+      "description": {
+        "txt": "Admin GUI обращается к своему BFF. Основание: ARCHITECTURE.md:35; PROJECT-MAP.md:33."
+      },
+      "points": [
+        [
+          1020,
+          680
+        ],
+        [
+          1004.67,
+          680.0
+        ],
+        [
+          989.33,
+          680.0
+        ],
+        [
+          974.0,
+          680.0
+        ],
+        [
+          966.3,
+          680.0
+        ],
+        [
+          960.0,
+          686.3
+        ],
+        [
+          960.0,
+          694.0
+        ],
+        [
+          960.0,
+          842.67
+        ],
+        [
+          960.0,
+          991.33
+        ],
+        [
+          960,
+          1140
+        ]
+      ],
+      "labelBBox": {
+        "x": 914,
+        "y": 867,
+        "width": 77,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "1vb9z2q"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1ux7spy",
+      "source": "backoffice.seller_gui_backend",
+      "target": "logistic.logistic_svc",
+      "label": "GET delivery-services/{id}\nPOST delivery-services:search\nPOST delivery-services:search-one",
+      "points": [
+        [
+          2040,
+          1260
+        ],
+        [
+          1924.67,
+          1260.0
+        ],
+        [
+          1809.33,
+          1260.0
+        ],
+        [
+          1694.0,
+          1260.0
+        ],
+        [
+          1686.3,
+          1260.0
+        ],
+        [
+          1680.0,
+          1266.3
+        ],
+        [
+          1680.0,
+          1274.0
+        ],
+        [
+          1680.0,
+          1771.33
+        ],
+        [
+          1680.0,
+          2268.67
+        ],
+        [
+          1680.0,
+          2766.0
+        ],
+        [
+          1680.0,
+          2773.7
+        ],
+        [
+          1673.7,
+          2780.0
+        ],
+        [
+          1666.0,
+          2780.0
+        ],
+        [
+          1208.67,
+          2780.0
+        ],
+        [
+          751.33,
+          2780.0
+        ],
+        [
+          294.0,
+          2780.0
+        ],
+        [
+          286.3,
+          2780.0
+        ],
+        [
+          280.0,
+          2786.3
+        ],
+        [
+          280.0,
+          2794.0
+        ],
+        [
+          280.0,
+          2809.33
+        ],
+        [
+          280.0,
+          2824.67
+        ],
+        [
+          280,
+          2840
+        ]
+      ],
+      "labelBBox": {
+        "x": 1561,
+        "y": 2650,
+        "width": 224,
+        "height": 51
+      },
+      "parent": null,
+      "relations": [
+        "xcwum7",
+        "1p4062g",
+        "1l147sp"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "4hnj8d",
+      "source": "backoffice.seller_gui_backend",
+      "target": "units.bu",
+      "label": "15 методов, список по клику\nstores: 13, sellers: 2",
+      "points": [
+        [
+          2360,
+          1180
+        ],
+        [
+          2593.33,
+          1180.0
+        ],
+        [
+          2826.67,
+          1180.0
+        ],
+        [
+          3060,
+          1180
+        ]
+      ],
+      "labelBBox": {
+        "x": 2606,
+        "y": 1158,
+        "width": 195,
+        "height": 35
+      },
+      "parent": null,
+      "relations": [
+        "127sakh",
+        "17ziotc",
+        "1erebin",
+        "1kj4pri",
+        "9vljjd",
+        "1fn3rrc",
+        "17wu4ff",
+        "1cewqh6",
+        "ixxp65",
+        "1opfxe4",
+        "1gz6a27",
+        "1lh8w3y",
+        "tg99gh",
+        "6nfpc",
+        "1et0hyg"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1kdgpgc",
+      "source": "backoffice.seller_gui_backend",
+      "target": "units.seller_auth",
+      "label": "7 методов, список по клику\nusers: 5, oauth: 2",
+      "points": [
+        [
+          2320,
+          1140
+        ],
+        [
+          2320.0,
+          1018.0
+        ],
+        [
+          2320.0,
+          896.0
+        ],
+        [
+          2320.0,
+          774.0
+        ],
+        [
+          2320.0,
+          766.3
+        ],
+        [
+          2326.3,
+          760.0
+        ],
+        [
+          2334.0,
+          760.0
+        ],
+        [
+          2584.67,
+          760.0
+        ],
+        [
+          2835.33,
+          760.0
+        ],
+        [
+          3086.0,
+          760.0
+        ],
+        [
+          3093.7,
+          760.0
+        ],
+        [
+          3100.0,
+          753.7
+        ],
+        [
+          3100.0,
+          746.0
+        ],
+        [
+          3100.0,
+          734.0
+        ],
+        [
+          3100.0,
+          722.0
+        ],
+        [
+          3100,
+          710
+        ]
+      ],
+      "labelBBox": {
+        "x": 2484,
+        "y": 738,
+        "width": 187,
+        "height": 35
+      },
+      "parent": null,
+      "relations": [
+        "1fgun0o",
+        "8yzzd7",
+        "8r8cy2",
+        "pb08ct",
+        "p8pz4c",
+        "1hrzdfz",
+        "1hk7r0u"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1p3h6u8",
+      "source": "backoffice.seller_gui_frontend",
+      "target": "backoffice.seller_gui_backend",
+      "label": "API кабинета",
+      "description": {
+        "txt": "Seller GUI обращается к своему BFF. Основание: ARCHITECTURE.md:35; PROJECT-MAP.md:33."
+      },
+      "points": [
+        [
+          2200,
+          710
+        ],
+        [
+          2200.0,
+          853.33
+        ],
+        [
+          2200.0,
+          996.67
+        ],
+        [
+          2200,
+          1140
+        ]
+      ],
+      "labelBBox": {
+        "x": 2146,
+        "y": 912,
+        "width": 93,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "1jb32mp"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "xd8czb",
+      "source": "employee",
+      "target": "backoffice.admin_gui_frontend",
+      "label": "Управление платформой",
+      "description": {
+        "txt": "Сотрудник работает в Admin GUI. Основание: ARCHITECTURE.md:35; PROJECT-MAP.md:33."
+      },
+      "points": [
+        [
+          1180,
+          150
+        ],
+        [
+          1180.0,
+          286.67
+        ],
+        [
+          1180.0,
+          423.33
+        ],
+        [
+          1180,
+          560
+        ]
+      ],
+      "labelBBox": {
+        "x": 1092,
+        "y": 342,
+        "width": 163,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "7n36ma"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1ntz2je",
+      "source": "seller",
+      "target": "backoffice.seller_gui_frontend",
+      "label": "Товары и заказы продавца",
+      "description": {
+        "txt": "Продавец работает в Seller GUI. Основание: ARCHITECTURE.md:35; PROJECT-MAP.md:33."
+      },
+      "points": [
+        [
+          2200,
+          150
+        ],
+        [
+          2200.0,
+          286.67
+        ],
+        [
+          2200.0,
+          423.33
+        ],
+        [
+          2200,
+          560
+        ]
+      ],
+      "labelBBox": {
+        "x": 2104,
+        "y": 342,
+        "width": 179,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "ktnpvy"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    }
+  ],
+  "_layout": "manual"
+}

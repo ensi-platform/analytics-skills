@@ -1,0 +1,548 @@
+{
+  "_type": "element",
+  "tags": null,
+  "links": null,
+  "viewOf": "reviews",
+  "_stage": "layouted",
+  "sourcePath": "views/generated/domains.c4",
+  "description": {
+    "txt": "Снимок 1.3 от 2026-12-29. Один сервис — один элемент; стек в technology. HTTP и Kafka подтверждены кодом, контекстные и хранилищные связи — курируемые. Методы и доказательства — в docs/reviews.md."
+  },
+  "title": "Reviews: контейнеры и потоки",
+  "id": "domain_reviews",
+  "autoLayout": {
+    "direction": "TB"
+  },
+  "hash": "nNnMBq2JC-eVphg0lbGmr_yRIWAb0bp15PJEALZuJTg",
+  "bounds": {
+    "x": -40,
+    "y": -40,
+    "width": 2440,
+    "height": 1490
+  },
+  "nodes": [
+    {
+      "id": "backoffice.admin_gui_backend",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [],
+      "outEdges": [
+        "w63qx4"
+      ],
+      "title": "Admin GUI Backend",
+      "modelRef": "backoffice.admin_gui_backend",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "BFF административной панели"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 520,
+      "y": 0,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 48,
+        "y": 41,
+        "width": 224,
+        "height": 67
+      }
+    },
+    {
+      "id": "sales_channels.customer_api_gateway",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [],
+      "outEdges": [
+        "19w37e8"
+      ],
+      "title": "Customer API Gateway",
+      "modelRef": "sales_channels.customer_api_gateway",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "BFF клиентских приложений"
+      },
+      "tags": [],
+      "technology": "Go",
+      "kind": "service",
+      "x": 1520,
+      "y": 0,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 53,
+        "y": 41,
+        "width": 213,
+        "height": 67
+      }
+    },
+    {
+      "id": "@gr1",
+      "parent": null,
+      "kind": "@group",
+      "title": "Домен Reviews",
+      "color": "primary",
+      "shape": "rectangle",
+      "children": [
+        "reviews.reviews_svc",
+        "reviews.reviews_svc_db"
+      ],
+      "inEdges": [
+        "w63qx4",
+        "19w37e8"
+      ],
+      "outEdges": [
+        "otajkk",
+        "1f3xr4a"
+      ],
+      "level": 0,
+      "depth": 1,
+      "tags": [],
+      "style": {
+        "border": "dashed",
+        "opacity": 15
+      },
+      "x": 900,
+      "y": 400,
+      "width": 560,
+      "height": 1010,
+      "labelBBox": {
+        "x": 24,
+        "y": 16,
+        "width": 88,
+        "height": 15
+      }
+    },
+    {
+      "id": "reviews.reviews_svc",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "w63qx4",
+        "19w37e8"
+      ],
+      "outEdges": [
+        "otajkk",
+        "1f3xr4a",
+        "zhqxoz"
+      ],
+      "title": "Reviews",
+      "modelRef": "reviews.reviews_svc",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Хранение и управление отзывами"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 1020,
+      "y": 560,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 39,
+        "y": 41,
+        "width": 242,
+        "height": 67
+      }
+    },
+    {
+      "id": "catalog.pim",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "otajkk"
+      ],
+      "outEdges": [],
+      "title": "PIM",
+      "modelRef": "catalog.pim",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Карточки, категории, атрибуты, бренды, модерация и массовые операции"
+      },
+      "tags": [],
+      "technology": "Go",
+      "kind": "service",
+      "x": 0,
+      "y": 560,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 14,
+        "y": 32,
+        "width": 292,
+        "height": 85
+      }
+    },
+    {
+      "id": "customers.customers_svc",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1f3xr4a"
+      ],
+      "outEdges": [],
+      "title": "Customers",
+      "modelRef": "customers.customers_svc",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Покупательские данные и контекст"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 2040,
+      "y": 560,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 31,
+        "y": 41,
+        "width": 258,
+        "height": 67
+      }
+    },
+    {
+      "id": "reviews.reviews_svc_db",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "zhqxoz"
+      ],
+      "outEdges": [],
+      "title": "Reviews DB",
+      "modelRef": "reviews.reviews_svc_db",
+      "shape": "cylinder",
+      "color": "platform_part",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "База reviews_reviews. Владение: database/migrations, .env.example:18,21."
+      },
+      "tags": [],
+      "technology": "PostgreSQL",
+      "kind": "datastore",
+      "x": 1020,
+      "y": 1140,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 18,
+        "y": 32,
+        "width": 283,
+        "height": 85
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "w63qx4",
+      "source": "backoffice.admin_gui_backend",
+      "target": "reviews.reviews_svc",
+      "label": "DELETE reviews/{id}\nGET reviews/{id}\nPATCH reviews/{id}\nPOST reviews:mass-delete\nPOST reviews:search",
+      "points": [
+        [
+          840,
+          120
+        ],
+        [
+          908.67,
+          120.0
+        ],
+        [
+          977.33,
+          120.0
+        ],
+        [
+          1046.0,
+          120.0
+        ],
+        [
+          1053.7,
+          120.0
+        ],
+        [
+          1060.0,
+          126.3
+        ],
+        [
+          1060.0,
+          134.0
+        ],
+        [
+          1060.0,
+          276.0
+        ],
+        [
+          1060.0,
+          418.0
+        ],
+        [
+          1060,
+          560
+        ]
+      ],
+      "labelBBox": {
+        "x": 966,
+        "y": 184,
+        "width": 174,
+        "height": 85
+      },
+      "parent": null,
+      "relations": [
+        "1rwtc2j",
+        "il5qey",
+        "18e6c65",
+        "e0lqrg",
+        "1njtuqn"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "otajkk",
+      "source": "reviews.reviews_svc",
+      "target": "catalog.pim",
+      "label": "GET products/published/{id}",
+      "description": {
+        "txt": "Get the object of Product by ID. Вызов: app/Domain/Reviews/Actions/CreateReviewAction.php. Контракт: resources/openapi/products/paths.yaml:448."
+      },
+      "points": [
+        [
+          1020,
+          600
+        ],
+        [
+          786.67,
+          600.0
+        ],
+        [
+          553.33,
+          600.0
+        ],
+        [
+          320,
+          600
+        ]
+      ],
+      "labelBBox": {
+        "x": 574,
+        "y": 587,
+        "width": 178,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "qexhux"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1f3xr4a",
+      "source": "reviews.reviews_svc",
+      "target": "customers.customers_svc",
+      "label": "GET customers/{id}",
+      "description": {
+        "txt": "Retrieving an object of type Customer. Вызов: app/Domain/Reviews/Actions/CreateReviewAction.php. Контракт: public/api-docs/v1/customers/customers_paths.yaml:87."
+      },
+      "points": [
+        [
+          1340,
+          600
+        ],
+        [
+          1573.33,
+          600.0
+        ],
+        [
+          1806.67,
+          600.0
+        ],
+        [
+          2040,
+          600
+        ]
+      ],
+      "labelBBox": {
+        "x": 1620,
+        "y": 587,
+        "width": 125,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "1eamqno"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "zhqxoz",
+      "source": "reviews.reviews_svc",
+      "target": "reviews.reviews_svc_db",
+      "label": "Хранение данных",
+      "description": {
+        "txt": "Сервис владеет своей БД: подтверждено миграцией и .env.example; не отдельный сетевой вызов. Основание: database/migrations; .env.example (DB_CONNECTION, DB_DATABASE)."
+      },
+      "points": [
+        [
+          1180,
+          710
+        ],
+        [
+          1180.0,
+          853.33
+        ],
+        [
+          1180.0,
+          996.67
+        ],
+        [
+          1180,
+          1140
+        ]
+      ],
+      "labelBBox": {
+        "x": 1114,
+        "y": 912,
+        "width": 117,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "pig5qe"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "19w37e8",
+      "source": "sales_channels.customer_api_gateway",
+      "target": "reviews.reviews_svc",
+      "label": "DELETE reviews/{id}\nGET reviews/{id}\nPOST reviews\nPOST reviews:search",
+      "points": [
+        [
+          1520,
+          120
+        ],
+        [
+          1451.33,
+          120.0
+        ],
+        [
+          1382.67,
+          120.0
+        ],
+        [
+          1314.0,
+          120.0
+        ],
+        [
+          1306.3,
+          120.0
+        ],
+        [
+          1300.0,
+          126.3
+        ],
+        [
+          1300.0,
+          134.0
+        ],
+        [
+          1300.0,
+          276.0
+        ],
+        [
+          1300.0,
+          418.0
+        ],
+        [
+          1300,
+          560
+        ]
+      ],
+      "labelBBox": {
+        "x": 1224,
+        "y": 192,
+        "width": 139,
+        "height": 69
+      },
+      "parent": null,
+      "relations": [
+        "yqilpj",
+        "lroexs",
+        "1mgumht",
+        "15h16ea"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    }
+  ],
+  "_layout": "manual"
+}

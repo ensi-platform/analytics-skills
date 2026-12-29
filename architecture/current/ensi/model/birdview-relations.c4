@@ -1,0 +1,171 @@
+// Сгенерировано build_snapshot.py из подтверждённых HTTP/Kafka- и курируемых контекстных связей.
+model {
+  backoffice -[http]-> catalog "Каталог" {
+    description "Доменная пара backoffice -> catalog: 117 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  backoffice -[http]-> cms "Контент" {
+    description "Доменная пара backoffice -> cms: 37 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  backoffice -[http]-> communication "Уведомления" {
+    description "Доменная пара backoffice -> communication: 24 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  backoffice -[http]-> customers "Покупатели" {
+    description "Доменная пара backoffice -> customers: 41 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  backoffice -[uses]-> files "Загрузка файлов и защищённые файлы" {
+    description "Доменная пара backoffice -> files: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): backoffice.admin_gui_backend -> files.files_cache (Storage::disk в app/Domain/Common/Actions/GetProtectedFilePathAction.php; 12 upload/attach/preload HTTP-вызовов в PIM/CMS/Logistic/OMS/BU (flows.json))"
+  }
+  backoffice -[http]-> logistic "Доставка" {
+    description "Доменная пара backoffice -> logistic: 63 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  backoffice -[http]-> marketing "Акции" {
+    description "Доменная пара backoffice -> marketing: 15 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  backoffice -[http]-> orders "Корзины и заказы" {
+    description "Доменная пара backoffice -> orders: 28 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  backoffice -[http]-> reviews "Отзывы" {
+    description "Доменная пара backoffice -> reviews: 5 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  backoffice -[http]-> units "Магазины, сотрудники, аудит" {
+    description "Доменная пара backoffice -> units: 88 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  buyer -[uses]-> sales_channels "Покупки" {
+    description "Доменная пара buyer -> sales_channels: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): buyer -> sales_channels.customer_apps (ARCHITECTURE.md:35; PROJECT-MAP.md:33)"
+  }
+  catalog -[http]-> cms "Шильдики" {
+    description "Доменная пара catalog -> cms: 1 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  catalog -[kafka]-> customers "Изменения товаров" {
+    description "Доменная пара catalog -> customers: 0 HTTP-вызовов, 1 Kafka-топиков. Подробности в docs/."
+  }
+  catalog -[http]-> ensi_cloud "Синхронизация каталога" {
+    description "Доменная пара catalog -> ensi_cloud: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): catalog.feed -> ensi_cloud (PROJECT-MAP.md:90; projects/ensi/model/birdview-relations.c4)"
+  }
+  catalog -[uses]-> files "Файлы и изображения товаров" {
+    description "Доменная пара catalog -> files: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): catalog.pim -> files.files_cache (ARCHITECTURE.md:147; projects/ensi/model/birdview-relations.c4); catalog.feed -> files.files_cache (ARCHITECTURE.md:147; projects/ensi/model/birdview-relations.c4)"
+  }
+  catalog -[http]-> marketing "Расчёт скидок" {
+    description "Доменная пара catalog -> marketing: 2 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  catalog -[uses]-> marketplaces "Товарные фиды" {
+    description "Доменная пара catalog -> marketplaces: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): catalog.feed -> marketplaces (PROJECT-MAP.md:90; projects/ensi/model/birdview-relations.c4)"
+  }
+  catalog -[http]-> units "Магазины" {
+    description "Доменная пара catalog -> units: 1 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  cms -[kafka]-> catalog "Товары и шильдики" {
+    description "Доменная пара cms -> catalog: 3 HTTP-вызовов, 2 Kafka-топиков. Подробности в docs/."
+  }
+  cms -[uses]-> files "Изображения контента" {
+    description "Доменная пара cms -> files: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): cms.cms_svc -> files.files_cache (ARCHITECTURE.md:147; projects/ensi/model/birdview-relations.c4)"
+  }
+  communication -[uses]-> files "Вложения сообщений" {
+    description "Доменная пара communication -> files: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): communication.internal_messenger -> files.files_cache (Storage::disk в app/Domain/Messages/Actions/CreateAttachmentAction.php)"
+  }
+  communication -[uses]-> mail_server "Письма" {
+    description "Доменная пара communication -> mail_server: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): communication.communication_svc -> mail_server (PROJECT-MAP.md:90; projects/ensi/model/birdview-relations.c4)"
+  }
+  customers -[http]-> catalog "Товары" {
+    description "Доменная пара customers -> catalog: 1 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  customers -[kafka]-> communication "События покупателей" {
+    description "Доменная пара customers -> communication: 0 HTTP-вызовов, 4 Kafka-топиков. Подробности в docs/."
+  }
+  customers -[uses]-> files "Аватары клиентов" {
+    description "Доменная пара customers -> files: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): customers.customers_svc -> files.files_cache (Storage::disk в app/Domain/Customers/Actions/Customers/SaveAvatarAction.php)"
+  }
+  customers -[http]-> orders "Заказы покупателя" {
+    description "Доменная пара customers -> orders: 3 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  customers -[http]-> units "B2B-клиенты" {
+    description "Доменная пара customers -> units: 1 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  employee -[uses]-> backoffice "Управление платформой" {
+    description "Доменная пара employee -> backoffice: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): employee -> backoffice.admin_gui_frontend (ARCHITECTURE.md:35; PROJECT-MAP.md:33)"
+  }
+  logistic -[http]-> delivery_services "Заказы на доставку" {
+    description "Доменная пара logistic -> delivery_services: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): logistic.logistic_svc -> delivery_services (PROJECT-MAP.md:90; projects/ensi/model/birdview-relations.c4)"
+  }
+  logistic -[uses]-> files "Документы доставки" {
+    description "Доменная пара logistic -> files: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): logistic.logistic_svc -> files.files_cache (Storage::disk в app/Domain/DeliveryServices/Actions/DeliveryServiceDocument/SaveDeliveryServiceDocumentFileAction.php)"
+  }
+  logistic -[kafka]-> orders "Заказы, статусы доставки" {
+    description "Доменная пара logistic -> orders: 2 HTTP-вызовов, 1 Kafka-топиков. Подробности в docs/."
+  }
+  logistic -[http]-> units "Продавцы и магазины" {
+    description "Доменная пара logistic -> units: 2 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  marketing -[kafka]-> catalog "Пересчёт скидок" {
+    description "Доменная пара marketing -> catalog: 0 HTTP-вызовов, 1 Kafka-топиков. Подробности в docs/."
+  }
+  orders -[http]-> catalog "Товары и остатки" {
+    description "Доменная пара orders -> catalog: 6 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  orders -[kafka]-> communication "События заказов" {
+    description "Доменная пара orders -> communication: 0 HTTP-вызовов, 2 Kafka-топиков. Подробности в docs/."
+  }
+  orders -[kafka]-> customers "События заказов" {
+    description "Доменная пара orders -> customers: 0 HTTP-вызовов, 1 Kafka-топиков. Подробности в docs/."
+  }
+  orders -[uses]-> files "Файлы заказов и возвратов" {
+    description "Доменная пара orders -> files: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): orders.oms -> files.files_cache (Storage::disk в app/Domain/Orders/Actions/Order/AttachOrderFileAction.php; app/Domain/Refunds/Actions/Refund/AttachRefundFileAction.php)"
+  }
+  orders -[kafka]-> logistic "Отправления" {
+    description "Доменная пара orders -> logistic: 0 HTTP-вызовов, 1 Kafka-топиков. Подробности в docs/."
+  }
+  orders -[kafka]-> marketing "Промокоды, скидки, события заказов" {
+    description "Доменная пара orders -> marketing: 2 HTTP-вызовов, 1 Kafka-топиков. Подробности в docs/."
+  }
+  orders -[http]-> payment_gateway "Оплата заказов" {
+    description "Доменная пара orders -> payment_gateway: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): orders.oms -> payment_gateway (PROJECT-MAP.md:90; projects/ensi/model/birdview-relations.c4)"
+  }
+  reviews -[http]-> catalog "Товары" {
+    description "Доменная пара reviews -> catalog: 1 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  reviews -[http]-> customers "Покупатели" {
+    description "Доменная пара reviews -> customers: 1 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  sales_channels -[http]-> catalog "Каталог" {
+    description "Доменная пара sales_channels -> catalog: 6 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  sales_channels -[http]-> cms "Контент" {
+    description "Доменная пара sales_channels -> cms: 3 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  sales_channels -[http]-> communication "Уведомления" {
+    description "Доменная пара sales_channels -> communication: 2 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  sales_channels -[http]-> customers "Покупатели" {
+    description "Доменная пара sales_channels -> customers: 10 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  sales_channels -[uses]-> files "Изображения с ресайзом" {
+    description "Доменная пара sales_channels -> files: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): sales_channels.customer_apps -> files.files_cache (ARCHITECTURE.md:147; projects/ensi/model/birdview-relations.c4); sales_channels.customer_api_gateway -> files.files_cache (Storage::disk/EnsiFilesystemManager в app/Domain/Common/Actions/GetProtectedFilePathAction.php; app/Domain/Orders/Actions/Oms/GetQrImageAction.php)"
+  }
+  sales_channels -[http]-> logistic "Доставка" {
+    description "Доменная пара sales_channels -> logistic: 2 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  sales_channels -[http]-> orders "Корзины и заказы" {
+    description "Доменная пара sales_channels -> orders: 7 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  sales_channels -[http]-> reviews "Отзывы" {
+    description "Доменная пара sales_channels -> reviews: 4 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  sales_channels -[http]-> units "Магазины" {
+    description "Доменная пара sales_channels -> units: 4 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/."
+  }
+  seller -[uses]-> backoffice "Товары и заказы продавца" {
+    description "Доменная пара seller -> backoffice: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): seller -> backoffice.seller_gui_frontend (ARCHITECTURE.md:35; PROJECT-MAP.md:33)"
+  }
+  units -[kafka]-> catalog "Изменения магазинов" {
+    description "Доменная пара units -> catalog: 0 HTTP-вызовов, 1 Kafka-топиков. Подробности в docs/."
+  }
+  units -[kafka]-> communication "События сотрудников и B2B" {
+    description "Доменная пара units -> communication: 0 HTTP-вызовов, 4 Kafka-топиков. Подробности в docs/."
+  }
+  units -[kafka]-> customers "Заявки B2B" {
+    description "Доменная пара units -> customers: 0 HTTP-вызовов, 1 Kafka-топиков. Подробности в docs/."
+  }
+  units -[uses]-> files "Документы B2B" {
+    description "Доменная пара units -> files: 0 HTTP-вызовов, 0 Kafka-топиков. Подробности в docs/. Курируемый контекст (не подтверждённый HTTP-вызов): units.bu -> files.files_cache (Storage::disk в app/Domain/Support/Actions/CreateTempFileAction.php)"
+  }
+}

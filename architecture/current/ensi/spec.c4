@@ -1,0 +1,43 @@
+// Нотация снимка текущей архитектуры Ensi; правила — в SKILL.md скилла ensi-current-architecture.
+specification {
+  color platform_domain #3F4FA8
+  color platform_service #1061B0
+  color platform_part #23A2D9
+  color platform_external #6C6477
+  color platform_staff #083F75
+
+  element actor {
+    style { shape person; color platform_external }
+  }
+  element domain {
+    style { color platform_domain; opacity 8% }
+  }
+  element external {
+    style { color platform_external }
+  }
+  element service {
+    style { color platform_service }
+  }
+  element frontend {
+    style { shape browser; color platform_service }
+  }
+  element datastore {
+    style { shape cylinder; color platform_part }
+  }
+  element infra_part {
+    style { color platform_part }
+  }
+
+  relationship uses {
+    color sky
+    line solid
+  }
+  relationship http {
+    color sky
+    line solid
+  }
+  relationship kafka {
+    color amber
+    line solid
+  }
+}

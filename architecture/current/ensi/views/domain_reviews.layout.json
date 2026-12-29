@@ -1,0 +1,41 @@
+{
+  "node": {
+    "width": 320,
+    "height": 150
+  },
+  "gap": {
+    "x": 700,
+    "y": 420
+  },
+  "groupPadding": 120,
+  "routeLast": [
+    "backoffice.admin_gui_backend",
+    "sales_channels.customer_api_gateway"
+  ],
+  "cells": {
+    "reviews.reviews_svc": [
+      1,
+      1
+    ],
+    "reviews.reviews_svc_db": [
+      1,
+      2
+    ],
+    "catalog.pim": [
+      0,
+      1
+    ],
+    "customers.customers_svc": [
+      2,
+      1
+    ],
+    "backoffice.admin_gui_backend": [
+      0.5,
+      0
+    ],
+    "sales_channels.customer_api_gateway": [
+      1.5,
+      0
+    ]
+  }
+}

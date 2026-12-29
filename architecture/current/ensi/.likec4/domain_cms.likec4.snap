@@ -1,0 +1,965 @@
+{
+  "_type": "element",
+  "tags": null,
+  "links": null,
+  "viewOf": "cms",
+  "_stage": "layouted",
+  "sourcePath": "views/generated/domains.c4",
+  "description": {
+    "txt": "Снимок 1.3 от 2026-12-29. Один сервис — один элемент; стек в technology. HTTP и Kafka подтверждены кодом, контекстные и хранилищные связи — курируемые. Методы и доказательства — в docs/cms.md."
+  },
+  "title": "CMS: контейнеры и потоки",
+  "id": "domain_cms",
+  "autoLayout": {
+    "direction": "TB"
+  },
+  "hash": "EwAjNhHMhgaPz_-b8NjsCyiX_Gp00OQhuM_XFArUqfg",
+  "bounds": {
+    "x": -40,
+    "y": -40,
+    "width": 2440,
+    "height": 1950
+  },
+  "nodes": [
+    {
+      "id": "backoffice.admin_gui_backend",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [],
+      "outEdges": [
+        "15eae88"
+      ],
+      "title": "Admin GUI Backend",
+      "modelRef": "backoffice.admin_gui_backend",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "BFF административной панели"
+      },
+      "tags": [],
+      "technology": "PHP Laravel",
+      "kind": "service",
+      "x": 520,
+      "y": 0,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 48,
+        "y": 41,
+        "width": 224,
+        "height": 67
+      }
+    },
+    {
+      "id": "catalog.catalog_cache",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1s23jkw",
+        "puuz8x"
+      ],
+      "outEdges": [
+        "74b200"
+      ],
+      "title": "Catalog Cache",
+      "modelRef": "catalog.catalog_cache",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Агрегированные данные каталога и индекс для поиска"
+      },
+      "tags": [],
+      "technology": "Go",
+      "kind": "service",
+      "x": 2040,
+      "y": 560,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": -11,
+        "y": 32,
+        "width": 342,
+        "height": 85
+      }
+    },
+    {
+      "id": "sales_channels.customer_api_gateway",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [],
+      "outEdges": [
+        "7x3r1s"
+      ],
+      "title": "Customer API Gateway",
+      "modelRef": "sales_channels.customer_api_gateway",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "BFF клиентских приложений"
+      },
+      "tags": [],
+      "technology": "Go",
+      "kind": "service",
+      "x": 1520,
+      "y": 0,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 53,
+        "y": 41,
+        "width": 213,
+        "height": 67
+      }
+    },
+    {
+      "id": "@gr1",
+      "parent": null,
+      "kind": "@group",
+      "title": "Домен CMS",
+      "color": "primary",
+      "shape": "rectangle",
+      "children": [
+        "cms.cms_svc",
+        "cms.cms_svc_db"
+      ],
+      "inEdges": [
+        "15eae88",
+        "74b200",
+        "7x3r1s"
+      ],
+      "outEdges": [
+        "1s23jkw",
+        "1xd1kwk",
+        "1d68wo0",
+        "1po3x7"
+      ],
+      "level": 0,
+      "depth": 1,
+      "tags": [],
+      "style": {
+        "border": "dashed",
+        "opacity": 15
+      },
+      "x": 900,
+      "y": 400,
+      "width": 560,
+      "height": 1010,
+      "labelBBox": {
+        "x": 24,
+        "y": 16,
+        "width": 62,
+        "height": 15
+      }
+    },
+    {
+      "id": "cms.cms_svc",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "15eae88",
+        "74b200",
+        "7x3r1s"
+      ],
+      "outEdges": [
+        "1s23jkw",
+        "1xd1kwk",
+        "5eqlub",
+        "1d68wo0",
+        "1po3x7"
+      ],
+      "title": "CMS",
+      "modelRef": "cms.cms_svc",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Страницы, баннеры, меню, шильдики, SEO-шаблоны"
+      },
+      "tags": [],
+      "technology": "Go",
+      "kind": "service",
+      "x": 1020,
+      "y": 560,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 31,
+        "y": 33,
+        "width": 258,
+        "height": 84
+      }
+    },
+    {
+      "id": "catalog.pim",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1xd1kwk"
+      ],
+      "outEdges": [],
+      "title": "PIM",
+      "modelRef": "catalog.pim",
+      "shape": "rectangle",
+      "color": "platform_service",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Карточки, категории, атрибуты, бренды, модерация и массовые операции"
+      },
+      "tags": [],
+      "technology": "Go",
+      "kind": "service",
+      "x": 0,
+      "y": 560,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 14,
+        "y": 32,
+        "width": 292,
+        "height": 85
+      }
+    },
+    {
+      "id": "cms.cms_svc_db",
+      "parent": "@gr1",
+      "level": 1,
+      "children": [],
+      "inEdges": [
+        "5eqlub"
+      ],
+      "outEdges": [],
+      "title": "CMS DB",
+      "modelRef": "cms.cms_svc_db",
+      "shape": "cylinder",
+      "color": "platform_part",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "База cms_cms. Владение: database/migrations, .env.example:18,21."
+      },
+      "tags": [],
+      "technology": "PostgreSQL",
+      "kind": "datastore",
+      "x": 1020,
+      "y": 1140,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": -4,
+        "y": 33,
+        "width": 327,
+        "height": 84
+      }
+    },
+    {
+      "id": "files.files_cache",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1d68wo0"
+      ],
+      "outEdges": [],
+      "title": "Кэш ресайза",
+      "modelRef": "files.files_cache",
+      "shape": "rectangle",
+      "color": "platform_part",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Кэширует изображения после ресайза"
+      },
+      "tags": [],
+      "technology": "nginx",
+      "kind": "infra_part",
+      "x": 0,
+      "y": 1140,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 22,
+        "y": 41,
+        "width": 275,
+        "height": 67
+      }
+    },
+    {
+      "id": "kafka",
+      "parent": null,
+      "level": 0,
+      "children": [],
+      "inEdges": [
+        "1po3x7"
+      ],
+      "outEdges": [
+        "puuz8x"
+      ],
+      "title": "Apache Kafka",
+      "modelRef": "kafka",
+      "shape": "queue",
+      "color": "platform_part",
+      "style": {
+        "opacity": 15,
+        "size": "md"
+      },
+      "description": {
+        "txt": "Шина событий платформы"
+      },
+      "tags": [],
+      "technology": "Kafka",
+      "kind": "infra_part",
+      "x": 1020,
+      "y": 1720,
+      "width": 320,
+      "height": 150,
+      "labelBBox": {
+        "x": 70,
+        "y": 41,
+        "width": 179,
+        "height": 67
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "15eae88",
+      "source": "backoffice.admin_gui_backend",
+      "target": "cms.cms_svc",
+      "label": "37 методов, список по клику\ncontents: 17, nameplates: 9, seo: 9, \nproducts: 2",
+      "points": [
+        [
+          840,
+          120
+        ],
+        [
+          908.67,
+          120.0
+        ],
+        [
+          977.33,
+          120.0
+        ],
+        [
+          1046.0,
+          120.0
+        ],
+        [
+          1053.7,
+          120.0
+        ],
+        [
+          1060.0,
+          126.3
+        ],
+        [
+          1060.0,
+          134.0
+        ],
+        [
+          1060.0,
+          276.0
+        ],
+        [
+          1060.0,
+          418.0
+        ],
+        [
+          1060,
+          560
+        ]
+      ],
+      "labelBBox": {
+        "x": 940,
+        "y": 200,
+        "width": 226,
+        "height": 52
+      },
+      "parent": null,
+      "relations": [
+        "okd6wv",
+        "1u63c40",
+        "q286wh",
+        "1rswziz",
+        "gp381m",
+        "1latcm1",
+        "8vdwoo",
+        "1e9nq73",
+        "35typq",
+        "17rk3a5",
+        "1ud8pbw",
+        "3n87gz",
+        "rkihyq",
+        "1j867fe",
+        "1hk8q2j",
+        "y1nwbc",
+        "1i0gpix",
+        "15owy3i",
+        "140zgqn",
+        "kiemzg",
+        "14h7g71",
+        "1u3lhci",
+        "1sfnzzn",
+        "p3kul9",
+        "gfoqyk",
+        "1522rhb",
+        "v2kzem",
+        "12mu3x5",
+        "tyy0ag",
+        "1ilc0t7",
+        "18lu8qi",
+        "zz04id",
+        "rb40vo",
+        "14fx2cc",
+        "c1x4t",
+        "15q0b1a",
+        "n8vge7"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "74b200",
+      "source": "catalog.catalog_cache",
+      "target": "cms.cms_svc",
+      "label": "POST nameplates:search",
+      "description": {
+        "txt": "Search for objects of Nameplate. Вызов: app/modules/common/actions/migrate/entities_from_cms.go. Контракт: resources/openapi/nameplates/nameplates-paths.yaml:102."
+      },
+      "points": [
+        [
+          2040,
+          600
+        ],
+        [
+          1806.67,
+          600.0
+        ],
+        [
+          1573.33,
+          600.0
+        ],
+        [
+          1340,
+          600
+        ]
+      ],
+      "labelBBox": {
+        "x": 1601,
+        "y": 587,
+        "width": 164,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "2sw2qb"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1s23jkw",
+      "source": "cms.cms_svc",
+      "target": "catalog.catalog_cache",
+      "label": "POST elastic-offers/offers:search-one",
+      "description": {
+        "txt": "Search for object of Offers. Вызов: app/modules/seo/actions/fill_template.go. Контракт: resources/openapi/elastic_offers/paths.yaml:33."
+      },
+      "points": [
+        [
+          1340,
+          640
+        ],
+        [
+          1573.33,
+          640.0
+        ],
+        [
+          1806.67,
+          640.0
+        ],
+        [
+          2040,
+          640
+        ]
+      ],
+      "labelBBox": {
+        "x": 1564,
+        "y": 627,
+        "width": 238,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "16ajmri"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1xd1kwk",
+      "source": "cms.cms_svc",
+      "target": "catalog.pim",
+      "label": "GET products/published/{id}\nPOST products/published:search",
+      "points": [
+        [
+          1020,
+          600
+        ],
+        [
+          786.67,
+          600.0
+        ],
+        [
+          553.33,
+          600.0
+        ],
+        [
+          320,
+          600
+        ]
+      ],
+      "labelBBox": {
+        "x": 558,
+        "y": 579,
+        "width": 209,
+        "height": 34
+      },
+      "parent": null,
+      "relations": [
+        "1536q3o",
+        "3kpfhh"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "5eqlub",
+      "source": "cms.cms_svc",
+      "target": "cms.cms_svc_db",
+      "label": "Хранение данных",
+      "description": {
+        "txt": "Сервис владеет своей БД: подтверждено миграцией и .env.example; не отдельный сетевой вызов. Основание: database/migrations; .env.example (DB_CONNECTION, DB_DATABASE)."
+      },
+      "points": [
+        [
+          1180,
+          710
+        ],
+        [
+          1180.0,
+          853.33
+        ],
+        [
+          1180.0,
+          996.67
+        ],
+        [
+          1180,
+          1140
+        ]
+      ],
+      "labelBBox": {
+        "x": 1114,
+        "y": 912,
+        "width": 117,
+        "height": 18
+      },
+      "parent": "@gr1",
+      "relations": [
+        "1gbncjo"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1d68wo0",
+      "source": "cms.cms_svc",
+      "target": "files.files_cache",
+      "label": "Изображения контента",
+      "description": {
+        "txt": "CMS хранит изображения контента в Files. Основание: ARCHITECTURE.md:147; projects/ensi/model/birdview-relations.c4."
+      },
+      "points": [
+        [
+          1020,
+          640
+        ],
+        [
+          811.33,
+          640.0
+        ],
+        [
+          602.67,
+          640.0
+        ],
+        [
+          394.0,
+          640.0
+        ],
+        [
+          386.3,
+          640.0
+        ],
+        [
+          380.0,
+          646.3
+        ],
+        [
+          380.0,
+          654.0
+        ],
+        [
+          380.0,
+          824.67
+        ],
+        [
+          380.0,
+          995.33
+        ],
+        [
+          380.0,
+          1166.0
+        ],
+        [
+          380.0,
+          1173.7
+        ],
+        [
+          373.7,
+          1180.0
+        ],
+        [
+          366.0,
+          1180.0
+        ],
+        [
+          350.67,
+          1180.0
+        ],
+        [
+          335.33,
+          1180.0
+        ],
+        [
+          320,
+          1180
+        ]
+      ],
+      "labelBBox": {
+        "x": 325,
+        "y": 627,
+        "width": 156,
+        "height": 18
+      },
+      "parent": null,
+      "relations": [
+        "j2qmdt"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "uses",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "1po3x7",
+      "source": "cms.cms_svc",
+      "target": "kafka",
+      "label": "cms.fact.nameplate-product-links.1\ncms.fact.nameplates.1",
+      "points": [
+        [
+          1020,
+          680
+        ],
+        [
+          1004.67,
+          680.0
+        ],
+        [
+          989.33,
+          680.0
+        ],
+        [
+          974.0,
+          680.0
+        ],
+        [
+          966.3,
+          680.0
+        ],
+        [
+          960.0,
+          686.3
+        ],
+        [
+          960.0,
+          694.0
+        ],
+        [
+          960.0,
+          1044.67
+        ],
+        [
+          960.0,
+          1395.33
+        ],
+        [
+          960.0,
+          1746.0
+        ],
+        [
+          960.0,
+          1753.7
+        ],
+        [
+          966.3,
+          1760.0
+        ],
+        [
+          974.0,
+          1760.0
+        ],
+        [
+          989.33,
+          1760.0
+        ],
+        [
+          1004.67,
+          1760.0
+        ],
+        [
+          1020,
+          1760
+        ]
+      ],
+      "labelBBox": {
+        "x": 842,
+        "y": 1419,
+        "width": 221,
+        "height": 34
+      },
+      "parent": null,
+      "relations": [
+        "jykave",
+        "e285mt"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "puuz8x",
+      "source": "kafka",
+      "target": "catalog.catalog_cache",
+      "label": "cms.fact.nameplate-product-links.1\ncms.fact.nameplates.1",
+      "points": [
+        [
+          1340,
+          1760
+        ],
+        [
+          1582.0,
+          1760.0
+        ],
+        [
+          1824.0,
+          1760.0
+        ],
+        [
+          2066.0,
+          1760.0
+        ],
+        [
+          2073.7,
+          1760.0
+        ],
+        [
+          2080.0,
+          1753.7
+        ],
+        [
+          2080.0,
+          1746.0
+        ],
+        [
+          2080.0,
+          1400.67
+        ],
+        [
+          2080.0,
+          1055.33
+        ],
+        [
+          2080,
+          710
+        ]
+      ],
+      "labelBBox": {
+        "x": 1962,
+        "y": 1584,
+        "width": 221,
+        "height": 34
+      },
+      "parent": null,
+      "relations": [
+        "1dwtcfa",
+        "16wsyqx",
+        "1gdoqaw",
+        "16mg9he",
+        "in24lf",
+        "tmn56o",
+        "1gqfikh",
+        "1hcc7ba",
+        "tcy2fb",
+        "14cj30k",
+        "1rgbged",
+        "196ebyi",
+        "l7072j",
+        "kll2xv",
+        "17jwz8i"
+      ],
+      "color": "amber",
+      "line": "solid",
+      "head": "normal",
+      "kind": "kafka",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    },
+    {
+      "id": "7x3r1s",
+      "source": "sales_channels.customer_api_gateway",
+      "target": "cms.cms_svc",
+      "label": "POST contents/banners:search\nPOST contents/pages:search\nPOST seo/templates:search-one",
+      "points": [
+        [
+          1520,
+          120
+        ],
+        [
+          1451.33,
+          120.0
+        ],
+        [
+          1382.67,
+          120.0
+        ],
+        [
+          1314.0,
+          120.0
+        ],
+        [
+          1306.3,
+          120.0
+        ],
+        [
+          1300.0,
+          126.3
+        ],
+        [
+          1300.0,
+          134.0
+        ],
+        [
+          1300.0,
+          276.0
+        ],
+        [
+          1300.0,
+          418.0
+        ],
+        [
+          1300,
+          560
+        ]
+      ],
+      "labelBBox": {
+        "x": 1190,
+        "y": 200,
+        "width": 207,
+        "height": 52
+      },
+      "parent": null,
+      "relations": [
+        "1fk34xx",
+        "25pnl9",
+        "u9f84s"
+      ],
+      "color": "sky",
+      "line": "solid",
+      "head": "normal",
+      "kind": "http",
+      "isCustomized": true,
+      "controlPoints": null,
+      "drifts": null,
+      "isLabelCustomized": true
+    }
+  ],
+  "_layout": "manual"
+}

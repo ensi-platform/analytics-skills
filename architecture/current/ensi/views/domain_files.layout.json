@@ -1,0 +1,73 @@
+{
+  "node": {
+    "width": 320,
+    "height": 150
+  },
+  "gap": {
+    "x": 700,
+    "y": 420
+  },
+  "groupPadding": 120,
+  "routeLast": [
+    "backoffice.admin_gui_backend",
+    "sales_channels.customer_api_gateway"
+  ],
+  "cells": {
+    "backoffice.admin_gui_backend": [
+      0,
+      0
+    ],
+    "catalog.feed": [
+      1,
+      0
+    ],
+    "catalog.pim": [
+      2,
+      0
+    ],
+    "cms.cms_svc": [
+      3,
+      0
+    ],
+    "communication.internal_messenger": [
+      4,
+      0
+    ],
+    "customers.customers_svc": [
+      5,
+      0
+    ],
+    "files.files_cache": [
+      6.0,
+      1
+    ],
+    "files.image_resizer": [
+      6.0,
+      2
+    ],
+    "logistic.logistic_svc": [
+      8,
+      0
+    ],
+    "orders.oms": [
+      9,
+      0
+    ],
+    "sales_channels.customer_api_gateway": [
+      10,
+      0
+    ],
+    "sales_channels.customer_apps": [
+      11,
+      0
+    ],
+    "units.bu": [
+      12,
+      0
+    ],
+    "files.object_storage": [
+      6.0,
+      3
+    ]
+  }
+}

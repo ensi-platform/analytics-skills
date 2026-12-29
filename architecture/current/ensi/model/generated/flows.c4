@@ -1,0 +1,1968 @@
+// Сгенерировано build_snapshot.py из sources/*.json. Вручную не править.
+model {
+  backoffice.admin_gui_backend -[http]-> catalog.catalog_cache "DELETE elastic/indexer-timestamps/{id}" {
+    description "Deleting an object of IndexerTimestamp. Вызов: app/Domain/Catalog/Actions/CatalogCache/DeleteIndexerTimestampAction.php. Контракт: resources/openapi/elastic/indexer_timestamps_paths.yaml:64."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.catalog_cache "PATCH elastic/indexer-timestamps/{id}" {
+    description "Patching an object of IndexerTimestamp. Вызов: app/Domain/Catalog/Actions/CatalogCache/PatchIndexerTimestampAction.php. Контракт: resources/openapi/elastic/indexer_timestamps_paths.yaml:34."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.catalog_cache "POST brands:search" {
+    description "Search for objects of the type Brand. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/CatalogCache/BrandsQuery.php. Контракт: resources/openapi/brands/brands_paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.catalog_cache "POST categories/actual-properties:search" {
+    description "Search for objects of the type ActualCategoryProperties. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/CatalogCache/ActualCategoryPropertiesQuery.php. Контракт: resources/openapi/categories/actual_category_properties_paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.catalog_cache "POST categories:search" {
+    description "Search for objects of the type Category. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/CatalogCache/CategoriesQuery.php. Контракт: resources/openapi/categories/categories_paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.catalog_cache "POST common/entities:migrate" {
+    description "Start synchronization of data objects from master services. Вызов: app/Domain/Catalog/Actions/CatalogCache/MigrateEntitiesFromCatalogAction.php. Контракт: resources/openapi/common/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.catalog_cache "POST common/failed-jobs:search" {
+    description "Search for objects of FailedJob. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/CatalogCache/FailedJobsQuery.php. Контракт: resources/openapi/common/paths.yaml:26."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.catalog_cache "POST discounts:search" {
+    description "Search for objects of Discount. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/CatalogCache/DiscountsQuery.php. Контракт: resources/openapi/discounts/discounts_paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.catalog_cache "POST elastic/indexer-timestamps:search" {
+    description "Search for objects of IndexerTimestamp. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/CatalogCache/IndexerTimestampsQuery.php. Контракт: resources/openapi/elastic/indexer_timestamps_paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.catalog_cache "POST nameplates/nameplate-products:search" {
+    description "Search for objects of the type NameplateProduct. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/CatalogCache/NameplateProductsQuery.php. Контракт: resources/openapi/nameplates/nameplate_products_paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.catalog_cache "POST nameplates:search" {
+    description "Search for objects of the type Nameplate. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/CatalogCache/NameplatesQuery.php. Контракт: resources/openapi/nameplates/nameplates_paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.catalog_cache "POST offers:search" {
+    description "Search for objects of Offer. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/CatalogCache/OffersQuery.php. Контракт: resources/openapi/offers/offers_paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.catalog_cache "POST products/images:search" {
+    description "Search for objects of Image. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/CatalogCache/ImagesQuery.php. Контракт: resources/openapi/products/images_paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.catalog_cache "POST products/product-group-products:search" {
+    description "Search for objects of the type ProductGroupProducts. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/CatalogCache/ProductGroupProductsQuery.php. Контракт: resources/openapi/product_groups/product_group_products_paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.catalog_cache "POST products/product-groups:search" {
+    description "Search for objects of the type ProductGroups. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/CatalogCache/ProductGroupsQuery.php. Контракт: resources/openapi/product_groups/product_groups_paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.catalog_cache "POST products/product-property-values:search" {
+    description "Search for objects of ProductPropertyValue. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/CatalogCache/ProductPropertyValuesQuery.php. Контракт: resources/openapi/products/product_property_values_paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.catalog_cache "POST products:search" {
+    description "Search for objects of Product. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/CatalogCache/ProductsQuery.php. Контракт: resources/openapi/products/products_paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.catalog_cache "POST properties:search" {
+    description "Search for objects of the type Property. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/CatalogCache/PropertiesQuery.php. Контракт: resources/openapi/properties/properties_paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.catalog_cache "POST properties/property-directory-values:search" {
+    description "Search for objects of the type PropertyDirectoryValues. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/CatalogCache/PropertyDirectoryValuesQuery.php. Контракт: resources/openapi/property_directory_values/property_directory_values_paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.feed "GET cloud-integrations" {
+    description "Получение объекта типа CloudIntegration. Вызов: app/Domain/Catalog/Actions/Feeds/GetCloudIntegrationAction.php. Контракт: public/api-docs/v1/cloud/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.feed "GET feeds/feed-settings/{id}" {
+    description "Получение объекта типа FeedSettings. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Feeds/FeedSettingsQuery.php. Контракт: public/api-docs/v1/feeds/paths.yaml:30."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.feed "GET feeds/{id}" {
+    description "Получение объекта типа Feed. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Feeds/FeedsQuery.php. Контракт: public/api-docs/v1/feeds/paths.yaml:104."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.feed "PATCH cloud-integrations" {
+    description "Изменение объектов типа CloudIntegration. Вызов: app/Domain/Catalog/Actions/Feeds/PatchCloudIntegrationAction.php. Контракт: public/api-docs/v1/cloud/paths.yaml:47."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.feed "PATCH feeds/feed-settings/{id}" {
+    description "Обновления части полей объекта типа FeedSettings. Вызов: app/Domain/Catalog/Actions/Feeds/PatchFeedSettingsAction.php. Контракт: public/api-docs/v1/feeds/paths.yaml:50."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.feed "POST categories/actual-category-properties:search" {
+    description "Search for objects of type ActualCategoryProperty. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Feeds/ActualCategoryPropertiesQuery.php. Контракт: public/api-docs/v1/categories/actual_category_properties_paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.feed "POST cloud-integrations" {
+    description "Создание объекта типа CloudIntegration. Вызов: app/Domain/Catalog/Actions/Feeds/CreateCloudIntegrationAction.php. Контракт: public/api-docs/v1/cloud/paths.yaml:23."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.feed "POST common/entities:migrate" {
+    description "Start synchronization of data objects from master services. Вызов: app/Domain/Catalog/Actions/Feeds/MigrateEntitiesFromCatalogAction.php. Контракт: public/api-docs/v1/common/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.feed "POST feeds/feed-settings" {
+    description "Создание объекта типа FeedSettings. Вызов: app/Domain/Catalog/Actions/Feeds/CreateFeedSettingsAction.php. Контракт: public/api-docs/v1/feeds/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.feed "POST feeds/feed-settings:search" {
+    description "Поиск объектов типа FeedSettings. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Feeds/FeedSettingsQuery.php. Контракт: public/api-docs/v1/feeds/paths.yaml:79."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.feed "POST feeds:search" {
+    description "Поиск объектов типа Feed. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Feeds/FeedsQuery.php. Контракт: public/api-docs/v1/feeds/paths.yaml:125."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.offers "GET offers/{id}" {
+    description "Запрос оффера по ID. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Offers/OffersQuery.php. Контракт: public/api-docs/v1/offers/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.offers "GET stocks/{id}" {
+    description "Запрос остатка по ID. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Offers/StocksQuery.php. Контракт: public/api-docs/v1/stocks/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.offers "PATCH offers/{id}" {
+    description "Запрос на обновление отдельных полей оффера. Вызов: app/Domain/Catalog/Actions/Offers/PatchOfferAction.php. Контракт: public/api-docs/v1/offers/paths.yaml:22."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.offers "PATCH stocks/{id}" {
+    description "Запрос на обновление отдельных полей остатка. Вызов: app/Domain/Catalog/Actions/Offers/PatchStockAction.php. Контракт: public/api-docs/v1/stocks/paths.yaml:22."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.offers "POST common/entities:sync" {
+    description "Запуск обновления данных сущностей из мастер систем. Вызов: app/Domain/Catalog/Actions/Offers/SyncOfferEntitiesAction.php. Контракт: public/api-docs/v1/common/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.offers "POST common/failed-jobs:search" {
+    description "Search for objects of FailedJob. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Offers/FailedJobsQuery.php. Контракт: public/api-docs/v1/common/paths.yaml:24."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.offers "POST offers:migrate" {
+    description "Запуск синхронизации состояния офферов относительно PIM и складов. Вызов: app/Domain/Catalog/Actions/Offers/MigrateEntitiesFromCatalogAction.php. Контракт: public/api-docs/v1/offers/paths.yaml:74."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.offers "POST offers:search" {
+    description "Поиск офферов, удовлетворяющих фильтру. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Offers/OffersQuery.php; app/Http/ApiV1/Modules/Orders/Queries/Orders/IncludeLoaders/OrderOffersLoader.php. Контракт: public/api-docs/v1/offers/paths.yaml:47."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.offers "POST stocks:search" {
+    description "Поиск остатков, удовлетворяющих фильтру. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Offers/StocksQuery.php. Контракт: public/api-docs/v1/stocks/paths.yaml:72."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "DELETE categories/{id}" {
+    description "Запрос на удаление категории. Вызов: app/Domain/Catalog/Actions/Categories/DeleteCategoryAction.php. Контракт: resources/openapi/categories/paths.yaml:110."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "DELETE categories/properties/directory/{id}" {
+    description "Запрос на удаление значения справочника. Вызов: app/Domain/Catalog/Actions/Properties/DeleteDirectoryValueAction.php. Контракт: resources/openapi/categories/paths.yaml:600."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "DELETE categories/properties/{id}" {
+    description "Запрос на удаление свойства. Вызов: app/Domain/Catalog/Actions/Properties/DeleteProductPropertyAction.php. Контракт: resources/openapi/categories/paths.yaml:347."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "DELETE classifiers/brands/{id}" {
+    description "Запрос на удаление бренда по ID. Вызов: app/Domain/Catalog/Actions/Classifiers/Brands/DeleteBrandAction.php. Контракт: resources/openapi/classifiers/paths.yaml:444."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "DELETE classifiers/product-statuses/{id}" {
+    description "Удаление объекта типа ProductStatusSetting. Вызов: app/Domain/Catalog/Actions/Classifiers/ProductStatuses/DeleteProductStatusAction.php. Контракт: resources/openapi/classifiers/paths.yaml:109."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "DELETE products/product-groups/{id}" {
+    description "Deleting an object of ProductGroup. Вызов: app/Domain/Catalog/Actions/ProductGroups/DeleteProductGroupAction.php. Контракт: resources/openapi/products/paths.yaml:580."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "DELETE products/{id}" {
+    description "Deleting an object of Product. Вызов: app/Domain/Catalog/Actions/Products/DeleteProductAction.php. Контракт: resources/openapi/products/paths.yaml:112."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "DELETE products/{id}/attributes" {
+    description "Deleting object of ProductAttribute. Вызов: app/Domain/Catalog/Actions/Products/DeleteProductAttributesAction.php. Контракт: resources/openapi/products/paths.yaml:295."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "GET categories/{id}" {
+    description "Запрос категории по ID. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Categories/CategoriesQuery.php. Контракт: resources/openapi/categories/paths.yaml:31."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "GET categories/properties/directory/{id}" {
+    description "Возвращает данные значения справочника. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Properties/DirectoryValuesQuery.php. Контракт: resources/openapi/categories/paths.yaml:520."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "GET categories/properties/{id}" {
+    description "Получение данных свойства. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Properties/ProductPropertiesQuery.php. Контракт: resources/openapi/categories/paths.yaml:264."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "GET classifiers/brands/{id}" {
+    description "Запрос бренда по ID. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Classifiers/BrandsQuery.php. Контракт: resources/openapi/classifiers/paths.yaml:368."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "GET classifiers/product-fields/{id}" {
+    description "Получение настроек поля по идентификатору. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Products/ProductFieldsQuery.php. Контракт: resources/openapi/classifiers/paths.yaml:290."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "GET classifiers/product-statuses/{id}" {
+    description "Получение объекта типа ProductStatusSetting по идентификатору. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Classifiers/ProductStatusesQuery.php. Контракт: resources/openapi/classifiers/paths.yaml:58."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "GET imports/products/{id}" {
+    description "Get the object of ProductImport by ID. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Imports/ProductsImportsQuery.php. Контракт: resources/openapi/imports/paths.yaml:60."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "GET products/product-groups/{id}" {
+    description "Get the object of ProductGroup by ID. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/ProductGroups/ProductGroupsQuery.php. Контракт: resources/openapi/products/paths.yaml:501."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "GET products/{id}" {
+    description "Get the object of ProductDraft by ID. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Products/ProductDraftsQuery.php. Контракт: resources/openapi/products/paths.yaml:33."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "GET products/published/{id}" {
+    description "Get the object of Product by ID. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Products/ProductsPimQuery.php. Контракт: resources/openapi/products/paths.yaml:448."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "PATCH categories/properties/{id}" {
+    description "Запрос на обновление отдельных атрибутов свойства. Вызов: app/Domain/Catalog/Actions/Properties/PatchProductPropertyAction.php. Контракт: resources/openapi/categories/paths.yaml:317."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "PATCH classifiers/brands/{id}" {
+    description "Обновляет отдельные поля бренда. Вызов: app/Domain/Catalog/Actions/Classifiers/Brands/PatchBrandAction.php. Контракт: resources/openapi/classifiers/paths.yaml:416."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "PATCH classifiers/product-fields/{id}" {
+    description "Обновление настроек поля товара. Вызов: app/Domain/Catalog/Actions/Products/PatchProductFieldAction.php. Контракт: resources/openapi/classifiers/paths.yaml:310."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "PATCH classifiers/product-statuses/{id}" {
+    description "Изменение объекта типа ProductStatusSetting. Вызов: app/Domain/Catalog/Actions/Classifiers/ProductStatuses/PatchProductStatusAction.php. Контракт: resources/openapi/classifiers/paths.yaml:81."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "PATCH products/product-groups/{id}" {
+    description "Patching an object of ProductGroup. Вызов: app/Domain/Catalog/Actions/ProductGroups/PatchProductGroupAction.php. Контракт: resources/openapi/products/paths.yaml:552."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "PATCH products/{id}" {
+    description "Patching an object of Product. Вызов: app/Domain/Catalog/Actions/Products/PatchProductAction.php. Контракт: resources/openapi/products/paths.yaml:84."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "PATCH products/{id}/attributes" {
+    description "Patching product attributes. Вызов: app/Domain/Catalog/Actions/Products/PatchAttributeValuesAction.php. Контракт: resources/openapi/products/paths.yaml:267."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "PATCH products/{id}/images" {
+    description "Patching product images. Вызов: app/Domain/Catalog/Actions/Products/PatchProductImagesAction.php. Контракт: resources/openapi/products/paths.yaml:209."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST categories/actual-category-properties:search" {
+    description "Search for objects of ActualCategoryProperty. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Categories/ActualCategoryPropertiesQuery.php. Контракт: resources/openapi/categories/paths.yaml:650."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST categories" {
+    description "Запрос на создание новой категории. Вызов: app/Domain/Catalog/Actions/Categories/CreateCategoryAction.php. Контракт: resources/openapi/categories/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST categories/{id}:bind-properties" {
+    description "Запрос на изменение привязанных к категории атрибутов. Вызов: app/Domain/Catalog/Actions/Categories/BindCategoryPropertiesAction.php. Контракт: resources/openapi/categories/paths.yaml:131."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST categories:actualize" {
+    description "Actualize all categories. Вызов: app/Domain/Catalog/Actions/Categories/ActualizeCategoriesAction.php. Контракт: resources/openapi/categories/paths.yaml:677."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST categories:search" {
+    description "Поиск категорий, удовлетворяющих фильтру. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Categories/CategoriesQuery.php. Контракт: resources/openapi/categories/paths.yaml:182."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST categories:tree" {
+    description "Формирование дерева категорий. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Categories/CategoriesTreeQuery.php. Контракт: resources/openapi/categories/paths.yaml:209."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST categories/properties" {
+    description "Запрос на создание нового свойства. Вызов: app/Domain/Catalog/Actions/Properties/CreateProductPropertyAction.php. Контракт: resources/openapi/categories/paths.yaml:238."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST categories/properties/directory:preload-file" {
+    description "Загрузка файла для значения справочника. Вызов: app/Domain/Catalog/Actions/Properties/PreloadDirectoryFileAction.php. Контракт: resources/openapi/categories/paths.yaml:497."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST categories/properties/directory:preload-image" {
+    description "Загрузка картинки для значения справочника. Вызов: app/Domain/Catalog/Actions/Properties/PreloadDirectoryImageAction.php. Контракт: resources/openapi/categories/paths.yaml:474."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST categories/properties/directory:search" {
+    description "Поиск значений справочников, удовлетворяющих фильтру. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Properties/DirectoryValuesQuery.php. Контракт: resources/openapi/categories/paths.yaml:623."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST categories/properties/{id}:add-directories" {
+    description "Запрос на создание новых значений справочника. Вызов: app/Domain/Catalog/Actions/Properties/MassCreateDirectoryValueAction.php. Контракт: resources/openapi/categories/paths.yaml:444."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST categories/properties/{id}:add-directory" {
+    description "Запрос на создание нового значения справочника. Вызов: app/Domain/Catalog/Actions/Properties/CreateDirectoryValueAction.php. Контракт: resources/openapi/categories/paths.yaml:414."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST categories/properties:search" {
+    description "Поиск свойств, удовлетворяющих фильтру. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Properties/ProductPropertiesQuery.php. Контракт: resources/openapi/categories/paths.yaml:387."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST classifiers/brands" {
+    description "Запрос на создание нового бренда. Вызов: app/Domain/Catalog/Actions/Classifiers/Brands/CreateBrandAction.php. Контракт: resources/openapi/classifiers/paths.yaml:340."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST classifiers/brands/{id}:delete-image" {
+    description "Удаление текущей картинки бренда. Вызов: app/Domain/Catalog/Actions/Classifiers/Brands/DeleteBrandImageAction.php. Контракт: resources/openapi/classifiers/paths.yaml:569."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST classifiers/brands/{id}:upload-image" {
+    description "Загрузка картинки для бренда. Вызов: app/Domain/Catalog/Actions/Classifiers/Brands/SaveBrandImageAction.php. Контракт: resources/openapi/classifiers/paths.yaml:540."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST classifiers/brands:preload-image" {
+    description "Загрузка картинки для бренда. Вызов: app/Domain/Catalog/Actions/Classifiers/Brands/PreloadBrandImageAction.php. Контракт: resources/openapi/classifiers/paths.yaml:591."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST classifiers/brands:search" {
+    description "Поиск брендов, удовлетворяющих фильтру. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Classifiers/BrandsQuery.php. Контракт: resources/openapi/classifiers/paths.yaml:465."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST classifiers/product-fields:search" {
+    description "Поиск полей товаров, удовлетворяющих условиям отбора. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Products/ProductFieldsQuery.php. Контракт: resources/openapi/classifiers/paths.yaml:264."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST classifiers/product-statuses" {
+    description "Создание объекта типа ProductStatusSetting. Вызов: app/Domain/Catalog/Actions/Classifiers/ProductStatuses/CreateProductStatusAction.php. Контракт: resources/openapi/classifiers/paths.yaml:32."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST classifiers/product-statuses/{id}:set-previous" {
+    description "Установка статусов из которых можно перейти в текущий. Вызов: app/Domain/Catalog/Actions/Classifiers/ProductStatuses/SetPreviousProductStatusesAction.php. Контракт: resources/openapi/classifiers/paths.yaml:158."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST classifiers/product-statuses:next" {
+    description "Получение доступных статусов из текущего. Вызов: app/Domain/Catalog/Actions/Classifiers/ProductStatuses/GetNextProductStatusesAction.php. Контракт: resources/openapi/classifiers/paths.yaml:132."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST classifiers/product-statuses:search" {
+    description "Поиск объектов типа ProductStatusSetting. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Classifiers/ProductStatusesQuery.php. Контракт: resources/openapi/classifiers/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST common/bulk-operations:search" {
+    description "Search for objects of BulkOperation. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/PimCommon/BulkOperationsQuery.php. Контракт: resources/openapi/common/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST common/failed-jobs:search" {
+    description "Search for objects of FailedJob. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/PimCommon/FailedJobsQuery.php. Контракт: resources/openapi/common/paths.yaml:31."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST imports/product-warnings:search" {
+    description "Search for objects of ProductImportWarning. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Imports/ProductImportWarningsQuery.php. Контракт: resources/openapi/imports/paths.yaml:85."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST imports/products" {
+    description "Creating an object of ProductImport and starting import. Вызов: app/Domain/Catalog/Actions/Imports/CreateProductsImportAction.php. Контракт: resources/openapi/imports/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST imports/products:preload-file" {
+    description "Uploading a file for ProductImport. Вызов: app/Domain/Catalog/Actions/Imports/PreloadImportFileAction.php. Контракт: resources/openapi/imports/paths.yaml:112."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST imports/products:search" {
+    description "Search for objects of ProductImport. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Imports/ProductsImportsQuery.php. Контракт: resources/openapi/imports/paths.yaml:33."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST products/product-events:search" {
+    description "Search for product events. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/ProductEvents/ProductEventsQuery.php. Контракт: resources/openapi/products/paths.yaml:764."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST products/product-groups" {
+    description "Creating an object of ProductGroup. Вызов: app/Domain/Catalog/Actions/ProductGroups/CreateProductGroupAction.php. Контракт: resources/openapi/products/paths.yaml:473."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST products/product-groups/{id}:bind-products" {
+    description "Changing product links in a ProductGroup. Вызов: app/Domain/Catalog/Actions/ProductGroups/BindProductGroupProductsAction.php. Контракт: resources/openapi/products/paths.yaml:599."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST products/product-groups:mass-delete" {
+    description "Mass deleting of ProductGroups. Вызов: app/Domain/Catalog/Actions/ProductGroups/DeleteManyProductGroupsAction.php. Контракт: resources/openapi/products/paths.yaml:629."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST products/product-groups:search" {
+    description "Search for objects of ProductGroup. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/ProductGroups/ProductGroupsQuery.php. Контракт: resources/openapi/products/paths.yaml:648."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST products/product-groups:search-one" {
+    description "Search for an object of ProductGroup. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/ProductGroups/ProductGroupsQuery.php. Контракт: resources/openapi/products/paths.yaml:675."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST products" {
+    description "Creating an object of Product. Вызов: app/Domain/Catalog/Actions/Products/CreateProductAction.php. Контракт: resources/openapi/products/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST products/{id}:delete-image" {
+    description "Deleting product image. Вызов: app/Domain/Catalog/Actions/Products/DeleteProductImageAction.php. Контракт: resources/openapi/products/paths.yaml:734."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST products/{id}:upload-image" {
+    description "Uploading product image. Вызов: app/Domain/Catalog/Actions/Products/UploadProductImageAction.php. Контракт: resources/openapi/products/paths.yaml:704."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST products:common-attributes" {
+    description "Getting common attributes for selected products. Вызов: app/Domain/Catalog/Actions/Products/GetProductsCommonAttributesAction.php. Контракт: resources/openapi/products/paths.yaml:394."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST products:mass-patch" {
+    description "Mass patching of object Product. Вызов: app/Domain/Catalog/Actions/Products/MassPatchProductsAction.php. Контракт: resources/openapi/products/paths.yaml:344."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST products:mass-patch-by-query" {
+    description "Mass patching of object Product by filter. Вызов: app/Domain/Catalog/Actions/Products/MassPatchProductsByQueryAction.php. Контракт: resources/openapi/products/paths.yaml:368."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST products:preload-image" {
+    description "Upload image for product or product attribute. Вызов: app/Domain/Catalog/Actions/Products/PreloadProductImageAction.php. Контракт: resources/openapi/products/paths.yaml:158."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST products:search" {
+    description "Search for objects of ProductDraft. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Products/ProductDraftsQuery.php. Контракт: resources/openapi/products/paths.yaml:131."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST products/published:search" {
+    description "Search for objects of Product. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Products/ProductsPimQuery.php; app/Http/ApiV1/Modules/Catalog/Queries/Reviews/ReviewsQuery.php; app/Http/ApiV1/Modules/Cms/Queries/IncludeLoaders/CmsProductsLoader.php. Контракт: resources/openapi/products/paths.yaml:421."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "POST support/temp-files:search" {
+    description "Search for objects of TempFile. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/PimCommon/TempFilesQuery.php. Контракт: resources/openapi/support/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "PUT categories/{id}" {
+    description "Запрос на обновление категории. Вызов: app/Domain/Catalog/Actions/Categories/ReplaceCategoryAction.php. Контракт: resources/openapi/categories/paths.yaml:54."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "PUT categories/properties/directory/{id}" {
+    description "Запрос на обновление значения справочника. Вызов: app/Domain/Catalog/Actions/Properties/ReplaceDirectoryValueAction.php. Контракт: resources/openapi/categories/paths.yaml:540."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "PUT categories/properties/{id}" {
+    description "Запрос на обновление свойства. Вызов: app/Domain/Catalog/Actions/Properties/ReplaceProductPropertyAction.php. Контракт: resources/openapi/categories/paths.yaml:287."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "PUT classifiers/brands/{id}" {
+    description "Запрос на обновление бренда. Вызов: app/Domain/Catalog/Actions/Classifiers/Brands/ReplaceBrandAction.php. Контракт: resources/openapi/classifiers/paths.yaml:388."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "PUT products/{id}" {
+    description "Replacing an object of Product. Вызов: app/Domain/Catalog/Actions/Products/ReplaceProductAction.php. Контракт: resources/openapi/products/paths.yaml:56."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "PUT products/{id}/attributes" {
+    description "Replacing all product attributes. Вызов: app/Domain/Catalog/Actions/Products/ReplaceAttributeValuesAction.php. Контракт: resources/openapi/products/paths.yaml:239."
+  }
+  backoffice.admin_gui_backend -[http]-> catalog.pim "PUT products/{id}/images" {
+    description "Replacing all product images. Вызов: app/Domain/Catalog/Actions/Products/ReplaceProductImagesAction.php. Контракт: resources/openapi/products/paths.yaml:181."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "DELETE contents/banners/{id}" {
+    description "Deleting an object of type Banner. Вызов: app/Domain/Cms/Actions/Banners/DeleteBannerAction.php. Контракт: resources/openapi/contents/banners-paths.yaml:115."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "DELETE contents/pages/{id}" {
+    description "Deleting an object of type Page. Вызов: app/Domain/Cms/Actions/Pages/DeletePageAction.php. Контракт: resources/openapi/contents/pages-paths.yaml:132."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "DELETE nameplates/{id}" {
+    description "Deleting an object of Nameplate. Вызов: app/Domain/Cms/Actions/Nameplates/DeleteNameplateAction.php. Контракт: resources/openapi/nameplates/nameplates-paths.yaml:79."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "DELETE nameplates/{id}:delete-products" {
+    description "Deleting links between objects of Product and object of Nameplate. Вызов: app/Domain/Cms/Actions/Nameplates/DeleteProductsAction.php. Контракт: resources/openapi/nameplates/nameplates-paths.yaml:157."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "DELETE products/{id}:delete-nameplates" {
+    description "Deleting links between objects of Nameplate and object of Product. Вызов: app/Domain/Cms/Actions/Products/DeleteNameplatesAction.php. Контракт: resources/openapi/products/paths.yaml:34."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "DELETE seo/templates/{id}" {
+    description "Deleting an object of SeoTemplate. Вызов: app/Domain/Cms/Actions/Seo/DeleteTemplateAction.php. Контракт: resources/openapi/seo/seo-templates-paths.yaml:79."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "DELETE seo/templates/{id}:delete-products" {
+    description "Deleting links between objects of Product and object of SeoTemplate. Вызов: app/Domain/Cms/Actions/Seo/DeleteTemplateProductsAction.php. Контракт: resources/openapi/seo/seo-templates-paths.yaml:182."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "GET contents/pages/{id}" {
+    description "Getting an object of type Page. Вызов: app/Http/ApiV1/Modules/Cms/Queries/SearchPagesQuery.php. Контракт: resources/openapi/contents/pages-paths.yaml:84."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "GET nameplates/nameplate-products/{id}" {
+    description "Get the object of ProductNameplateLink by ID. Вызов: app/Http/ApiV1/Modules/Cms/Queries/NameplateProductsQuery.php. Контракт: resources/openapi/nameplates/nameplate-products-paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "GET nameplates/{id}" {
+    description "Get the object of Nameplate by ID. Вызов: app/Http/ApiV1/Modules/Cms/Queries/NameplatesQuery.php. Контракт: resources/openapi/nameplates/nameplates-paths.yaml:31."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "GET seo/template-products/{id}" {
+    description "Get the object of SeoTemplateProduct. Вызов: app/Http/ApiV1/Modules/Cms/Queries/SeoTemplateProductsQuery.php. Контракт: resources/openapi/seo/seo-template-products-paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "GET seo/templates/{id}" {
+    description "Get the object of SeoTemplate by ID. Вызов: app/Http/ApiV1/Modules/Cms/Queries/SeoTemplatesQuery.php. Контракт: resources/openapi/seo/seo-templates-paths.yaml:31."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "PATCH contents/pages/{id}" {
+    description "Patching objects of type Page. Вызов: app/Domain/Cms/Actions/Pages/PatchPageAction.php. Контракт: resources/openapi/contents/pages-paths.yaml:104."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "PATCH nameplates/{id}" {
+    description "Patching an object of Nameplate. Вызов: app/Domain/Cms/Actions/Nameplates/PatchNameplateAction.php. Контракт: resources/openapi/nameplates/nameplates-paths.yaml:51."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "PATCH seo/templates/{id}" {
+    description "Patching an object of  SeoTemplate. Вызов: app/Domain/Cms/Actions/Seo/PatchTemplateAction.php. Контракт: resources/openapi/seo/seo-templates-paths.yaml:51."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "POST contents/banner-types:search" {
+    description "Search for objects of type BannerType. Вызов: app/Http/ApiV1/Modules/Cms/Queries/BannerTypesQuery.php. Контракт: resources/openapi/contents/banners-paths.yaml:207."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "POST contents/banners" {
+    description "Creating an object of type Banner. Вызов: app/Domain/Cms/Actions/Banners/CreateBannerAction.php. Контракт: resources/openapi/contents/banners-paths.yaml:61."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "POST contents/banners/{id}:delete-file" {
+    description "Deleting a file for an object of type Banner. Вызов: app/Domain/Cms/Actions/Banners/DeleteBannerFileAction.php. Контракт: resources/openapi/contents/banners-paths.yaml:177."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "POST contents/banners/{id}:upload-file" {
+    description "Uploading file for object type Banner. Вызов: app/Domain/Cms/Actions/Banners/UploadBannerFileAction.php. Контракт: resources/openapi/contents/banners-paths.yaml:136."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "POST contents/banners:search" {
+    description "Search for objects of type Banner. Вызов: app/Http/ApiV1/Modules/Cms/Queries/BannersQuery.php. Контракт: resources/openapi/contents/banners-paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "POST contents/banners:search-one" {
+    description "Search for object of type Banner. Вызов: app/Http/ApiV1/Modules/Cms/Queries/BannersQuery.php. Контракт: resources/openapi/contents/banners-paths.yaml:32."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "POST contents/menus:search" {
+    description "Search for objects of type Menu. Вызов: app/Http/ApiV1/Modules/Cms/Queries/MenusQuery.php. Контракт: resources/openapi/contents/menus-paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "POST contents/menus:search-one" {
+    description "Search for object of type Menu. Вызов: app/Http/ApiV1/Modules/Cms/Queries/MenusQuery.php. Контракт: resources/openapi/contents/menus-paths.yaml:32."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "POST contents/pages" {
+    description "Creating an object of type Page. Вызов: app/Domain/Cms/Actions/Pages/CreatePageAction.php. Контракт: resources/openapi/contents/pages-paths.yaml:59."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "POST contents/pages:search" {
+    description "Search for objects of type Page. Вызов: app/Http/ApiV1/Modules/Cms/Queries/SearchPagesQuery.php. Контракт: resources/openapi/contents/pages-paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "POST contents/pages:search-one" {
+    description "Search for object of type Page. Вызов: app/Http/ApiV1/Modules/Cms/Queries/SearchPagesQuery.php. Контракт: resources/openapi/contents/pages-paths.yaml:31."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "POST nameplates/nameplate-products:search" {
+    description "Search for objects of ProductNameplateLink. Вызов: app/Http/ApiV1/Modules/Cms/Queries/NameplateProductsQuery.php. Контракт: resources/openapi/nameplates/nameplate-products-paths.yaml:27."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "POST nameplates" {
+    description "Creating an object of Nameplate. Вызов: app/Domain/Cms/Actions/Nameplates/CreateNameplateAction.php. Контракт: resources/openapi/nameplates/nameplates-paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "POST nameplates/{id}:add-products" {
+    description "Linking objects of Product to object of Nameplate. Вызов: app/Domain/Cms/Actions/Nameplates/AddProductsAction.php. Контракт: resources/openapi/nameplates/nameplates-paths.yaml:127."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "POST nameplates:search" {
+    description "Search for objects of Nameplate. Вызов: app/Http/ApiV1/Modules/Cms/Queries/NameplatesQuery.php. Контракт: resources/openapi/nameplates/nameplates-paths.yaml:102."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "POST products/{id}:add-nameplates" {
+    description "Linking objects of Nameplate to object of Product. Вызов: app/Domain/Cms/Actions/Products/AddNameplatesAction.php. Контракт: resources/openapi/products/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "POST seo/template-products:search" {
+    description "Search for objects of SeoTemplateProduct. Вызов: app/Http/ApiV1/Modules/Cms/Queries/SeoTemplateProductsQuery.php. Контракт: resources/openapi/seo/seo-template-products-paths.yaml:27."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "POST seo/templates" {
+    description "Creating an object of SeoTemplate. Вызов: app/Domain/Cms/Actions/Seo/CreateTemplateAction.php. Контракт: resources/openapi/seo/seo-templates-paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "POST seo/templates/{id}:add-products" {
+    description "Linking objects of Product to object of SeoTemplate. Вызов: app/Domain/Cms/Actions/Seo/AddTemplateProductsAction.php. Контракт: resources/openapi/seo/seo-templates-paths.yaml:152."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "POST seo/templates:search" {
+    description "Search for objects of SeoTemplate. Вызов: app/Http/ApiV1/Modules/Cms/Queries/SeoTemplatesQuery.php. Контракт: resources/openapi/seo/seo-templates-paths.yaml:127."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "PUT contents/banners/{id}" {
+    description "Replacing an object of type Banner. Вызов: app/Domain/Cms/Actions/Banners/ReplaceBannerAction.php. Контракт: resources/openapi/contents/banners-paths.yaml:87."
+  }
+  backoffice.admin_gui_backend -[http]-> cms.cms_svc "PUT contents/menus/{id}/trees" {
+    description "Updating the Menu tree. Вызов: app/Domain/Cms/Actions/Menu/ReplaceMenuTreesAction.php. Контракт: resources/openapi/contents/menus-paths.yaml:61."
+  }
+  backoffice.admin_gui_backend -[http]-> communication.communication_svc "DELETE channels/{id}" {
+    description "Удаление объекта типа Channel. Вызов: app/Domain/Communication/Actions/DeleteChannelAction.php. Контракт: public/api-docs/v1/control/paths.yaml:355."
+  }
+  backoffice.admin_gui_backend -[http]-> communication.communication_svc "DELETE notification-settings/{id}" {
+    description "Deleting an object of NotificationSetting. Вызов: app/Domain/Communication/Actions/Notifications/DeleteNotificationSettingAction.php. Контракт: public/api-docs/v1/notifications/paths.yaml:78."
+  }
+  backoffice.admin_gui_backend -[http]-> communication.communication_svc "DELETE statuses/{id}" {
+    description "Удаление объекта типа Status. Вызов: app/Domain/Communication/Actions/DeleteStatusAction.php. Контракт: public/api-docs/v1/control/paths.yaml:58."
+  }
+  backoffice.admin_gui_backend -[http]-> communication.communication_svc "DELETE themes/{id}" {
+    description "Удаление объекта типа Theme. Вызов: app/Domain/Communication/Actions/DeleteThemeAction.php. Контракт: public/api-docs/v1/control/paths.yaml:157."
+  }
+  backoffice.admin_gui_backend -[http]-> communication.communication_svc "DELETE types/{id}" {
+    description "Удаление объекта типа Type. Вызов: app/Domain/Communication/Actions/DeleteTypeAction.php. Контракт: public/api-docs/v1/control/paths.yaml:256."
+  }
+  backoffice.admin_gui_backend -[http]-> communication.communication_svc "GET notification-setting-variables" {
+    description "Getting a directory of available variables by event type. Вызов: app/Http/ApiV1/Modules/Communication/Controllers/Notifications/NotificationSettingsController.php. Контракт: public/api-docs/v1/notifications/paths.yaml:125."
+  }
+  backoffice.admin_gui_backend -[http]-> communication.communication_svc "GET notification-settings/{id}" {
+    description "Get the object of NotificationSetting. Вызов: app/Http/ApiV1/Modules/Communication/Queries/Notifications/NotificationSettingsQuery.php. Контракт: public/api-docs/v1/notifications/paths.yaml:30."
+  }
+  backoffice.admin_gui_backend -[http]-> communication.communication_svc "PATCH channels/{id}" {
+    description "Изменение объекта типа Channel. Вызов: app/Domain/Communication/Actions/PatchChannelAction.php. Контракт: public/api-docs/v1/control/paths.yaml:327."
+  }
+  backoffice.admin_gui_backend -[http]-> communication.communication_svc "PATCH notification-settings/{id}" {
+    description "Patching an object of NotificationSetting. Вызов: app/Domain/Communication/Actions/Notifications/PatchNotificationSettingAction.php. Контракт: public/api-docs/v1/notifications/paths.yaml:50."
+  }
+  backoffice.admin_gui_backend -[http]-> communication.communication_svc "PATCH statuses/{id}" {
+    description "Изменение объекта типа типа Status. Вызов: app/Domain/Communication/Actions/PatchStatusAction.php. Контракт: public/api-docs/v1/control/paths.yaml:30."
+  }
+  backoffice.admin_gui_backend -[http]-> communication.communication_svc "PATCH themes/{id}" {
+    description "Изменение объекта типа типа Theme. Вызов: app/Domain/Communication/Actions/PatchThemeAction.php. Контракт: public/api-docs/v1/control/paths.yaml:129."
+  }
+  backoffice.admin_gui_backend -[http]-> communication.communication_svc "PATCH types/{id}" {
+    description "Изменение объекта типа Type. Вызов: app/Domain/Communication/Actions/PatchTypeAction.php. Контракт: public/api-docs/v1/control/paths.yaml:228."
+  }
+  backoffice.admin_gui_backend -[http]-> communication.communication_svc "POST channels" {
+    description "Создание объекта типа Channel. Вызов: app/Domain/Communication/Actions/CreateChannelAction.php. Контракт: public/api-docs/v1/control/paths.yaml:302."
+  }
+  backoffice.admin_gui_backend -[http]-> communication.communication_svc "POST channels:search" {
+    description "Поиск объектов типа Channel. Вызов: app/Http/ApiV1/Modules/Communication/Queries/SearchChannelsQuery.php. Контракт: public/api-docs/v1/control/paths.yaml:375."
+  }
+  backoffice.admin_gui_backend -[http]-> communication.communication_svc "POST event" {
+    description "Отправка события. Вызов: app/Domain/Communication/Actions/CreateBroadcastAction.php. Контракт: public/api-docs/v1/control/paths.yaml:401."
+  }
+  backoffice.admin_gui_backend -[http]-> communication.communication_svc "POST notification-settings" {
+    description "Creating an object of NotificationSetting. Вызов: app/Domain/Communication/Actions/Notifications/CreateNotificationSettingAction.php. Контракт: public/api-docs/v1/notifications/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> communication.communication_svc "POST notification-settings:search" {
+    description "Search for objects of NotificationSetting. Вызов: app/Http/ApiV1/Modules/Communication/Queries/Notifications/NotificationSettingsQuery.php. Контракт: public/api-docs/v1/notifications/paths.yaml:98."
+  }
+  backoffice.admin_gui_backend -[http]-> communication.communication_svc "POST notifications:search" {
+    description "Search for objects of Notification. Вызов: app/Http/ApiV1/Modules/Communication/Queries/Notifications/NotificationsQuery.php. Контракт: public/api-docs/v1/notifications/paths.yaml:143."
+  }
+  backoffice.admin_gui_backend -[http]-> communication.communication_svc "POST statuses" {
+    description "Создание объекта типа Status. Вызов: app/Domain/Communication/Actions/CreateStatusAction.php. Контракт: public/api-docs/v1/control/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> communication.communication_svc "POST statuses:search" {
+    description "Поиск объектов типа Status. Вызов: app/Http/ApiV1/Modules/Communication/Queries/StatusesQuery.php. Контракт: public/api-docs/v1/control/paths.yaml:78."
+  }
+  backoffice.admin_gui_backend -[http]-> communication.communication_svc "POST themes" {
+    description "Создание объекта типа Theme. Вызов: app/Domain/Communication/Actions/CreateThemeAction.php. Контракт: public/api-docs/v1/control/paths.yaml:104."
+  }
+  backoffice.admin_gui_backend -[http]-> communication.communication_svc "POST themes:search" {
+    description "Поиск объектов типа Theme. Вызов: app/Http/ApiV1/Modules/Communication/Queries/ThemesQuery.php. Контракт: public/api-docs/v1/control/paths.yaml:177."
+  }
+  backoffice.admin_gui_backend -[http]-> communication.communication_svc "POST types" {
+    description "Создание объекта типа Type. Вызов: app/Domain/Communication/Actions/CreateTypeAction.php. Контракт: public/api-docs/v1/control/paths.yaml:203."
+  }
+  backoffice.admin_gui_backend -[http]-> communication.communication_svc "POST types:search" {
+    description "Поиск объектов типа Type. Вызов: app/Http/ApiV1/Modules/Communication/Queries/TypesQuery.php. Контракт: public/api-docs/v1/control/paths.yaml:276."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.crm "DELETE customers/bonus-operations/{id}" {
+    description "Удаление бонусной операции. Вызов: app/Domain/Customers/Actions/BonusOperations/DeleteBonusOperationAction.php. Контракт: public/api-docs/v1/customers/paths.yaml:468."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.crm "DELETE customers-info/{id}" {
+    description "Удаление объекта типа CustomerInfo. Вызов: app/Domain/Customers/Actions/CustomersInfo/DeleteCustomerInfoAction.php. Контракт: public/api-docs/v1/customers/paths.yaml:107."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.crm "GET customers/bonus-operations/{id}" {
+    description "Получение бонусной операции. Вызов: app/Http/ApiV1/Modules/Customers/Queries/CustomersBonusOperationsQuery.php. Контракт: public/api-docs/v1/customers/paths.yaml:420."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.crm "GET customers-info/{id}" {
+    description "Получение объекта типа CustomerInfo. Вызов: app/Http/ApiV1/Modules/Customers/Queries/CustomersCustomersInfoQuery.php. Контракт: public/api-docs/v1/customers/paths.yaml:58."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.crm "PATCH customers/bonus-operations/{id}" {
+    description "Обновление полей бонусной операции. Вызов: app/Domain/Customers/Actions/BonusOperations/PatchBonusOperationAction.php. Контракт: public/api-docs/v1/customers/paths.yaml:440."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.crm "PATCH customers-info/{id}" {
+    description "Обновления части полей объекта типа CustomerInfo. Вызов: app/Domain/Customers/Actions/CustomersInfo/PatchCustomerInfoAction.php. Контракт: public/api-docs/v1/customers/paths.yaml:79."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.crm "POST customers/bonus-operations" {
+    description "Создание бонусной операции. Вызов: app/Domain/Customers/Actions/BonusOperations/CreateBonusOperationAction.php. Контракт: public/api-docs/v1/customers/paths.yaml:367."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.crm "POST customers/bonus-operations:search" {
+    description "Поиск бонусных операций. Вызов: app/Http/ApiV1/Modules/Customers/Queries/CustomersBonusOperationsQuery.php. Контракт: public/api-docs/v1/customers/paths.yaml:393."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.crm "POST customers-info" {
+    description "Создание объекта типа CustomerInfo. Вызов: app/Domain/Customers/Actions/CustomersInfo/CreateCustomerInfoAction.php. Контракт: public/api-docs/v1/customers/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.crm "POST customers-info:search" {
+    description "Поиск объектов типа CustomerInfo. Вызов: app/Http/ApiV1/Modules/Customers/Queries/CustomersCustomersInfoQuery.php. Контракт: public/api-docs/v1/customers/paths.yaml:31."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.crm "POST customers/favorites:add-products" {
+    description "Массовое создание объектов типа CustomerFavorite. Вызов: app/Domain/Customers/Actions/Favorites/CreateCustomerFavoriteAction.php. Контракт: public/api-docs/v1/customers/paths.yaml:183."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.crm "POST customers/favorites:clear" {
+    description "Удаление всех товаров из списка избранного клиента. Вызов: app/Domain/Customers/Actions/Favorites/ClearCustomerFavoritesAction.php. Контракт: public/api-docs/v1/customers/paths.yaml:159."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.crm "POST customers/favorites:delete-products" {
+    description "Массовое удаление объектов типа CustomerFavorite. Вызов: app/Domain/Customers/Actions/Favorites/DeleteCustomerFavoriteAction.php. Контракт: public/api-docs/v1/customers/paths.yaml:209."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.crm "POST customers/favorites:search" {
+    description "Поиск объектов типа CustomerFavorite. Вызов: app/Http/ApiV1/Modules/Customers/Queries/CustomersFavoritesQuery.php. Контракт: public/api-docs/v1/customers/paths.yaml:132."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.crm "POST customers/preferences:search" {
+    description "Поиск объектов типа Preferences. Вызов: app/Http/ApiV1/Modules/Customers/Queries/CustomersPreferencesQuery.php. Контракт: public/api-docs/v1/customers/paths.yaml:340."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.crm "POST customers/product-subscribes" {
+    description "Создание объекта типа ProductSubscribe. Вызов: app/Domain/Customers/Actions/ProductSubscribes/CreateCustomerProductSubscribeAction.php. Контракт: public/api-docs/v1/customers/paths.yaml:235."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.crm "POST customers/product-subscribes:clear" {
+    description "Удаление всех товаров из подписок клиента. Вызов: app/Domain/Customers/Actions/ProductSubscribes/ClearCustomerProductSubscribesAction.php. Контракт: public/api-docs/v1/customers/paths.yaml:314."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.crm "POST customers/product-subscribes:delete-product" {
+    description "Удаление товара из списка подписок клиента. Вызов: app/Domain/Customers/Actions/ProductSubscribes/DeleteCustomerProductSubscribeAction.php. Контракт: public/api-docs/v1/customers/paths.yaml:288."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.crm "POST customers/product-subscribes:search" {
+    description "Поиск объектов типа ProductSubscribe. Вызов: app/Http/ApiV1/Modules/Customers/Queries/CustomersProductSubscribesQuery.php. Контракт: public/api-docs/v1/customers/paths.yaml:261."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.customer_auth "DELETE users/{id}" {
+    description "Deleting an object of type User. Вызов: app/Domain/Customers/Actions/Users/DeleteCustomerUserAction.php. Контракт: public/api-docs/v1/users/paths.yaml:80."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.customer_auth "GET users/{id}" {
+    description "Getting an object of type User. Вызов: app/Domain/Customers/Actions/Customers/CustomerAction.php; app/Http/ApiV1/Modules/Customers/Queries/CustomersUserQuery.php. Контракт: public/api-docs/v1/users/paths.yaml:31."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.customer_auth "PATCH users/{id}" {
+    description "Updating a part of fields of the User object type. Вызов: app/Domain/Customers/Actions/Users/PatchCustomerUserAction.php. Контракт: public/api-docs/v1/users/paths.yaml:52."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.customer_auth "POST confirmation-codes:search" {
+    description "Search for objects of type ConfirmationCode. Вызов: app/Http/ApiV1/Modules/Customers/Queries/CustomersConfirmationCodesQuery.php. Контракт: public/api-docs/v1/confirmation-codes/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.customer_auth "POST users" {
+    description "Creating an object of type User. Вызов: app/Domain/Customers/Actions/Users/CreateCustomerUserAction.php. Контракт: public/api-docs/v1/users/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.customer_auth "POST users/{id}:refresh-password-token" {
+    description "Updating the token to set the password. Вызов: app/Domain/Customers/Actions/Users/RefreshPasswordTokenAction.php. Контракт: public/api-docs/v1/users/paths.yaml:201."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.customer_auth "POST users:search" {
+    description "Search for objects of type User. Вызов: app/Http/ApiV1/Modules/Customers/Queries/CustomersQuery.php; app/Http/ApiV1/Modules/Customers/Queries/CustomersUserQuery.php; app/Http/ApiV1/Modules/Orders/Queries/Orders/IncludeLoaders/OrderCustomerUsersLoader.php. Контракт: public/api-docs/v1/users/paths.yaml:103."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.customer_auth "POST users:search-one" {
+    description "Search for an object of type User. Вызов: app/Http/ApiV1/Modules/Customers/Queries/CustomersUserQuery.php. Контракт: public/api-docs/v1/users/paths.yaml:128."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.customers_svc "DELETE customers/addresses/{id}" {
+    description "Deleting an object of type CustomerAddress. Вызов: app/Domain/Customers/Actions/Addresses/DeleteCustomerAddressAction.php. Контракт: public/api-docs/v1/customers/customer_addresses_paths.yaml:107."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.customers_svc "DELETE customers/statuses/{id}" {
+    description "Deleting an object of type Status. Вызов: app/Domain/Customers/Actions/Statuses/DeleteCustomerStatusAction.php. Контракт: public/api-docs/v1/customers/customer_statuses_paths.yaml:107."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.customers_svc "GET customers/addresses/{id}" {
+    description "Getting an object of type CustomerAddress. Вызов: app/Http/ApiV1/Modules/Customers/Queries/CustomersAddressQuery.php. Контракт: public/api-docs/v1/customers/customer_addresses_paths.yaml:58."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.customers_svc "GET customers/{id}" {
+    description "Retrieving an object of type Customer. Вызов: app/Http/ApiV1/Modules/Customers/Queries/CustomersQuery.php. Контракт: public/api-docs/v1/customers/customers_paths.yaml:87."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.customers_svc "GET customers/statuses/{id}" {
+    description "Getting an object of type Status. Вызов: app/Http/ApiV1/Modules/Customers/Queries/CustomerStatusesQuery.php. Контракт: public/api-docs/v1/customers/customer_statuses_paths.yaml:58."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.customers_svc "PATCH customers/statuses/{id}" {
+    description "Change an object of type Status. Вызов: app/Domain/Customers/Actions/Statuses/PatchCustomerStatusAction.php. Контракт: public/api-docs/v1/customers/customer_statuses_paths.yaml:79."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.customers_svc "POST customers/addresses" {
+    description "Creating an object of type CustomerAddress. Вызов: app/Domain/Customers/Actions/Addresses/CreateCustomerAddressAction.php. Контракт: public/api-docs/v1/customers/customer_addresses_paths.yaml:32."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.customers_svc "POST customers/addresses/{id}:set-as-default" {
+    description "Sets Customer Address as the default address. Вызов: app/Domain/Customers/Actions/Addresses/SetDefaultCustomerAddressAction.php. Контракт: public/api-docs/v1/customers/customer_addresses_paths.yaml:130."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.customers_svc "POST customers/addresses:search" {
+    description "Search for objects of type CustomerAddress. Вызов: app/Http/ApiV1/Modules/Customers/Queries/CustomersAddressQuery.php. Контракт: public/api-docs/v1/customers/customer_addresses_paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.customers_svc "POST customers:search" {
+    description "Search for Customer type objects. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Reviews/ReviewsQuery.php; app/Http/ApiV1/Modules/Customers/Queries/CustomersQuery.php; app/Http/ApiV1/Modules/Orders/Queries/Orders/IncludeLoaders/OrderCustomersLoader.php. Контракт: public/api-docs/v1/customers/customers_paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.customers_svc "POST customers/deleting-customers:search" {
+    description "Search for objects of type DeletingCustomers. Вызов: app/Http/ApiV1/Modules/Customers/Queries/DeletingCustomersQuery.php. Контракт: public/api-docs/v1/customers/customers_paths.yaml:246."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.customers_svc "POST customers/statuses" {
+    description "Creating an object of type Status. Вызов: app/Domain/Customers/Actions/Statuses/CreateCustomerStatusAction.php. Контракт: public/api-docs/v1/customers/customer_statuses_paths.yaml:32."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.customers_svc "POST customers/statuses:search" {
+    description "Searching for type Status objects. Вызов: app/Http/ApiV1/Modules/Customers/Queries/CustomerStatusesQuery.php. Контракт: public/api-docs/v1/customers/customer_statuses_paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> customers.customers_svc "PUT customers/addresses/{id}" {
+    description "Change an object of type CustomerAddress. Вызов: app/Domain/Customers/Actions/Addresses/ReplaceCustomerAddressAction.php. Контракт: public/api-docs/v1/customers/customer_addresses_paths.yaml:79."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "DELETE delivery-kpis/delivery-kpi-ct/{sellerId}" {
+    description "Удаление объекта типа DeliveryKpiCt. Вызов: app/Domain/Logistic/Actions/DeliveryKpis/DeleteDeliveryKpiCtAction.php. Контракт: public/api-docs/v1/delivery-kpis/paths.yaml:169."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "DELETE delivery-kpis/delivery-kpi-ppt/{sellerId}" {
+    description "Удаление объекта типа DeliveryKpiPpt. Вызов: app/Domain/Logistic/Actions/DeliveryKpis/DeleteDeliveryKpiPptAction.php. Контракт: public/api-docs/v1/delivery-kpis/paths.yaml:312."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "DELETE delivery-prices/{id}" {
+    description "Удаление объекта типа DeliveryPrice. Вызов: app/Domain/Logistic/Actions/DeliveryPrices/DeleteDeliveryPriceAction.php. Контракт: public/api-docs/v1/delivery-prices/paths.yaml:82."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "DELETE delivery-services/delivery-service-documents/{id}" {
+    description "Удаление объекта типа DeliveryServiceDocument. Вызов: app/Domain/Logistic/Actions/DeliveryServiceDocuments/DeleteDeliveryServiceDocumentAction.php. Контракт: public/api-docs/v1/delivery-services/paths.yaml:240."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "DELETE delivery-services/delivery-service-managers/{id}" {
+    description "Удаление объекта типа DeliveryServiceManager. Вызов: app/Domain/Logistic/Actions/DeliveryServiceManagers/DeleteDeliveryServiceManagerAction.php. Контракт: public/api-docs/v1/delivery-services/paths.yaml:442."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "DELETE geos/federal-districts/{id}" {
+    description "Удаление объекта типа FederalDistrict. Вызов: app/Domain/Logistic/Actions/Geos/DeleteFederalDistrictAction.php. Контракт: public/api-docs/v1/geos/paths.yaml:181."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "DELETE geos/regions/{id}" {
+    description "Удаление объекта типа Region. Вызов: app/Domain/Logistic/Actions/Geos/DeleteRegionAction.php. Контракт: public/api-docs/v1/geos/paths.yaml:329."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "GET delivery-kpis/delivery-kpi" {
+    description "Получение объекта типа DeliveryKpi. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/DeliveryKpis/DeliveryKpiQuery.php. Контракт: public/api-docs/v1/delivery-kpis/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "GET delivery-kpis/delivery-kpi-ct/{sellerId}" {
+    description "Получение объекта типа DeliveryKpiCt. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/DeliveryKpis/DeliveryKpiCtQuery.php. Контракт: public/api-docs/v1/delivery-kpis/paths.yaml:99."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "GET delivery-kpis/delivery-kpi-ppt/{sellerId}" {
+    description "Получение объекта типа DeliveryKpiPpt. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/DeliveryKpis/DeliveryKpiPptQuery.php. Контракт: public/api-docs/v1/delivery-kpis/paths.yaml:242."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "GET delivery-prices/{id}" {
+    description "Получение объекта типа DeliveryPrice. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/DeliveryPrices/DeliveryPricesQuery.php. Контракт: public/api-docs/v1/delivery-prices/paths.yaml:31."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "GET delivery-services/delivery-service-documents/{id}" {
+    description "Получение объекта типа DeliveryServiceDocument. Вызов: app/Domain/Logistic/ProtectedFiles/DeliveryServiceDocumentFileLoader.php; app/Http/ApiV1/Modules/Logistic/Queries/DeliveryServices/DeliveryServiceDocumentsQuery.php. Контракт: public/api-docs/v1/delivery-services/paths.yaml:191."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "GET delivery-services/delivery-service-managers/{id}" {
+    description "Получение объекта типа DeliveryServiceManager. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/DeliveryServices/DeliveryServiceManagersQuery.php. Контракт: public/api-docs/v1/delivery-services/paths.yaml:393."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "GET delivery-services/{id}" {
+    description "Получение объекта типа DeliveryService. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/DeliveryServices/DeliveryServicesQuery.php. Контракт: public/api-docs/v1/delivery-services/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "GET geos/federal-districts/{id}" {
+    description "Получение объекта типа FederalDistrict. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/Geos/FederalDistrictsQuery.php. Контракт: public/api-docs/v1/geos/paths.yaml:132."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "GET geos/points/{id}" {
+    description "Получение объекта типа Point. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/DeliveryServices/PointsQuery.php. Контракт: public/api-docs/v1/geos/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "GET geos/regions/{id}" {
+    description "Получение объекта типа Region. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/Geos/RegionsQuery.php. Контракт: public/api-docs/v1/geos/paths.yaml:280."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "PATCH cargo-orders/cargo/{id}" {
+    description "Обновить данные по грузу. Вызов: app/Domain/Logistic/Actions/CargoOrders/PatchCargoAction.php. Контракт: public/api-docs/v1/cargo-orders/paths.yaml:55."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "PATCH delivery-kpis/delivery-kpi" {
+    description "Обновления части полей объекта типа DeliveryKpi. Вызов: app/Domain/Logistic/Actions/DeliveryKpis/PatchDeliveryKpiAction.php. Контракт: public/api-docs/v1/delivery-kpis/paths.yaml:23."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "PATCH delivery-kpis/delivery-kpi-ct/{sellerId}" {
+    description "Замена объекта типа DeliveryKpiCt. Вызов: app/Domain/Logistic/Actions/DeliveryKpis/PatchDeliveryKpiCtAction.php. Контракт: public/api-docs/v1/delivery-kpis/paths.yaml:143."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "PATCH delivery-kpis/delivery-kpi-ppt/{sellerId}" {
+    description "Замена объекта типа DeliveryKpiPpt. Вызов: app/Domain/Logistic/Actions/DeliveryKpis/PatchDeliveryKpiPptAction.php. Контракт: public/api-docs/v1/delivery-kpis/paths.yaml:286."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "PATCH delivery-prices/{id}" {
+    description "Обновления части полей объекта типа DeliveryPrice. Вызов: app/Domain/Logistic/Actions/DeliveryPrices/PatchDeliveryPriceAction.php. Контракт: public/api-docs/v1/delivery-prices/paths.yaml:54."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "PATCH delivery-services/delivery-service-documents/{id}" {
+    description "Обновления части полей объекта типа DeliveryServiceDocument. Вызов: app/Domain/Logistic/Actions/DeliveryServiceDocuments/PatchDeliveryServiceDocumentAction.php. Контракт: public/api-docs/v1/delivery-services/paths.yaml:212."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "PATCH delivery-services/delivery-service-managers/{id}" {
+    description "Обновления части полей объекта типа DeliveryServiceManager. Вызов: app/Domain/Logistic/Actions/DeliveryServiceManagers/PatchDeliveryServiceManagerAction.php. Контракт: public/api-docs/v1/delivery-services/paths.yaml:414."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "PATCH delivery-services/{id}" {
+    description "Обновления части полей объекта типа DeliveryService. Вызов: app/Domain/Logistic/Actions/DeliveryServices/PatchDeliveryServiceAction.php. Контракт: public/api-docs/v1/delivery-services/paths.yaml:26."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "PATCH geos/federal-districts/{id}" {
+    description "Обновления части полей объекта типа FederalDistrict. Вызов: app/Domain/Logistic/Actions/Geos/PatchFederalDistrictAction.php. Контракт: public/api-docs/v1/geos/paths.yaml:153."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "PATCH geos/points/{id}" {
+    description "Обновления части полей объекта типа Point. Вызов: app/Domain/Logistic/Actions/DeliveryServices/PatchPointAction.php. Контракт: public/api-docs/v1/geos/paths.yaml:26."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "PATCH geos/regions/{id}" {
+    description "Обновления части полей объекта типа Region. Вызов: app/Domain/Logistic/Actions/Geos/PatchRegionAction.php. Контракт: public/api-docs/v1/geos/paths.yaml:301."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST cargo-orders/{id}:cancel" {
+    description "Отменить заказ на забор груза. Вызов: app/Domain/Logistic/Actions/CargoOrders/CancelCargoOrderAction.php. Контракт: public/api-docs/v1/cargo-orders/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST cargo-orders:search" {
+    description "Поиск заказов на забор груза. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/CargoOrders/CargoOrdersQuery.php. Контракт: public/api-docs/v1/cargo-orders/paths.yaml:28."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST cargo-orders/cargo/{id}:cancel" {
+    description "Отмена груза. Вызов: app/Domain/Logistic/Actions/CargoOrders/CancelCargoAction.php. Контракт: public/api-docs/v1/cargo-orders/paths.yaml:85."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST cargo-orders/cargo:search" {
+    description "Поиск грузов. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/CargoOrders/CargoQuery.php. Контракт: public/api-docs/v1/cargo-orders/paths.yaml:108."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST delivery-kpis/delivery-kpi-ct/{sellerId}" {
+    description "Создание объекта типа DeliveryKpiCt. Вызов: app/Domain/Logistic/Actions/DeliveryKpis/CreateDeliveryKpiCtAction.php. Контракт: public/api-docs/v1/delivery-kpis/paths.yaml:117."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST delivery-kpis/delivery-kpi-ct:search" {
+    description "Поиск объектов типа DeliveryKpiCt. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/DeliveryKpis/DeliveryKpiCtQuery.php. Контракт: public/api-docs/v1/delivery-kpis/paths.yaml:49."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST delivery-kpis/delivery-kpi-ct:search-one" {
+    description "Поиск объекта типа DeliveryKpiCt. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/DeliveryKpis/DeliveryKpiCtQuery.php. Контракт: public/api-docs/v1/delivery-kpis/paths.yaml:74."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST delivery-kpis/delivery-kpi-ppt/{sellerId}" {
+    description "Создание объекта типа DeliveryKpiPpt. Вызов: app/Domain/Logistic/Actions/DeliveryKpis/CreateDeliveryKpiPptAction.php. Контракт: public/api-docs/v1/delivery-kpis/paths.yaml:260."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST delivery-kpis/delivery-kpi-ppt:search" {
+    description "Поиск объектов типа DeliveryKpiPpt. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/DeliveryKpis/DeliveryKpiPptQuery.php. Контракт: public/api-docs/v1/delivery-kpis/paths.yaml:192."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST delivery-kpis/delivery-kpi-ppt:search-one" {
+    description "Поиск объекта типа DeliveryKpiPpt. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/DeliveryKpis/DeliveryKpiPptQuery.php. Контракт: public/api-docs/v1/delivery-kpis/paths.yaml:217."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST delivery-prices" {
+    description "Создание объекта типа DeliveryPrice. Вызов: app/Domain/Logistic/Actions/DeliveryPrices/CreateDeliveryPriceAction.php. Контракт: public/api-docs/v1/delivery-prices/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST delivery-prices:search" {
+    description "Поиск объектов типа DeliveryPrice. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/DeliveryPrices/DeliveryPricesQuery.php. Контракт: public/api-docs/v1/delivery-prices/paths.yaml:105."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST delivery-prices:search-one" {
+    description "Поиск объекта типа DeliveryPrice. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/DeliveryPrices/DeliveryPricesQuery.php. Контракт: public/api-docs/v1/delivery-prices/paths.yaml:132."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST delivery-services/delivery-service-documents" {
+    description "Создание объекта типа DeliveryServiceDocument. Вызов: app/Domain/Logistic/Actions/DeliveryServiceDocuments/CreateDeliveryServiceDocumentAction.php. Контракт: public/api-docs/v1/delivery-services/paths.yaml:165."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST delivery-services/delivery-service-documents/{id}:delete-file" {
+    description "Удаление файла с документом службы доставки. Вызов: app/Domain/Logistic/Actions/DeliveryServiceDocuments/DeleteDeliveryServiceDocumentFileAction.php. Контракт: public/api-docs/v1/delivery-services/paths.yaml:292."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST delivery-services/delivery-service-documents/{id}:upload-file" {
+    description "Загрузка файла с документом службы доставки. Вызов: app/Domain/Logistic/Actions/DeliveryServiceDocuments/SaveDeliveryServiceDocumentFileAction.php. Контракт: public/api-docs/v1/delivery-services/paths.yaml:263."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST delivery-services/delivery-service-documents:search" {
+    description "Поиск объектов типа DeliveryServiceDocument. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/DeliveryServices/DeliveryServiceDocumentsQuery.php. Контракт: public/api-docs/v1/delivery-services/paths.yaml:317."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST delivery-services/delivery-service-documents:search-one" {
+    description "Поиск объекта типа DeliveryServiceDocument. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/DeliveryServices/DeliveryServiceDocumentsQuery.php. Контракт: public/api-docs/v1/delivery-services/paths.yaml:342."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST delivery-services/delivery-service-managers" {
+    description "Создание объекта типа DeliveryServiceManager. Вызов: app/Domain/Logistic/Actions/DeliveryServiceManagers/CreateDeliveryServiceManagerAction.php. Контракт: public/api-docs/v1/delivery-services/paths.yaml:367."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST delivery-services/delivery-service-managers:search" {
+    description "Поиск объектов типа DeliveryServiceManager. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/DeliveryServices/DeliveryServiceManagersQuery.php. Контракт: public/api-docs/v1/delivery-services/paths.yaml:464."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST delivery-services/delivery-service-managers:search-one" {
+    description "Поиск объекта типа DeliveryServiceManager. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/DeliveryServices/DeliveryServiceManagersQuery.php. Контракт: public/api-docs/v1/delivery-services/paths.yaml:488."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST delivery-services/{id}:add-payment-methods" {
+    description "Добавление доступных способов оплаты службе доставки. Вызов: app/Domain/Logistic/Actions/DeliveryServices/AddPaymentMethodsToDeliveryServiceAction.php. Контракт: public/api-docs/v1/delivery-services/paths.yaml:106."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST delivery-services/{id}:delete-payment-method" {
+    description "Удаление доступного способа оплаты у службы доставки. Вызов: app/Domain/Logistic/Actions/DeliveryServices/DeletePaymentMethodFromDeliveryServiceAction.php. Контракт: public/api-docs/v1/delivery-services/paths.yaml:135."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST delivery-services:search" {
+    description "Поиск объектов типа DeliveryService. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/DeliveryServices/DeliveryServicesQuery.php. Контракт: public/api-docs/v1/delivery-services/paths.yaml:56."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST delivery-services:search-one" {
+    description "Поиск объекта типа DeliveryService. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/DeliveryServices/DeliveryServicesQuery.php. Контракт: public/api-docs/v1/delivery-services/paths.yaml:81."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST geos/federal-districts" {
+    description "Создание объекта типа FederalDistrict. Вызов: app/Domain/Logistic/Actions/Geos/CreateFederalDistrictAction.php. Контракт: public/api-docs/v1/geos/paths.yaml:106."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST geos/federal-districts:search" {
+    description "Поиск объектов типа FederalDistrict. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/Geos/FederalDistrictsQuery.php. Контракт: public/api-docs/v1/geos/paths.yaml:204."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST geos/federal-districts:search-one" {
+    description "Поиск объекта типа FederalDistrict. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/Geos/FederalDistrictsQuery.php. Контракт: public/api-docs/v1/geos/paths.yaml:229."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST geos/points:search" {
+    description "Поиск пунктов приема/выдачи товара. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/DeliveryServices/PointsQuery.php. Контракт: public/api-docs/v1/geos/paths.yaml:56."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST geos/regions" {
+    description "Создание объекта типа Region. Вызов: app/Domain/Logistic/Actions/Geos/CreateRegionAction.php. Контракт: public/api-docs/v1/geos/paths.yaml:254."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST geos/regions:search" {
+    description "Поиск объектов типа Region. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/Geos/RegionsQuery.php. Контракт: public/api-docs/v1/geos/paths.yaml:352."
+  }
+  backoffice.admin_gui_backend -[http]-> logistic.logistic_svc "POST geos/regions:search-one" {
+    description "Поиск объекта типа Region. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/Geos/RegionsQuery.php. Контракт: public/api-docs/v1/geos/paths.yaml:377."
+  }
+  backoffice.admin_gui_backend -[http]-> marketing.marketing_svc "DELETE discounts/{id}" {
+    description "Удаление объекта типа Discount. Вызов: app/Domain/Marketing/Actions/Discounts/DeleteDiscountAction.php. Контракт: public/api-docs/v1/discounts/paths.yaml:79."
+  }
+  backoffice.admin_gui_backend -[http]-> marketing.marketing_svc "DELETE discounts/{id}/products" {
+    description "Удаление заданных продуктов в скидке. Вызов: app/Domain/Marketing/Actions/ProductDiscounts/DeleteDiscountProductsAction.php. Контракт: public/api-docs/v1/discounts/paths.yaml:179."
+  }
+  backoffice.admin_gui_backend -[http]-> marketing.marketing_svc "DELETE promo-codes/{id}" {
+    description "Удаление объекта типа PromoCode. Вызов: app/Domain/Marketing/Actions/PromoCodes/DeletePromoCodeAction.php. Контракт: public/api-docs/v1/promo_codes/paths.yaml:78."
+  }
+  backoffice.admin_gui_backend -[http]-> marketing.marketing_svc "GET discounts/discount-products/{id}" {
+    description "Получение объекта типа DiscountProduct. Вызов: app/Http/ApiV1/Modules/Marketing/Queries/DiscountProductsQuery.php. Контракт: public/api-docs/v1/discounts/paths.yaml:207."
+  }
+  backoffice.admin_gui_backend -[http]-> marketing.marketing_svc "GET discounts/{id}" {
+    description "Получение объекта типа Discount. Вызов: app/Http/ApiV1/Modules/Marketing/Queries/DiscountsQuery.php. Контракт: public/api-docs/v1/discounts/paths.yaml:30."
+  }
+  backoffice.admin_gui_backend -[http]-> marketing.marketing_svc "GET promo-codes/{id}" {
+    description "Получение объекта типа PromoCode. Вызов: app/Http/ApiV1/Modules/Marketing/Queries/PromoCodesQuery.php. Контракт: public/api-docs/v1/promo_codes/paths.yaml:30."
+  }
+  backoffice.admin_gui_backend -[http]-> marketing.marketing_svc "PATCH discounts/{id}" {
+    description "Обновления части полей объекта типа Discount. Вызов: app/Domain/Marketing/Actions/Discounts/PatchDiscountAction.php. Контракт: public/api-docs/v1/discounts/paths.yaml:51."
+  }
+  backoffice.admin_gui_backend -[http]-> marketing.marketing_svc "PATCH promo-codes/{id}" {
+    description "Обновления части полей объекта типа PromoCode. Вызов: app/Domain/Marketing/Actions/PromoCodes/PatchPromoCodeAction.php. Контракт: public/api-docs/v1/promo_codes/paths.yaml:50."
+  }
+  backoffice.admin_gui_backend -[http]-> marketing.marketing_svc "POST discounts/discount-products:search" {
+    description "Поиск объектов типа DiscountProduct. Вызов: app/Http/ApiV1/Modules/Marketing/Queries/DiscountProductsQuery.php. Контракт: public/api-docs/v1/discounts/paths.yaml:228."
+  }
+  backoffice.admin_gui_backend -[http]-> marketing.marketing_svc "POST discounts" {
+    description "Создание объекта типа Discount. Вызов: app/Domain/Marketing/Actions/Discounts/CreateDiscountAction.php. Контракт: public/api-docs/v1/discounts/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> marketing.marketing_svc "POST discounts/{id}/products" {
+    description "Обновление только заданных продуктов в скидке. Вызов: app/Domain/Marketing/Actions/ProductDiscounts/PatchDiscountProductsAction.php. Контракт: public/api-docs/v1/discounts/paths.yaml:151."
+  }
+  backoffice.admin_gui_backend -[http]-> marketing.marketing_svc "POST discounts:mass-status-update" {
+    description "Массовое обновление статусов для объектов типа Discount. Вызов: app/Domain/Marketing/Actions/Discounts/MassStatusUpdateAction.php. Контракт: public/api-docs/v1/discounts/paths.yaml:125."
+  }
+  backoffice.admin_gui_backend -[http]-> marketing.marketing_svc "POST discounts:search" {
+    description "Поиск объектов типа Discount. Вызов: app/Http/ApiV1/Modules/Marketing/Queries/DiscountsQuery.php. Контракт: public/api-docs/v1/discounts/paths.yaml:101."
+  }
+  backoffice.admin_gui_backend -[http]-> marketing.marketing_svc "POST promo-codes" {
+    description "Создание объекта типа PromoCode. Вызов: app/Domain/Marketing/Actions/PromoCodes/CreatePromoCodeAction.php. Контракт: public/api-docs/v1/promo_codes/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> marketing.marketing_svc "POST promo-codes:search" {
+    description "Поиск объектов типа PromoCode. Вызов: app/Http/ApiV1/Modules/Marketing/Queries/PromoCodesQuery.php. Контракт: public/api-docs/v1/promo_codes/paths.yaml:100."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.baskets "GET common/settings" {
+    description "Получение всех параметров. Вызов: app/Http/ApiV1/Modules/Orders/Controllers/BasketsCommon/SettingsController.php. Контракт: public/api-docs/v1/common/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.baskets "PATCH common/settings" {
+    description "Обновление параметров. Вызов: app/Domain/Orders/Actions/BasketsCommon/PatchSeveralSettingsAction.php. Контракт: public/api-docs/v1/common/paths.yaml:24."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.baskets "POST baskets/basket-items:search" {
+    description "Search for objects of the type BasketItem. Вызов: app/Http/ApiV1/Modules/Orders/Queries/Baskets/BasketItemsQuery.php. Контракт: public/api-docs/v1/baskets/paths.yaml:106."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.baskets "POST baskets:search" {
+    description "Search for objects of the type Basket. Вызов: app/Http/ApiV1/Modules/Orders/Queries/Baskets/BasketsBasketsQuery.php. Контракт: public/api-docs/v1/baskets/paths.yaml:80."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.oms "DELETE orders/{id}:delete-files" {
+    description "Удалить прикрепленные файлы к заказу. Вызов: app/Domain/Orders/Actions/Orders/DeleteOrderFilesAction.php. Контракт: resources/openapi/orders/paths.yaml:328."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.oms "DELETE refunds/{id}:delete-files" {
+    description "Удаление вложений для заявки на возврат. Вызов: app/Domain/Orders/Actions/Refunds/DeleteRefundFilesAction.php. Контракт: resources/openapi/refunds/paths.yaml:201."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.oms "GET common/settings" {
+    description "Получение всех параметров. Вызов: app/Http/ApiV1/Modules/Orders/Controllers/OmsCommon/SettingsController.php. Контракт: resources/openapi/common/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.oms "GET orders/{id}" {
+    description "Получение объекта типа Order. Вызов: app/Http/ApiV1/Modules/Orders/Queries/Orders/OrdersQuery.php. Контракт: resources/openapi/orders/paths.yaml:107."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.oms "GET refunds/refund-reasons" {
+    description "Получение объекта типа RefundReason. Вызов: app/Http/ApiV1/Modules/Orders/Controllers/Refunds/EnumsController.php. Контракт: resources/openapi/refunds/paths.yaml:126."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.oms "GET refunds/{id}" {
+    description "Получение объекта типа Refund. Вызов: app/Http/ApiV1/Modules/Orders/Queries/Refunds/RefundsQuery.php. Контракт: resources/openapi/refunds/paths.yaml:53."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.oms "PATCH common/settings" {
+    description "Обновление параметров. Вызов: app/Domain/Orders/Actions/OmsCommon/PatchSeveralSettingsAction.php. Контракт: resources/openapi/common/paths.yaml:24."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.oms "PATCH orders/deliveries/{id}" {
+    description "Обновление части полей объекта типа Delivery. Вызов: app/Domain/Orders/Actions/Orders/PatchDeliveryAction.php. Контракт: resources/openapi/orders/paths.yaml:52."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.oms "PATCH orders/{id}" {
+    description "Обновление части полей объекта типа Order. Вызов: app/Domain/Orders/Actions/Orders/PatchOrderAction.php. Контракт: resources/openapi/orders/paths.yaml:128."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.oms "PATCH orders/shipments/{id}" {
+    description "Обновление части полей объекта типа Shipment. Вызов: app/Domain/Orders/Actions/Orders/PatchShipmentAction.php. Контракт: resources/openapi/orders/paths.yaml:425."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.oms "PATCH refunds/refund-reasons/{id}" {
+    description "Обновление части полей объекта типа RefundReason. Вызов: app/Domain/Orders/Actions/Refunds/PatchRefundReasonAction.php. Контракт: resources/openapi/refunds/paths.yaml:143."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.oms "PATCH refunds/{id}" {
+    description "Обновление части полей объекта типа Refund. Вызов: app/Domain/Orders/Actions/Refunds/PatchRefundAction.php. Контракт: resources/openapi/refunds/paths.yaml:74."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.oms "POST orders/{id}:add-order-items" {
+    description "Добавление OrderItems в заказ. Вызов: app/Domain/Orders/Actions/Orders/AddOrderItemAction.php. Контракт: resources/openapi/orders/paths.yaml:485."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.oms "POST orders/{id}:attach-file" {
+    description "Прикрепить файл к заказу. Вызов: app/Domain/Orders/Actions/Orders/AttachOrderFileAction.php. Контракт: resources/openapi/orders/paths.yaml:292."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.oms "POST orders/{id}:change-delivery" {
+    description "Обновление полей по доставке объекта типа Order. Вызов: app/Domain/Orders/Actions/Orders/ChangeOrderDeliveryAction.php. Контракт: resources/openapi/orders/paths.yaml:236."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.oms "POST orders/{id}:change-order-items-qty" {
+    description "Изменение количества OrderItem. Вызов: app/Domain/Orders/Actions/Orders/ChangeOrderItemQtyAction.php. Контракт: resources/openapi/orders/paths.yaml:454."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.oms "POST orders/{id}:change-payment-method" {
+    description "Изменить систему оплаты заказа. Вызов: app/Domain/Orders/Actions/Orders/ChangeOrderPaymentSystemAction.php. Контракт: resources/openapi/orders/paths.yaml:207."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.oms "POST orders/{id}:delete-order-items" {
+    description "Удаление OrderItems из заказа. Вызов: app/Domain/Orders/Actions/Orders/DeleteOrderItemAction.php. Контракт: resources/openapi/orders/paths.yaml:516."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.oms "POST orders:search" {
+    description "Поиск объектов типа Order. Вызов: app/Domain/Orders/ProtectedFiles/OrderFileLoader.php; app/Http/ApiV1/Modules/Orders/Queries/Orders/OrdersQuery.php. Контракт: resources/openapi/orders/paths.yaml:81."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.oms "POST orders/shipments:search" {
+    description "Поиск объектов типа Shipment. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/CargoOrders/CargoQuery.php. Контракт: resources/openapi/orders/paths.yaml:380."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.oms "POST refunds/refund-reasons" {
+    description "Создание объекта типа RefundReason. Вызов: app/Domain/Orders/Actions/Refunds/CreateRefundReasonAction.php. Контракт: resources/openapi/refunds/paths.yaml:103."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.oms "POST refunds" {
+    description "Создание объекта типа Refund. Вызов: app/Domain/Orders/Actions/Refunds/CreateRefundAction.php. Контракт: resources/openapi/refunds/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.oms "POST refunds/{id}:attach-file" {
+    description "Загрузка вложения для заявки на возврат. Вызов: app/Domain/Orders/Actions/Refunds/AttachRefundFileAction.php. Контракт: resources/openapi/refunds/paths.yaml:172."
+  }
+  backoffice.admin_gui_backend -[http]-> orders.oms "POST refunds:search" {
+    description "Поиск объектов типа Refund. Вызов: app/Domain/Orders/ProtectedFiles/RefundFileLoader.php; app/Http/ApiV1/Modules/Orders/Queries/Refunds/RefundsQuery.php. Контракт: resources/openapi/refunds/paths.yaml:29."
+  }
+  backoffice.admin_gui_backend -[http]-> reviews.reviews_svc "DELETE reviews/{id}" {
+    description "Удаление объекта типа Review. Вызов: app/Domain/Catalog/Actions/Reviews/DeleteReviewAction.php. Контракт: public/api-docs/v1/reviews/paths.yaml:77."
+  }
+  backoffice.admin_gui_backend -[http]-> reviews.reviews_svc "GET reviews/{id}" {
+    description "Запрос на получение объекта типа Review. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Reviews/ReviewsQuery.php. Контракт: public/api-docs/v1/reviews/paths.yaml:31."
+  }
+  backoffice.admin_gui_backend -[http]-> reviews.reviews_svc "PATCH reviews/{id}" {
+    description "Запрос на обновление отдельных свойств объекта типа Review. Вызов: app/Domain/Catalog/Actions/Reviews/PatchReviewAction.php. Контракт: public/api-docs/v1/reviews/paths.yaml:51."
+  }
+  backoffice.admin_gui_backend -[http]-> reviews.reviews_svc "POST reviews:mass-delete" {
+    description "Массовое удаление объектов типа Review. Вызов: app/Domain/Catalog/Actions/Reviews/DeleteManyReviewsAction.php. Контракт: public/api-docs/v1/reviews/paths.yaml:98."
+  }
+  backoffice.admin_gui_backend -[http]-> reviews.reviews_svc "POST reviews:search" {
+    description "Поиск объектов типа Review. Вызов: app/Http/ApiV1/Modules/Catalog/Queries/Reviews/ReviewsQuery.php. Контракт: public/api-docs/v1/reviews/paths.yaml:120."
+  }
+  backoffice.admin_gui_backend -[http]-> units.action_audit "POST audit/actions:search" {
+    description "Search audit actions. Вызов: app/Http/ApiV1/Modules/Audit/Queries/AuditActionsQuery.php. Контракт: public/api-docs/v1/audit/paths.yaml:32."
+  }
+  backoffice.admin_gui_backend -[http]-> units.action_audit "POST audit/entity-types:search" {
+    description "Search audit entity types. Вызов: app/Http/ApiV1/Modules/Audit/Queries/AuditEntityTypesQuery.php. Контракт: public/api-docs/v1/audit/paths.yaml:59."
+  }
+  backoffice.admin_gui_backend -[http]-> units.action_audit "POST audit/events:search" {
+    description "Search audit events. Вызов: app/Http/ApiV1/Modules/Audit/Queries/EventsQuery.php. Контракт: public/api-docs/v1/audit/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> units.action_audit "POST audit/performers:search" {
+    description "Search audit performers. Вызов: app/Http/ApiV1/Modules/Audit/Queries/AuditPerformersQuery.php. Контракт: public/api-docs/v1/audit/paths.yaml:113."
+  }
+  backoffice.admin_gui_backend -[http]-> units.action_audit "POST audit/settings:search" {
+    description "Search audit settings. Вызов: app/Http/ApiV1/Modules/Audit/Queries/SettingsQuery.php. Контракт: public/api-docs/v1/audit/paths.yaml:140."
+  }
+  backoffice.admin_gui_backend -[http]-> units.action_audit "POST audit/settings:update-many" {
+    description "Bulk update audit settings. Вызов: app/Domain/Audit/Actions/UpdateManySettingsAction.php. Контракт: public/api-docs/v1/audit/paths.yaml:167."
+  }
+  backoffice.admin_gui_backend -[http]-> units.action_audit "POST audit/systems:search" {
+    description "Search audit systems. Вызов: app/Http/ApiV1/Modules/Audit/Queries/AuditSystemsQuery.php. Контракт: public/api-docs/v1/audit/paths.yaml:86."
+  }
+  backoffice.admin_gui_backend -[http]-> units.admin_auth "DELETE oauth/tokens/{token_id}" {
+    description "Удалить токен аутентификации. Вызов: app/Domain/Auth/Actions/LogoutAction.php. Контракт: public/api-docs/v1/users/paths.yaml:46."
+  }
+  backoffice.admin_gui_backend -[http]-> units.admin_auth "DELETE roles/{id}" {
+    description "Удаление объекта типа Role. Вызов: app/Domain/Units/Actions/AdminUsers/DeleteAdminUserRoleAction.php. Контракт: public/api-docs/v1/users/paths.yaml:423."
+  }
+  backoffice.admin_gui_backend -[http]-> units.admin_auth "GET enums/rights-access" {
+    description "Получение справочника прав доступа. Вызов: app/Domain/Units/Actions/AdminUsers/GetRightsAccessAction.php. Контракт: public/api-docs/v1/users/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> units.admin_auth "GET roles/{id}" {
+    description "Получение объекта типа Role. Вызов: app/Http/ApiV1/Modules/Units/Queries/AdminUsers/AdminUserRolesQuery.php. Контракт: public/api-docs/v1/users/paths.yaml:375."
+  }
+  backoffice.admin_gui_backend -[http]-> units.admin_auth "GET users/{id}" {
+    description "Получение объекта типа User. Вызов: app/Http/ApiV1/Modules/Units/Queries/AdminUsers/AdminUsersQuery.php. Контракт: public/api-docs/v1/users/paths.yaml:90."
+  }
+  backoffice.admin_gui_backend -[http]-> units.admin_auth "PATCH roles/{id}" {
+    description "Обновления части полей объекта типа Role. Вызов: app/Domain/Units/Actions/AdminUsers/PatchAdminUserRoleAction.php. Контракт: public/api-docs/v1/users/paths.yaml:395."
+  }
+  backoffice.admin_gui_backend -[http]-> units.admin_auth "PATCH users/{id}" {
+    description "Обновления части полей объекта типа User. Вызов: app/Domain/Units/Actions/AdminUsers/PatchAdminUserAction.php; app/Domain/Units/Actions/AdminUsers/SetPasswordForAdminUserAction.php. Контракт: public/api-docs/v1/users/paths.yaml:111."
+  }
+  backoffice.admin_gui_backend -[http]-> units.admin_auth "POST oauth/token" {
+    description "Создать новый токен аутентификации. Вызов: app/Domain/Auth/Actions/LoginAction.php; app/Domain/Auth/Actions/RefreshAction.php. Контракт: public/api-docs/v1/users/paths.yaml:22."
+  }
+  backoffice.admin_gui_backend -[http]-> units.admin_auth "POST roles" {
+    description "Создание объекта типа Role. Вызов: app/Domain/Units/Actions/AdminUsers/CreateAdminUserRoleAction.php. Контракт: public/api-docs/v1/users/paths.yaml:350."
+  }
+  backoffice.admin_gui_backend -[http]-> units.admin_auth "POST roles:search" {
+    description "Поиск объектов типа Role. Вызов: app/Http/ApiV1/Modules/Units/Queries/AdminUsers/AdminUserRolesQuery.php. Контракт: public/api-docs/v1/users/paths.yaml:447."
+  }
+  backoffice.admin_gui_backend -[http]-> units.admin_auth "POST users" {
+    description "Создание объекта типа User. Вызов: app/Domain/Units/Actions/AdminUsers/CreateAdminUserAction.php. Контракт: public/api-docs/v1/users/paths.yaml:65."
+  }
+  backoffice.admin_gui_backend -[http]-> units.admin_auth "POST users/mass/change-active" {
+    description "Массовая активация/деактивация пользователей. Вызов: app/Domain/Units/Actions/AdminUsers/MassChangeActiveAction.php. Контракт: public/api-docs/v1/users/paths.yaml:322."
+  }
+  backoffice.admin_gui_backend -[http]-> units.admin_auth "POST users/{id}:add-roles" {
+    description "Добавление ролей пользователю. Вызов: app/Domain/Units/Actions/AdminUsers/AddRolesToAdminUserAction.php. Контракт: public/api-docs/v1/users/paths.yaml:235."
+  }
+  backoffice.admin_gui_backend -[http]-> units.admin_auth "POST users/{id}:delete-role" {
+    description "Удаление роли у пользователя. Вызов: app/Domain/Units/Actions/AdminUsers/DeleteRoleFromAdminUserAction.php. Контракт: public/api-docs/v1/users/paths.yaml:264."
+  }
+  backoffice.admin_gui_backend -[http]-> units.admin_auth "POST users/{id}:refresh-password-token" {
+    description "Обновление токена для установки пароля. Вызов: app/Domain/Units/Actions/AdminUsers/RefreshPasswordTokenAction.php. Контракт: public/api-docs/v1/users/paths.yaml:293."
+  }
+  backoffice.admin_gui_backend -[http]-> units.admin_auth "POST users:current" {
+    description "Получить текущего пользователя. Вызов: app/Domain/Auth/Actions/LoadUserByTokenAction.php. Контракт: public/api-docs/v1/users/paths.yaml:212."
+  }
+  backoffice.admin_gui_backend -[http]-> units.admin_auth "POST users:search" {
+    description "Поиск объектов типа User. Вызов: app/Domain/Units/Actions/AdminUsers/SetPasswordForAdminUserAction.php; app/Http/ApiV1/Modules/Orders/Queries/Orders/IncludeLoaders/OrderAdminUsersLoader.php; app/Http/ApiV1/Modules/Units/Queries/AdminUsers/AdminUsersQuery.php. Контракт: public/api-docs/v1/users/paths.yaml:164."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "DELETE b2b-clients-documents/{id}" {
+    description "Deleting an object of B2BDocument. Вызов: app/Domain/Units/Actions/B2BClients/DeleteB2BDocumentAction.php. Контракт: public/api-docs/v1/b2b/b2b-documents-paths.yaml:80."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "DELETE b2b-clients/{id}" {
+    description "Deleting an object of B2BClient. Вызов: app/Domain/Units/Actions/B2BClients/DeleteB2BClientAction.php. Контракт: public/api-docs/v1/b2b/b2b-clients-paths.yaml:80."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "DELETE b2b-clients/b2b-registration-applications/{id}" {
+    description "Deleting an objects of B2BRegistrationApplication. Вызов: app/Domain/Units/Actions/B2BClients/DeleteB2BRegistrationApplicationAction.php. Контракт: public/api-docs/v1/b2b/b2b_registration_applications_paths.yaml:105."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "DELETE stores/contacts/{id}" {
+    description "Удалить информацию о контактном лице склада. Вызов: app/Domain/Units/Actions/Stores/DeleteStoreContactAction.php. Контракт: public/api-docs/v1/stores/paths.yaml:400."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "DELETE stores/pickup-times/{id}" {
+    description "Удалить запись о времени отгрузки со склада. Вызов: app/Domain/Units/Actions/Stores/DeleteStorePickupTimeAction.php. Контракт: public/api-docs/v1/stores/paths.yaml:559."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "DELETE stores/workings/{id}" {
+    description "Удалить запись о времени работы склада. Вызов: app/Domain/Units/Actions/Stores/DeleteStoreWorkingAction.php. Контракт: public/api-docs/v1/stores/paths.yaml:241."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "GET b2b-clients-documents/{id}" {
+    description "Get the object of B2BDocument by id. Вызов: app/Http/ApiV1/Modules/Units/Queries/B2BClients/B2BDocumentsQuery.php. Контракт: public/api-docs/v1/b2b/b2b-documents-paths.yaml:31."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "GET b2b-clients/{id}" {
+    description "Get the object of B2BClient by id. Вызов: app/Http/ApiV1/Modules/Units/Queries/B2BClients/B2BClientsQuery.php. Контракт: public/api-docs/v1/b2b/b2b-clients-paths.yaml:31."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "GET b2b-clients/b2b-registration-applications/{id}" {
+    description "Get the objects of B2BRegistrationApplication by id. Вызов: app/Http/ApiV1/Modules/Units/Queries/B2BClients/B2BRegistrationApplicationQuery.php. Контракт: public/api-docs/v1/b2b/b2b_registration_applications_paths.yaml:56."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "GET sellers/{id}" {
+    description "Get the object of Seller by id. Вызов: app/Http/ApiV1/Modules/Units/Queries/Sellers/SellersQuery.php. Контракт: public/api-docs/v1/sellers/paths.yaml:31."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "GET stores/{id}" {
+    description "Получить информацию о складе. Вызов: app/Http/ApiV1/Modules/Units/Queries/Stores/StoresQuery.php. Контракт: public/api-docs/v1/stores/paths.yaml:30."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "PATCH b2b-clients-documents/{id}" {
+    description "Patching an object of B2BDocument. Вызов: app/Domain/Units/Actions/B2BClients/PatchB2BDocumentAction.php. Контракт: public/api-docs/v1/b2b/b2b-documents-paths.yaml:52."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "PATCH b2b-clients/{id}" {
+    description "Patching an object of B2BClient. Вызов: app/Domain/Units/Actions/B2BClients/PatchB2BClientAction.php. Контракт: public/api-docs/v1/b2b/b2b-clients-paths.yaml:52."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "PATCH b2b-clients/b2b-registration-applications/{id}" {
+    description "Patching an objects of B2BRegistrationApplication. Вызов: app/Domain/Units/Actions/B2BClients/PatchB2BRegistrationApplicationAction.php. Контракт: public/api-docs/v1/b2b/b2b_registration_applications_paths.yaml:77."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "PATCH sellers/{id}" {
+    description "Patching an object of Seller. Вызов: app/Domain/Units/Actions/Sellers/PatchSellerAction.php. Контракт: public/api-docs/v1/sellers/paths.yaml:52."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "PATCH stores/contacts/{id}" {
+    description "Частично обновить информацию о контактном лице  склада. Вызов: app/Domain/Units/Actions/Stores/PatchStoreContactAction.php. Контракт: public/api-docs/v1/stores/paths.yaml:372."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "PATCH stores/pickup-times/{id}" {
+    description "Частично обновить запись о времени отгрузки со склада. Вызов: app/Domain/Units/Actions/Stores/PatchStorePickupTimeAction.php. Контракт: public/api-docs/v1/stores/paths.yaml:531."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "PATCH stores/{id}" {
+    description "Частично обновить информацию о складе. Вызов: app/Domain/Units/Actions/Stores/PatchStoreAction.php. Контракт: public/api-docs/v1/stores/paths.yaml:51."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "PATCH stores/workings/{id}" {
+    description "Частично обновить запись о времени работы склада. Вызов: app/Domain/Units/Actions/Stores/PatchStoreWorkingAction.php. Контракт: public/api-docs/v1/stores/paths.yaml:213."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "POST b2b-clients" {
+    description "Creating an object of B2BClient. Вызов: app/Domain/Units/Actions/B2BClients/CreateB2BClientAction.php. Контракт: public/api-docs/v1/b2b/b2b-clients-paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "POST b2b-clients-documents" {
+    description "Creating an object of B2BDocument. Вызов: app/Domain/Units/Actions/B2BClients/CreateB2BDocumentAction.php. Контракт: public/api-docs/v1/b2b/b2b-documents-paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "POST b2b-clients-documents:preload-file" {
+    description "Preload file for B2BDocument. Вызов: app/Domain/Units/Actions/B2BClients/PreloadB2bDocumentFileAction.php. Контракт: public/api-docs/v1/b2b/b2b-documents-paths.yaml:128."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "POST b2b-clients-documents:search" {
+    description "Search for objects of B2BDocument. Вызов: app/Http/ApiV1/Modules/Units/Queries/B2BClients/B2BDocumentsQuery.php. Контракт: public/api-docs/v1/b2b/b2b-documents-paths.yaml:103."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "POST b2b-clients:mass-delete" {
+    description "Mass deleting of object B2BClient. Вызов: app/Domain/Units/Actions/B2BClients/DeleteManyB2BClientsAction.php. Контракт: public/api-docs/v1/b2b/b2b-clients-paths.yaml:103."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "POST b2b-clients:search" {
+    description "Search for objects of B2BClient. Вызов: app/Http/ApiV1/Modules/Units/Queries/B2BClients/B2BClientsQuery.php. Контракт: public/api-docs/v1/b2b/b2b-clients-paths.yaml:122."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "POST b2b-clients/b2b-registration-applications" {
+    description "Creating an objects of B2BRegistrationApplication. Вызов: app/Domain/Units/Actions/B2BClients/CreateB2BRegistrationApplicationAction.php. Контракт: public/api-docs/v1/b2b/b2b_registration_applications_paths.yaml:31."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "POST b2b-clients/b2b-registration-applications:search" {
+    description "Search for objects of B2BRegistrationApplication. Вызов: app/Http/ApiV1/Modules/Units/Queries/B2BClients/B2BRegistrationApplicationQuery.php. Контракт: public/api-docs/v1/b2b/b2b_registration_applications_paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "POST sellers" {
+    description "Creating an object of Seller. Вызов: app/Domain/Units/Actions/Sellers/CreateSellerAction.php. Контракт: public/api-docs/v1/sellers/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "POST sellers:search" {
+    description "Search for objects of Seller. Вызов: app/Http/ApiV1/Modules/Units/Queries/Sellers/SellersQuery.php. Контракт: public/api-docs/v1/sellers/paths.yaml:103."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "POST stores/contacts" {
+    description "Добавить новое контактное лицо склада. Вызов: app/Domain/Units/Actions/Stores/CreateStoreContactAction.php. Контракт: public/api-docs/v1/stores/paths.yaml:326."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "POST stores/pickup-times" {
+    description "Добавить новую запись о времени отгрузки со склада. Вызов: app/Domain/Units/Actions/Stores/CreateStorePickupTimeAction.php. Контракт: public/api-docs/v1/stores/paths.yaml:485."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "POST stores" {
+    description "Добавить новый склад. Вызов: app/Domain/Units/Actions/Stores/CreateStoreAction.php. Контракт: public/api-docs/v1/stores/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "POST stores:search" {
+    description "Получить список складов, удовлетворяющих условиям. Вызов: app/Http/ApiV1/Modules/Orders/Queries/Orders/IncludeLoaders/OrderStoresLoader.php; app/Http/ApiV1/Modules/Units/Queries/Stores/StoresQuery.php. Контракт: public/api-docs/v1/stores/paths.yaml:111."
+  }
+  backoffice.admin_gui_backend -[http]-> units.bu "POST stores/workings" {
+    description "Добавить новую запись о времени работы склада. Вызов: app/Domain/Units/Actions/Stores/CreateStoreWorkingAction.php. Контракт: public/api-docs/v1/stores/paths.yaml:167."
+  }
+  backoffice.admin_gui_backend -[http]-> units.seller_auth "GET roles/{id}" {
+    description "Получение объекта типа Role. Вызов: app/Http/ApiV1/Modules/Units/Queries/SellerUsers/SellerUserRolesQuery.php. Контракт: public/api-docs/v1/users/paths.yaml:266."
+  }
+  backoffice.admin_gui_backend -[http]-> units.seller_auth "GET users/{id}" {
+    description "Получение объекта типа User. Вызов: app/Http/ApiV1/Modules/Units/Queries/SellerUsers/SellerUsersQuery.php. Контракт: public/api-docs/v1/users/paths.yaml:30."
+  }
+  backoffice.admin_gui_backend -[http]-> units.seller_auth "PATCH users/{id}" {
+    description "Обновления части полей объекта типа User. Вызов: app/Domain/Units/Actions/SellerUsers/PatchSellerUserAction.php. Контракт: public/api-docs/v1/users/paths.yaml:51."
+  }
+  backoffice.admin_gui_backend -[http]-> units.seller_auth "POST roles:search" {
+    description "Поиск объектов типа Role. Вызов: app/Http/ApiV1/Modules/Units/Queries/SellerUsers/SellerUserRolesQuery.php. Контракт: public/api-docs/v1/users/paths.yaml:287."
+  }
+  backoffice.admin_gui_backend -[http]-> units.seller_auth "POST users" {
+    description "Создание объекта типа User. Вызов: app/Domain/Units/Actions/SellerUsers/CreateSellerUserAction.php. Контракт: public/api-docs/v1/users/paths.yaml:5."
+  }
+  backoffice.admin_gui_backend -[http]-> units.seller_auth "POST users/{id}:add-roles" {
+    description "Добавление ролей пользователю. Вызов: app/Domain/Units/Actions/SellerUsers/AddRolesToSellerUserAction.php. Контракт: public/api-docs/v1/users/paths.yaml:208."
+  }
+  backoffice.admin_gui_backend -[http]-> units.seller_auth "POST users/{id}:delete-role" {
+    description "Удаление роли у пользователя. Вызов: app/Domain/Units/Actions/SellerUsers/DeleteRoleFromSellerUserAction.php. Контракт: public/api-docs/v1/users/paths.yaml:237."
+  }
+  backoffice.admin_gui_backend -[http]-> units.seller_auth "POST users:search" {
+    description "Поиск объектов типа User. Вызов: app/Http/ApiV1/Modules/Units/Queries/SellerUsers/SellerUsersQuery.php. Контракт: public/api-docs/v1/users/paths.yaml:139."
+  }
+  backoffice.seller_gui_backend -[http]-> logistic.logistic_svc "GET delivery-services/{id}" {
+    description "Получение объекта типа DeliveryService. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/DeliveryServices/DeliveryServicesQuery.php. Контракт: public/api-docs/v1/delivery-services/paths.yaml:5."
+  }
+  backoffice.seller_gui_backend -[http]-> logistic.logistic_svc "POST delivery-services:search" {
+    description "Поиск объектов типа DeliveryService. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/DeliveryServices/DeliveryServicesQuery.php. Контракт: public/api-docs/v1/delivery-services/paths.yaml:56."
+  }
+  backoffice.seller_gui_backend -[http]-> logistic.logistic_svc "POST delivery-services:search-one" {
+    description "Поиск объекта типа DeliveryService. Вызов: app/Http/ApiV1/Modules/Logistic/Queries/DeliveryServices/DeliveryServicesQuery.php. Контракт: public/api-docs/v1/delivery-services/paths.yaml:81."
+  }
+  backoffice.seller_gui_backend -[http]-> units.bu "DELETE stores/contacts/{id}" {
+    description "Удалить информацию о контактном лице склада. Вызов: app/Domain/Units/Actions/Stores/StoreContacts/DeleteStoreContactAction.php. Контракт: public/api-docs/v1/stores/paths.yaml:400."
+  }
+  backoffice.seller_gui_backend -[http]-> units.bu "DELETE stores/pickup-times/{id}" {
+    description "Удалить запись о времени отгрузки со склада. Вызов: app/Domain/Units/Actions/Stores/StorePickupTimes/DeleteStorePickupTimeAction.php. Контракт: public/api-docs/v1/stores/paths.yaml:559."
+  }
+  backoffice.seller_gui_backend -[http]-> units.bu "DELETE stores/workings/{id}" {
+    description "Удалить запись о времени работы склада. Вызов: app/Domain/Units/Actions/Stores/StoreWorkings/DeleteStoreWorkingAction.php. Контракт: public/api-docs/v1/stores/paths.yaml:241."
+  }
+  backoffice.seller_gui_backend -[http]-> units.bu "GET sellers/{id}" {
+    description "Get the object of Seller by id. Вызов: app/Domain/Units/Actions/Sellers/GetSellerAction.php. Контракт: public/api-docs/v1/sellers/paths.yaml:31."
+  }
+  backoffice.seller_gui_backend -[http]-> units.bu "PATCH sellers/{id}" {
+    description "Patching an object of Seller. Вызов: app/Domain/Units/Actions/Sellers/PatchSellerAction.php. Контракт: public/api-docs/v1/sellers/paths.yaml:52."
+  }
+  backoffice.seller_gui_backend -[http]-> units.bu "PATCH stores/contacts/{id}:extended" {
+    description "Частично обновить информацию о контактном лице  склада с дополнительной фильтрацией. Вызов: app/Domain/Units/Actions/Stores/StoreContacts/PatchStoreContactAction.php. Контракт: public/api-docs/v1/stores/paths.yaml:428."
+  }
+  backoffice.seller_gui_backend -[http]-> units.bu "PATCH stores/pickup-times/{id}:extended" {
+    description "Частично обновить запись о времени отгрузки со склада с дополнительной фильтрацией. Вызов: app/Domain/Units/Actions/Stores/StorePickupTimes/PatchStorePickupTimeAction.php. Контракт: public/api-docs/v1/stores/paths.yaml:587."
+  }
+  backoffice.seller_gui_backend -[http]-> units.bu "PATCH stores/{id}:extended" {
+    description "Частично обновить информацию о складе с дополнительной фильтрацией. Вызов: app/Domain/Units/Actions/Stores/Stores/PatchStoreAction.php. Контракт: public/api-docs/v1/stores/paths.yaml:81."
+  }
+  backoffice.seller_gui_backend -[http]-> units.bu "PATCH stores/workings/{id}:extended" {
+    description "Частично обновить запись о времени работы склада с дополнительной фильтрацией. Вызов: app/Domain/Units/Actions/Stores/StoreWorkings/PatchStoreWorkingAction.php. Контракт: public/api-docs/v1/stores/paths.yaml:269."
+  }
+  backoffice.seller_gui_backend -[http]-> units.bu "POST stores/contacts" {
+    description "Добавить новое контактное лицо склада. Вызов: app/Domain/Units/Actions/Stores/StoreContacts/CreateStoreContactAction.php. Контракт: public/api-docs/v1/stores/paths.yaml:326."
+  }
+  backoffice.seller_gui_backend -[http]-> units.bu "POST stores/pickup-times" {
+    description "Добавить новую запись о времени отгрузки со склада. Вызов: app/Domain/Units/Actions/Stores/StorePickupTimes/CreateStorePickupTimeAction.php. Контракт: public/api-docs/v1/stores/paths.yaml:485."
+  }
+  backoffice.seller_gui_backend -[http]-> units.bu "POST stores" {
+    description "Добавить новый склад. Вызов: app/Domain/Units/Actions/Stores/Stores/CreateStoreAction.php. Контракт: public/api-docs/v1/stores/paths.yaml:5."
+  }
+  backoffice.seller_gui_backend -[http]-> units.bu "POST stores:search" {
+    description "Получить список складов, удовлетворяющих условиям. Вызов: app/Domain/Units/Actions/Stores/Stores/SearchStoresAction.php. Контракт: public/api-docs/v1/stores/paths.yaml:111."
+  }
+  backoffice.seller_gui_backend -[http]-> units.bu "POST stores:search-one" {
+    description "Поиск склада, удовлетворяющего условиям. Вызов: app/Domain/Units/Actions/Stores/Stores/GetStoreAction.php. Контракт: public/api-docs/v1/stores/paths.yaml:138."
+  }
+  backoffice.seller_gui_backend -[http]-> units.bu "POST stores/workings" {
+    description "Добавить новую запись о времени работы склада. Вызов: app/Domain/Units/Actions/Stores/StoreWorkings/CreateStoreWorkingAction.php. Контракт: public/api-docs/v1/stores/paths.yaml:167."
+  }
+  backoffice.seller_gui_backend -[http]-> units.seller_auth "DELETE oauth/tokens/{token_id}" {
+    description "Удалить токен аутентификации. Вызов: app/Domain/Auth/Actions/LogoutAction.php. Контракт: public/api-docs/v1/oauth/paths.yaml:29."
+  }
+  backoffice.seller_gui_backend -[http]-> units.seller_auth "PATCH users/{id}:extended" {
+    description "Обновления части полей объекта типа User с дополнительной фильтрацией. Вызов: app/Domain/Units/Actions/SellerUsers/PatchSellerUserAction.php. Контракт: public/api-docs/v1/users/paths.yaml:109."
+  }
+  backoffice.seller_gui_backend -[http]-> units.seller_auth "POST oauth/token" {
+    description "Создать новый токен аутентификации. Вызов: app/Domain/Auth/Actions/LoginAction.php; app/Domain/Auth/Actions/RefreshAction.php. Контракт: public/api-docs/v1/oauth/paths.yaml:5."
+  }
+  backoffice.seller_gui_backend -[http]-> units.seller_auth "POST users" {
+    description "Создание объекта типа User. Вызов: app/Domain/Units/Actions/SellerUsers/CreateSellerUserAction.php. Контракт: public/api-docs/v1/users/paths.yaml:5."
+  }
+  backoffice.seller_gui_backend -[http]-> units.seller_auth "POST users:current" {
+    description "Получить текущего пользователя. Вызов: app/Domain/Auth/Actions/LoadUserByTokenAction.php. Контракт: public/api-docs/v1/users/paths.yaml:187."
+  }
+  backoffice.seller_gui_backend -[http]-> units.seller_auth "POST users:search" {
+    description "Поиск объектов типа User. Вызов: app/Domain/Units/Actions/SellerUsers/SearchSellerUsersAction.php. Контракт: public/api-docs/v1/users/paths.yaml:139."
+  }
+  backoffice.seller_gui_backend -[http]-> units.seller_auth "POST users:search-one" {
+    description "Поиск объекта типа User. Вызов: app/Domain/Units/Actions/SellerUsers/GetSellerUserAction.php. Контракт: public/api-docs/v1/users/paths.yaml:163."
+  }
+  catalog.catalog_cache -[http]-> catalog.offers "POST offers:search" {
+    description "Поиск офферов, удовлетворяющих фильтру. Вызов: app/modules/common/actions/migrate/entities_from_offers.go. Контракт: public/api-docs/v1/offers/paths.yaml:47."
+  }
+  catalog.catalog_cache -[http]-> catalog.pim "POST categories:search" {
+    description "Поиск категорий, удовлетворяющих фильтру. Вызов: app/modules/common/actions/migrate/entities_from_pim.go. Контракт: resources/openapi/categories/paths.yaml:182."
+  }
+  catalog.catalog_cache -[http]-> catalog.pim "POST categories/properties/directory:search" {
+    description "Поиск значений справочников, удовлетворяющих фильтру. Вызов: app/modules/common/actions/migrate/entities_from_pim.go. Контракт: resources/openapi/categories/paths.yaml:623."
+  }
+  catalog.catalog_cache -[http]-> catalog.pim "POST categories/properties:search" {
+    description "Поиск свойств, удовлетворяющих фильтру. Вызов: app/modules/common/actions/migrate/entities_from_pim.go. Контракт: resources/openapi/categories/paths.yaml:387."
+  }
+  catalog.catalog_cache -[http]-> catalog.pim "POST classifiers/brands:search" {
+    description "Поиск брендов, удовлетворяющих фильтру. Вызов: app/modules/common/actions/migrate/entities_from_pim.go. Контракт: resources/openapi/classifiers/paths.yaml:465."
+  }
+  catalog.catalog_cache -[http]-> catalog.pim "POST products/product-groups:search" {
+    description "Search for objects of ProductGroup. Вызов: app/modules/common/actions/migrate/entities_from_pim.go. Контракт: resources/openapi/products/paths.yaml:648."
+  }
+  catalog.catalog_cache -[http]-> catalog.pim "POST products/published:search" {
+    description "Search for objects of Product. Вызов: app/modules/common/actions/migrate/entities_from_pim.go. Контракт: resources/openapi/products/paths.yaml:421."
+  }
+  catalog.catalog_cache -[http]-> cms.cms_svc "POST nameplates:search" {
+    description "Search for objects of Nameplate. Вызов: app/modules/common/actions/migrate/entities_from_cms.go. Контракт: resources/openapi/nameplates/nameplates-paths.yaml:102."
+  }
+  catalog.catalog_cache -[http]-> marketing.marketing_svc "POST calculators/catalog" {
+    description "Рассчитать скидки для каталога. Вызов: app/modules/discounts/actions/calculate_discounts.go. Контракт: public/api-docs/v1/calculators/paths.yaml:5."
+  }
+  catalog.feed -[http]-> catalog.offers "POST offers:search" {
+    description "Поиск офферов, удовлетворяющих фильтру. Вызов: app/Domain/Offers/Actions/MigrateEntitiesFromCatalogAction.php. Контракт: public/api-docs/v1/offers/paths.yaml:47."
+  }
+  catalog.feed -[http]-> catalog.offers "POST stocks:search" {
+    description "Поиск остатков, удовлетворяющих фильтру. Вызов: app/Domain/Offers/Actions/MigrateEntitiesFromCatalogAction.php. Контракт: public/api-docs/v1/stocks/paths.yaml:72."
+  }
+  catalog.feed -[http]-> catalog.pim "POST categories/actual-category-properties:search" {
+    description "Search for objects of ActualCategoryProperty. Вызов: app/Domain/Offers/Actions/MigrateEntitiesFromCatalogAction.php. Контракт: resources/openapi/categories/paths.yaml:650."
+  }
+  catalog.feed -[http]-> catalog.pim "POST categories:search" {
+    description "Поиск категорий, удовлетворяющих фильтру. Вызов: app/Domain/Offers/Actions/MigrateEntitiesFromCatalogAction.php. Контракт: resources/openapi/categories/paths.yaml:182."
+  }
+  catalog.feed -[http]-> catalog.pim "POST categories/properties/directory:search" {
+    description "Поиск значений справочников, удовлетворяющих фильтру. Вызов: app/Domain/Offers/Actions/MigrateEntitiesFromCatalogAction.php. Контракт: resources/openapi/categories/paths.yaml:623."
+  }
+  catalog.feed -[http]-> catalog.pim "POST categories/properties:search" {
+    description "Поиск свойств, удовлетворяющих фильтру. Вызов: app/Domain/Offers/Actions/MigrateEntitiesFromCatalogAction.php. Контракт: resources/openapi/categories/paths.yaml:387."
+  }
+  catalog.feed -[http]-> catalog.pim "POST classifiers/brands:search" {
+    description "Поиск брендов, удовлетворяющих фильтру. Вызов: app/Domain/Offers/Actions/MigrateEntitiesFromCatalogAction.php. Контракт: resources/openapi/classifiers/paths.yaml:465."
+  }
+  catalog.feed -[http]-> catalog.pim "POST products/product-groups:search" {
+    description "Search for objects of ProductGroup. Вызов: app/Domain/Offers/Actions/MigrateEntitiesFromCatalogAction.php. Контракт: resources/openapi/products/paths.yaml:648."
+  }
+  catalog.feed -[http]-> catalog.pim "POST products/published:search" {
+    description "Search for objects of Product. Вызов: app/Domain/Offers/Actions/MigrateEntitiesFromCatalogAction.php. Контракт: resources/openapi/products/paths.yaml:421."
+  }
+  catalog.feed -[http]-> marketing.marketing_svc "POST calculators/catalog" {
+    description "Рассчитать скидки для каталога. Вызов: app/Domain/Discounts/Actions/CalculateDiscountsAction.php. Контракт: public/api-docs/v1/calculators/paths.yaml:5."
+  }
+  catalog.offers -[http]-> catalog.pim "POST products/published:search" {
+    description "Search for objects of Product. Вызов: app/Domain/Offers/Actions/Offers/MigrateEntitiesFromCatalogAction.php; app/Domain/Offers/Actions/Offers/RefreshOffersDataAction.php. Контракт: resources/openapi/products/paths.yaml:421."
+  }
+  catalog.offers -[http]-> units.bu "POST stores:search" {
+    description "Получить список складов, удовлетворяющих условиям. Вызов: app/Domain/Offers/Actions/Offers/MigrateEntitiesFromCatalogAction.php; app/Domain/Stocks/Actions/Stocks/AutoCreateBaseStocksByOfferAction.php; app/Domain/Stocks/Actions/Stocks/RefreshStocksDataAction.php. Контракт: public/api-docs/v1/stores/paths.yaml:111."
+  }
+  cms.cms_svc -[http]-> catalog.catalog_cache "POST elastic-offers/offers:search-one" {
+    description "Search for object of Offers. Вызов: app/modules/seo/actions/fill_template.go. Контракт: resources/openapi/elastic_offers/paths.yaml:33."
+  }
+  cms.cms_svc -[http]-> catalog.pim "GET products/published/{id}" {
+    description "Get the object of Product by ID. Вызов: app/modules/common/actions/validate_products.go. Контракт: resources/openapi/products/paths.yaml:448."
+  }
+  cms.cms_svc -[http]-> catalog.pim "POST products/published:search" {
+    description "Search for objects of Product. Вызов: app/modules/common/actions/validate_products.go. Контракт: resources/openapi/products/paths.yaml:421."
+  }
+  communication.communication_svc -[http]-> catalog.offers "POST offers:search" {
+    description "Поиск офферов, удовлетворяющих фильтру. Вызов: app/Domain/Events/Actions/Orders/AdminOrderMailNotify.php; app/Domain/Templates/Loaders/OfferProductLoader.php. Контракт: public/api-docs/v1/offers/paths.yaml:47."
+  }
+  communication.communication_svc -[http]-> catalog.pim "POST products/published:search" {
+    description "Search for objects of Product. Вызов: app/Domain/Events/Actions/Orders/AdminOrderMailNotify.php; app/Domain/Templates/Loaders/OfferProductLoader.php. Контракт: resources/openapi/products/paths.yaml:421."
+  }
+  communication.communication_svc -[http]-> customers.customer_auth "GET users/{id}" {
+    description "Getting an object of type User. Вызов: app/Domain/Events/Actions/Customers/CustomerAuth/SendMail/UserUpdatedAction.php. Контракт: public/api-docs/v1/users/paths.yaml:31."
+  }
+  communication.communication_svc -[http]-> customers.customer_auth "POST users:search" {
+    description "Search for objects of type User. Вызов: app/Domain/Templates/Loaders/B2BUserLoader.php. Контракт: public/api-docs/v1/users/paths.yaml:103."
+  }
+  communication.communication_svc -[http]-> customers.customers_svc "GET customers/{id}" {
+    description "Retrieving an object of type Customer. Вызов: app/Domain/Events/Actions/Customers/Customers/SendMail/CustomerUpdatedAction.php. Контракт: public/api-docs/v1/customers/customers_paths.yaml:87."
+  }
+  communication.communication_svc -[http]-> customers.customers_svc "POST customers:search" {
+    description "Search for Customer type objects. Вызов: app/Domain/Events/Actions/Customers/CustomerAuth/CustomerAuthGeneratePasswordTokenAction.php; app/Domain/Events/Actions/Customers/Customers/ChangeEmailAction.php; app/Domain/Templates/Loaders/CustomerLoader.php. Контракт: public/api-docs/v1/customers/customers_paths.yaml:5."
+  }
+  communication.communication_svc -[http]-> customers.customers_svc "POST customers:search-one" {
+    description "Search for Customer type object. Вызов: app/Domain/Events/Actions/Customers/CustomerAuth/SendMail/UserUpdatedAction.php. Контракт: public/api-docs/v1/customers/customers_paths.yaml:32."
+  }
+  communication.communication_svc -[http]-> logistic.logistic_svc "POST geos/points:search" {
+    description "Поиск пунктов приема/выдачи товара. Вызов: app/Domain/Templates/Loaders/PointLoader.php. Контракт: public/api-docs/v1/geos/paths.yaml:56."
+  }
+  communication.communication_svc -[http]-> orders.oms "GET orders/{id}" {
+    description "Получение объекта типа Order. Вызов: app/Domain/Events/Actions/Orders/AdminOrderMailNotify.php. Контракт: resources/openapi/orders/paths.yaml:107."
+  }
+  communication.communication_svc -[http]-> orders.oms "POST orders/deliveries:search" {
+    description "Поиск объектов типа Delivery. Вызов: app/Domain/Templates/Loaders/DeliveryLoader.php. Контракт: resources/openapi/orders/paths.yaml:5."
+  }
+  communication.communication_svc -[http]-> orders.oms "POST orders:search" {
+    description "Поиск объектов типа Order. Вызов: app/Domain/Templates/Loaders/OrderLoader.php. Контракт: resources/openapi/orders/paths.yaml:81."
+  }
+  communication.communication_svc -[http]-> units.admin_auth "GET users/{id}" {
+    description "Получение объекта типа User. Вызов: app/Domain/Events/Actions/Units/AdminAuth/SendEmail/DeactivatedAction.php; app/Domain/Events/Actions/Units/AdminAuth/SendEmail/SettingPasswordAction.php. Контракт: public/api-docs/v1/users/paths.yaml:90."
+  }
+  communication.communication_svc -[http]-> units.admin_auth "POST users:search" {
+    description "Поиск объектов типа User. Вызов: app/Domain/Events/Actions/Orders/AdminOrderMailNotify.php. Контракт: public/api-docs/v1/users/paths.yaml:164."
+  }
+  communication.communication_svc -[http]-> units.bu "POST b2b-clients/b2b-registration-applications:search" {
+    description "Search for objects of B2BRegistrationApplication. Вызов: app/Domain/Templates/Loaders/B2BRegistrationApplicationLoader.php. Контракт: public/api-docs/v1/b2b/b2b_registration_applications_paths.yaml:5."
+  }
+  communication.communication_svc -[http]-> units.bu "POST seller-users/operators:search" {
+    description "Получить список операторов, удовлетворяющих условиям. Вызов: app/Domain/Events/Actions/Orders/AdminOrderMailNotify.php. Контракт: public/api-docs/v1/seller-users/paths.yaml:103."
+  }
+  customers.crm -[http]-> catalog.pim "POST products/published:search" {
+    description "Search for objects of Product. Вызов: app/Domain/Customers/Actions/SyncPreferenceAction.php; app/Domain/Kafka/Actions/Listen/ListenOrderAction.php. Контракт: resources/openapi/products/paths.yaml:421."
+  }
+  customers.crm -[http]-> customers.customers_svc "POST customers:search" {
+    description "Search for Customer type objects. Вызов: app/Domain/Customers/Actions/SyncPreferenceAction.php. Контракт: public/api-docs/v1/customers/customers_paths.yaml:5."
+  }
+  customers.crm -[http]-> orders.oms "GET orders/{id}" {
+    description "Получение объекта типа Order. Вызов: app/Domain/Kafka/Actions/Listen/ListenOrderAction.php. Контракт: resources/openapi/orders/paths.yaml:107."
+  }
+  customers.crm -[http]-> orders.oms "POST orders:search" {
+    description "Поиск объектов типа Order. Вызов: app/Domain/Customers/Actions/SyncPreferenceAction.php. Контракт: resources/openapi/orders/paths.yaml:81."
+  }
+  customers.customer_auth -[http]-> customers.customers_svc "POST customers" {
+    description "Creating an object of Customer type. Вызов: app/Domain/Customers/Actions/CreateCustomerAction.php. Контракт: public/api-docs/v1/customers/customers_paths.yaml:61."
+  }
+  customers.customer_auth -[http]-> customers.customers_svc "POST customers:search" {
+    description "Search for Customer type objects. Вызов: app/Domain/Users/Actions/Users/RegisterUserAction.php. Контракт: public/api-docs/v1/customers/customers_paths.yaml:5."
+  }
+  customers.customer_auth -[http]-> customers.customers_svc "POST customers:search-one" {
+    description "Search for Customer type object. Вызов: app/Domain/Users/Actions/Users/PasswordResetFirstStepUserAction.php; app/Domain/Users/Actions/Users/PasswordResetSecondStepUserAction.php; app/Domain/Users/Holders/CustomersHolder.php. Контракт: public/api-docs/v1/customers/customers_paths.yaml:32."
+  }
+  customers.customer_auth -[http]-> units.bu "POST b2b-clients:search" {
+    description "Search for objects of B2BClient. Вызов: app/Domain/Users/Actions/Users/VerifyB2BIsRegisteredAction.php. Контракт: public/api-docs/v1/b2b/b2b-clients-paths.yaml:122."
+  }
+  customers.customers_svc -[http]-> customers.customer_auth "POST common/customer-personal-data:delete" {
+    description "Deleting customer personal data in OMS. Вызов: app/Domain/Customers/Actions/Customers/DeletePersonalDataAction.php. Контракт: public/api-docs/v1/common/paths.yaml:5."
+  }
+  customers.customers_svc -[http]-> logistic.logistic_svc "POST common/customer-personal-data:delete" {
+    description "Deleting customer's personal data in Logistic. Вызов: app/Domain/Customers/Actions/Customers/DeletePersonalDataAction.php. Контракт: public/api-docs/v1/common/paths.yaml:31."
+  }
+  customers.customers_svc -[http]-> orders.oms "POST common/customer-personal-data:delete" {
+    description "Удаление персональных данных покупателя в OMS. Вызов: app/Domain/Customers/Actions/Customers/DeletePersonalDataAction.php. Контракт: resources/openapi/common/paths.yaml:77."
+  }
+  logistic.logistic_svc -[http]-> orders.oms "GET orders/{id}" {
+    description "Получение объекта типа Order. Вызов: app/Domain/Kafka/Messages/Listen/Dtos/DeliveryDto.php. Контракт: resources/openapi/orders/paths.yaml:107."
+  }
+  logistic.logistic_svc -[http]-> orders.oms "POST orders:search" {
+    description "Поиск объектов типа Order. Вызов: app/Domain/DeliveryOrders/Actions/DeliveryOrder/MigrateCustomerIdToDeliveryOrderAction.php. Контракт: resources/openapi/orders/paths.yaml:81."
+  }
+  logistic.logistic_svc -[http]-> units.bu "GET sellers/{id}" {
+    description "Get the object of Seller by id. Вызов: app/Domain/Kafka/Messages/Listen/Dtos/DeliveryDto.php. Контракт: public/api-docs/v1/sellers/paths.yaml:31."
+  }
+  logistic.logistic_svc -[http]-> units.bu "GET stores/{id}" {
+    description "Получить информацию о складе. Вызов: app/Domain/Kafka/Messages/Listen/Dtos/DeliveryDto.php. Контракт: public/api-docs/v1/stores/paths.yaml:30."
+  }
+  orders.baskets -[http]-> catalog.catalog_cache "POST elastic-offers/offers:search" {
+    description "Search for objects of Offers. Вызов: app/Domain/Baskets/Actions/Calculators/Stages/LoadProductInfoAction.php. Контракт: resources/openapi/elastic_offers/paths.yaml:5."
+  }
+  orders.baskets -[http]-> catalog.offers "POST offers:search" {
+    description "Поиск офферов, удовлетворяющих фильтру. Вызов: app/Domain/Baskets/Actions/Calculators/Stages/LoadProductInfoAction.php; app/Domain/Baskets/Actions/SetItems/Stages/LoadProductInfoAction.php. Контракт: public/api-docs/v1/offers/paths.yaml:47."
+  }
+  orders.baskets -[http]-> catalog.pim "POST products/published:search" {
+    description "Search for objects of Product. Вызов: app/Domain/Baskets/Actions/SetItems/Stages/LoadProductInfoAction.php. Контракт: resources/openapi/products/paths.yaml:421."
+  }
+  orders.baskets -[http]-> marketing.marketing_svc "POST calculators/checkout" {
+    description "Рассчитать скидки для чекаута. Вызов: app/Domain/Baskets/Actions/Calculators/Stages/LoadProductInfoAction.php. Контракт: public/api-docs/v1/calculators/paths.yaml:31."
+  }
+  orders.baskets -[http]-> marketing.marketing_svc "POST promo-codes:check" {
+    description "Проверка активности промокода. Вызов: app/Domain/Baskets/Actions/Basket/SetBasketPromoCodeAction.php. Контракт: public/api-docs/v1/promo_codes/paths.yaml:125."
+  }
+  orders.baskets -[http]-> orders.oms "GET orders/{id}" {
+    description "Получение объекта типа Order. Вызов: app/Domain/Kafka/Actions/Listen/ListenOrderAction.php. Контракт: resources/openapi/orders/paths.yaml:107."
+  }
+  orders.oms -[http]-> catalog.offers "POST offers:search" {
+    description "Поиск офферов, удовлетворяющих фильтру. Вызов: app/modules/orders/actions/load_order_catalog.go. Контракт: public/api-docs/v1/offers/paths.yaml:47."
+  }
+  orders.oms -[http]-> catalog.offers "POST stocks:reserve" {
+    description "Резервирование стоков. Вызов: app/modules/orders/actions/commit_order_steps.go. Контракт: public/api-docs/v1/stocks/paths.yaml:47."
+  }
+  orders.oms -[http]-> catalog.pim "POST products/published:search" {
+    description "Search for objects of Product. Вызов: app/modules/orders/actions/load_order_catalog.go. Контракт: resources/openapi/products/paths.yaml:421."
+  }
+  reviews.reviews_svc -[http]-> catalog.pim "GET products/published/{id}" {
+    description "Get the object of Product by ID. Вызов: app/Domain/Reviews/Actions/CreateReviewAction.php. Контракт: resources/openapi/products/paths.yaml:448."
+  }
+  reviews.reviews_svc -[http]-> customers.customers_svc "GET customers/{id}" {
+    description "Retrieving an object of type Customer. Вызов: app/Domain/Reviews/Actions/CreateReviewAction.php. Контракт: public/api-docs/v1/customers/customers_paths.yaml:87."
+  }
+  sales_channels.customer_api_gateway -[http]-> catalog.catalog_cache "POST elastic-offers/offers:search" {
+    description "Search for objects of Offers. Вызов: app/modules/catalog/actions/search_offers.go; app/modules/crm/actions/search_favorites.go; app/modules/orders/actions/get_customer_order.go. Контракт: resources/openapi/elastic_offers/paths.yaml:5."
+  }
+  sales_channels.customer_api_gateway -[http]-> catalog.catalog_cache "POST elastic-offers/offers:search-one" {
+    description "Search for object of Offers. Вызов: app/modules/catalog/actions/get_offer.go. Контракт: resources/openapi/elastic_offers/paths.yaml:33."
+  }
+  sales_channels.customer_api_gateway -[http]-> catalog.offers "POST offers:search" {
+    description "Поиск офферов, удовлетворяющих фильтру. Вызов: app/modules/crm/actions/add_favorites.go; app/modules/crm/actions/delete_favorites.go. Контракт: public/api-docs/v1/offers/paths.yaml:47."
+  }
+  sales_channels.customer_api_gateway -[http]-> catalog.pim "POST categories:tree" {
+    description "Формирование дерева категорий. Вызов: app/modules/catalog/actions/get_categories_tree.go. Контракт: resources/openapi/categories/paths.yaml:209."
+  }
+  sales_channels.customer_api_gateway -[http]-> catalog.pim "POST classifiers/brands:search" {
+    description "Поиск брендов, удовлетворяющих фильтру. Вызов: app/modules/catalog/actions/search_brands.go. Контракт: resources/openapi/classifiers/paths.yaml:465."
+  }
+  sales_channels.customer_api_gateway -[http]-> catalog.pim "POST classifiers/brands:search-one" {
+    description "Search for an object of Brand. Вызов: app/modules/catalog/actions/get_brand.go. Контракт: resources/openapi/classifiers/paths.yaml:492."
+  }
+  sales_channels.customer_api_gateway -[http]-> cms.cms_svc "POST contents/banners:search" {
+    description "Search for objects of type Banner. Вызов: app/modules/cms/actions/search_banners.go. Контракт: resources/openapi/contents/banners-paths.yaml:5."
+  }
+  sales_channels.customer_api_gateway -[http]-> cms.cms_svc "POST contents/pages:search" {
+    description "Search for objects of type Page. Вызов: app/modules/cms/actions/search_pages.go. Контракт: resources/openapi/contents/pages-paths.yaml:5."
+  }
+  sales_channels.customer_api_gateway -[http]-> cms.cms_svc "POST seo/templates:search-one" {
+    description "Search for an object of SeoTemplate. Вызов: app/modules/cms/actions/get_product_section.go. Контракт: resources/openapi/seo/seo-templates-paths.yaml:100."
+  }
+  sales_channels.customer_api_gateway -[http]-> communication.communication_svc "POST notifications:mass-patch" {
+    description "Mass patching an object of Notification. Вызов: app/modules/communication/actions/mass_set_notification_viewed.go. Контракт: public/api-docs/v1/notifications/paths.yaml:170."
+  }
+  sales_channels.customer_api_gateway -[http]-> communication.communication_svc "POST notifications:search" {
+    description "Search for objects of Notification. Вызов: app/modules/communication/actions/search_notifications.go. Контракт: public/api-docs/v1/notifications/paths.yaml:143."
+  }
+  sales_channels.customer_api_gateway -[http]-> customers.crm "POST customers/favorites:add-products" {
+    description "Массовое создание объектов типа CustomerFavorite. Вызов: app/modules/crm/actions/add_favorites.go. Контракт: public/api-docs/v1/customers/paths.yaml:183."
+  }
+  sales_channels.customer_api_gateway -[http]-> customers.crm "POST customers/favorites:delete-products" {
+    description "Массовое удаление объектов типа CustomerFavorite. Вызов: app/modules/crm/actions/delete_favorites.go. Контракт: public/api-docs/v1/customers/paths.yaml:209."
+  }
+  sales_channels.customer_api_gateway -[http]-> customers.crm "POST customers/favorites:search" {
+    description "Поиск объектов типа CustomerFavorite. Вызов: app/modules/baskets/actions/get_current_basket.go; app/modules/crm/actions/search_favorites.go; app/modules/orders/actions/get_customer_order.go. Контракт: public/api-docs/v1/customers/paths.yaml:132."
+  }
+  sales_channels.customer_api_gateway -[http]-> customers.customer_auth "DELETE oauth/tokens/{id}" {
+    description "Delete authentication token. Вызов: app/modules/auth/actions/logout.go. Контракт: public/api-docs/v1/oauth/paths.yaml:31."
+  }
+  sales_channels.customer_api_gateway -[http]-> customers.customer_auth "POST oauth/token" {
+    description "Create a new authentication token. Вызов: app/modules/auth/actions/login_by_code.go; app/modules/auth/actions/login_by_password.go; app/modules/auth/actions/refresh.go. Контракт: public/api-docs/v1/oauth/paths.yaml:5."
+  }
+  sales_channels.customer_api_gateway -[http]-> customers.customer_auth "POST users/confirmation-code-by-phone" {
+    description "Receiving a code for registration or authorisation. Вызов: app/modules/auth/actions/send_confirmation_code.go. Контракт: public/api-docs/v1/users/paths.yaml:286."
+  }
+  sales_channels.customer_api_gateway -[http]-> customers.customer_auth "POST users:current" {
+    description "Get the current user. Вызов: app/common/auth/load_user_by_token.go. Контракт: public/api-docs/v1/users/paths.yaml:179."
+  }
+  sales_channels.customer_api_gateway -[http]-> customers.customer_auth "POST users:register" {
+    description "Register a new user. Вызов: app/modules/auth/actions/register.go; app/modules/units/actions/create_b2b_client.go. Контракт: public/api-docs/v1/users/paths.yaml:153."
+  }
+  sales_channels.customer_api_gateway -[http]-> customers.customers_svc "POST customers:search" {
+    description "Search for Customer type objects. Вызов: app/modules/catalog/actions/search_reviews.go. Контракт: public/api-docs/v1/customers/customers_paths.yaml:5."
+  }
+  sales_channels.customer_api_gateway -[http]-> customers.customers_svc "POST customers:search-one" {
+    description "Search for Customer type object. Вызов: app/common/auth/load_customer_by_user_id.go. Контракт: public/api-docs/v1/customers/customers_paths.yaml:32."
+  }
+  sales_channels.customer_api_gateway -[http]-> logistic.logistic_svc "POST delivery-prices:checkout" {
+    description "Поиск объектов типа DeliveryPrice для чекаута. Вызов: app/modules/orders/actions/get_checkout_data.go. Контракт: public/api-docs/v1/delivery-prices/paths.yaml:161."
+  }
+  sales_channels.customer_api_gateway -[http]-> logistic.logistic_svc "POST delivery-prices:search-one" {
+    description "Поиск объекта типа DeliveryPrice. Вызов: app/modules/orders/actions/commit_order.go. Контракт: public/api-docs/v1/delivery-prices/paths.yaml:132."
+  }
+  sales_channels.customer_api_gateway -[http]-> orders.baskets "DELETE baskets/customer:delete" {
+    description "Delete the user's current basket. Вызов: app/modules/baskets/actions/delete_basket.go. Контракт: public/api-docs/v1/baskets/paths.yaml:55."
+  }
+  sales_channels.customer_api_gateway -[http]-> orders.baskets "POST baskets/calculate:promo-code" {
+    description "Установить промокод. Вызов: app/modules/baskets/actions/set_basket_promo_code.go. Контракт: public/api-docs/v1/basket_calculators/paths.yaml:33."
+  }
+  sales_channels.customer_api_gateway -[http]-> orders.baskets "POST baskets/calculate:search-one" {
+    description "Получить полную информацию о корзине пользователя. Вызов: app/modules/baskets/actions/get_current_basket.go; app/modules/orders/actions/commit_order.go. Контракт: public/api-docs/v1/basket_calculators/paths.yaml:5."
+  }
+  sales_channels.customer_api_gateway -[http]-> orders.baskets "POST baskets/customer:set-item" {
+    description "Set the product in the user's basket. Вызов: app/modules/baskets/actions/set_basket_items.go. Контракт: public/api-docs/v1/baskets/paths.yaml:5."
+  }
+  sales_channels.customer_api_gateway -[http]-> orders.oms "GET orders/{id}" {
+    description "Получение объекта типа Order. Вызов: app/modules/orders/actions/get_qr_image.go. Контракт: resources/openapi/orders/paths.yaml:107."
+  }
+  sales_channels.customer_api_gateway -[http]-> orders.oms "POST orders:commit" {
+    description "Оформить заказ. Вызов: app/modules/orders/actions/commit_order.go. Контракт: resources/openapi/orders/paths.yaml:355."
+  }
+  sales_channels.customer_api_gateway -[http]-> orders.oms "POST orders:search" {
+    description "Поиск объектов типа Order. Вызов: app/modules/orders/actions/get_customer_order.go; app/modules/orders/actions/get_order.go; app/modules/orders/actions/search_customer_orders.go. Контракт: resources/openapi/orders/paths.yaml:81."
+  }
+  sales_channels.customer_api_gateway -[http]-> reviews.reviews_svc "DELETE reviews/{id}" {
+    description "Удаление объекта типа Review. Вызов: app/modules/catalog/actions/delete_review.go. Контракт: public/api-docs/v1/reviews/paths.yaml:77."
+  }
+  sales_channels.customer_api_gateway -[http]-> reviews.reviews_svc "GET reviews/{id}" {
+    description "Запрос на получение объекта типа Review. Вызов: app/modules/catalog/actions/delete_review.go. Контракт: public/api-docs/v1/reviews/paths.yaml:31."
+  }
+  sales_channels.customer_api_gateway -[http]-> reviews.reviews_svc "POST reviews" {
+    description "Создание объекта типа Review. Вызов: app/modules/catalog/actions/create_review.go. Контракт: public/api-docs/v1/reviews/paths.yaml:5."
+  }
+  sales_channels.customer_api_gateway -[http]-> reviews.reviews_svc "POST reviews:search" {
+    description "Поиск объектов типа Review. Вызов: app/modules/catalog/actions/search_reviews.go. Контракт: public/api-docs/v1/reviews/paths.yaml:120."
+  }
+  sales_channels.customer_api_gateway -[http]-> units.bu "DELETE b2b-clients/{id}" {
+    description "Deleting an object of B2BClient. Вызов: app/modules/units/actions/create_b2b_client.go. Контракт: public/api-docs/v1/b2b/b2b-clients-paths.yaml:80."
+  }
+  sales_channels.customer_api_gateway -[http]-> units.bu "POST b2b-clients/b2b-client-register" {
+    description "Register new B2BClient. Вызов: app/modules/units/actions/create_b2b_client.go. Контракт: public/api-docs/v1/b2b/b2b-clients-paths.yaml:147."
+  }
+  sales_channels.customer_api_gateway -[http]-> units.bu "POST sellers" {
+    description "Creating an object of Seller. Вызов: app/modules/units/actions/create_seller.go. Контракт: public/api-docs/v1/sellers/paths.yaml:5."
+  }
+  sales_channels.customer_api_gateway -[http]-> units.bu "POST stores:search" {
+    description "Получить список складов, удовлетворяющих условиям. Вызов: app/modules/orders/actions/commit_order.go. Контракт: public/api-docs/v1/stores/paths.yaml:111."
+  }
+  units.bu -[http]-> units.admin_auth "POST users" {
+    description "Создание объекта типа User. Вызов: app/Domain/Sellers/Actions/NewSellerWithOperatorAction.php. Контракт: public/api-docs/v1/users/paths.yaml:65."
+  }
+  units.bu -[http]-> units.admin_auth "POST users/{id}:add-roles" {
+    description "Добавление ролей пользователю. Вызов: app/Domain/Sellers/Actions/NewSellerWithOperatorAction.php. Контракт: public/api-docs/v1/users/paths.yaml:235."
+  }
+  catalog.offers -[kafka]-> kafka "catalog.fact.offers.1" {
+    description "Публикация подтверждена: app/Domain/Kafka/Actions/Send/SendOfferEventAction.php:17"
+  }
+  catalog.offers -[kafka]-> kafka "catalog.fact.stocks.1" {
+    description "Публикация подтверждена: app/Domain/Kafka/Actions/Send/SendStockEventAction.php:17"
+  }
+  catalog.pim -[kafka]-> kafka "catalog.fact.actual-category-properties.1" {
+    description "Публикация подтверждена: app/modules/categories/kafka/category.go:77"
+  }
+  catalog.pim -[kafka]-> kafka "catalog.fact.brands.1" {
+    description "Публикация подтверждена: app/modules/classifiers/kafka/brand.go:13; app/modules/classifiers/kafka/brand.go:51"
+  }
+  catalog.pim -[kafka]-> kafka "catalog.fact.categories.1" {
+    description "Публикация подтверждена: app/modules/categories/kafka/category.go:53"
+  }
+  catalog.pim -[kafka]-> kafka "catalog.fact.category-product-links.1" {
+    description "Публикация подтверждена: app/modules/categories/kafka/category_product_link.go:28"
+  }
+  catalog.pim -[kafka]-> kafka "catalog.fact.product-group-products.1" {
+    description "Публикация подтверждена: app/modules/products/kafka/group.go:56"
+  }
+  catalog.pim -[kafka]-> kafka "catalog.fact.product-groups.1" {
+    description "Публикация подтверждена: app/modules/products/kafka/group.go:36"
+  }
+  catalog.pim -[kafka]-> kafka "catalog.fact.products.1" {
+    description "Публикация подтверждена: app/modules/products/kafka/product.go:177"
+  }
+  catalog.pim -[kafka]-> kafka "catalog.fact.properties.1" {
+    description "Публикация подтверждена: app/modules/categories/kafka/property.go:42"
+  }
+  catalog.pim -[kafka]-> kafka "catalog.fact.property-directory-values.1" {
+    description "Публикация подтверждена: app/modules/categories/kafka/directory_value.go:28"
+  }
+  catalog.pim -[kafka]-> kafka "catalog.fact.published-images.1" {
+    description "Публикация подтверждена: app/modules/products/kafka/image.go:30"
+  }
+  catalog.pim -[kafka]-> kafka "catalog.fact.published-products.1" {
+    description "Публикация подтверждена: app/modules/products/kafka/product.go:246"
+  }
+  catalog.pim -[kafka]-> kafka "catalog.fact.published-property-values.1" {
+    description "Публикация подтверждена: app/modules/products/kafka/property_value.go:50"
+  }
+  cms.cms_svc -[kafka]-> kafka "cms.fact.nameplate-product-links.1" {
+    description "Публикация подтверждена: app/modules/nameplates/kafka/events.go:22; app/modules/nameplates/kafka/messages.go:7"
+  }
+  cms.cms_svc -[kafka]-> kafka "cms.fact.nameplates.1" {
+    description "Публикация подтверждена: app/modules/nameplates/kafka/events.go:16; app/modules/nameplates/kafka/messages.go:6"
+  }
+  communication.communication_svc -[kafka]-> kafka "communication.fact.create-message.1" {
+    description "Публикация подтверждена: app/Domain/Kafka/Messages/Send/Messages/InternalMessage.php:20"
+  }
+  customers.customer_auth -[kafka]-> kafka "customer-auth.command.send-confirmation-code.1" {
+    description "Публикация подтверждена: app/Domain/Kafka/Messages/Send/SendConfirmationCodeEventMessage.php:23"
+  }
+  customers.customer_auth -[kafka]-> kafka "customer-auth.fact.generated-password-token.1" {
+    description "Публикация подтверждена: app/Domain/Kafka/Messages/Send/SendGeneratedPasswordTokenEventMessage.php:23"
+  }
+  customers.customer_auth -[kafka]-> kafka "customer-auth.fact.password-reset-first.1" {
+    description "Публикация подтверждена: app/Domain/Kafka/Messages/Send/PasswordResetFirstEventMessage.php:39"
+  }
+  customers.customer_auth -[kafka]-> kafka "customer-auth.fact.password-reset-second.1" {
+    description "Публикация подтверждена: app/Domain/Kafka/Messages/Send/PasswordResetSecondEventMessage.php:23"
+  }
+  customers.customer_auth -[kafka]-> kafka "customer-auth.fact.user-updated.1" {
+    description "Публикация подтверждена: app/Domain/Kafka/Messages/Send/UserUpdatedEventMessage.php:38"
+  }
+  customers.customers_svc -[kafka]-> kafka "catalog.fact.customer-updated.1" {
+    description "Публикация подтверждена: app/Domain/Kafka/Messages/Send/CustomerUpdatedEventMessage.php:34"
+  }
+  customers.customers_svc -[kafka]-> kafka "customers.fact.changes-email.1" {
+    description "Публикация подтверждена: app/Domain/Kafka/Messages/Send/CustomerChangeEmailMessage.php:24"
+  }
+  customers.customers_svc -[kafka]-> kafka "customers.fact.changes-phone.1" {
+    description "Публикация подтверждена: app/Domain/Kafka/Messages/Send/CustomerChangePhoneMessage.php:23"
+  }
+  logistic.logistic_svc -[kafka]-> kafka "logistic.fact.delivery-orders.1" {
+    description "Публикация подтверждена: app/Domain/Kafka/Actions/Send/SendDeliveryOrderEventAction.php:17"
+  }
+  marketing.marketing_svc -[kafka]-> kafka "marketing.command.discount-catalog-calculate.1" {
+    description "Публикация подтверждена: app/Domain/Kafka/Messages/Send/ModelEvent/DiscountCatalogCalculateMessage.php:23"
+  }
+  orders.oms -[kafka]-> kafka "orders.fact.deliveries.1" {
+    description "Публикация подтверждена: app/modules/orders/commands/test.go:53; app/modules/orders/kafka/events.go:84; app/modules/orders/kafka/messages.go:14"
+  }
+  orders.oms -[kafka]-> kafka "orders.fact.orders.1" {
+    description "Публикация подтверждена: app/modules/orders/kafka/events.go:60; app/modules/orders/kafka/messages.go:13"
+  }
+  units.admin_auth -[kafka]-> kafka "admin-auth.fact.deactivated-user.1" {
+    description "Публикация подтверждена: app/Domain/Kafka/Messages/Send/Events/DeactivatedUserMessage.php:23"
+  }
+  units.admin_auth -[kafka]-> kafka "admin-auth.fact.generated-password-token.1" {
+    description "Публикация подтверждена: app/Domain/Kafka/Messages/Send/Events/PasswordTokenMessage.php:24"
+  }
+  units.admin_auth -[kafka]-> kafka "admin-auth.fact.users.1" {
+    description "Публикация подтверждена: app/Domain/Kafka/Actions/Send/Events/SendUserEventAction.php:19"
+  }
+  units.bu -[kafka]-> kafka "units.fact.b2b-registration-applications.1" {
+    description "Публикация подтверждена: app/Domain/Kafka/Actions/Send/SendB2BRegistrationApplicationEventAction.php:17"
+  }
+  units.bu -[kafka]-> kafka "units.fact.stores.1" {
+    description "Публикация подтверждена: app/Domain/Kafka/Actions/Send/SendStoreEventAction.php:17"
+  }
+  kafka -[kafka]-> catalog.catalog_cache "catalog.fact.actual-category-properties.1" {
+    description "Подписка подтверждена: app/modules/categories/kafka/messages.go:7; bootstrap/kafka.go:27"
+  }
+  kafka -[kafka]-> catalog.catalog_cache "catalog.fact.brands.1" {
+    description "Подписка подтверждена: app/modules/brands/kafka/message.go:5; bootstrap/kafka.go:21"
+  }
+  kafka -[kafka]-> catalog.catalog_cache "catalog.fact.categories.1" {
+    description "Подписка подтверждена: app/modules/categories/kafka/messages.go:6; bootstrap/kafka.go:22"
+  }
+  kafka -[kafka]-> catalog.catalog_cache "catalog.fact.category-product-links.1" {
+    description "Подписка подтверждена: app/modules/categories/kafka/messages.go:8; bootstrap/kafka.go:26"
+  }
+  kafka -[kafka]-> catalog.catalog_cache "catalog.fact.offers.1" {
+    description "Подписка подтверждена: app/modules/offers/kafka/message.go:5; bootstrap/kafka.go:32"
+  }
+  kafka -[kafka]-> catalog.catalog_cache "catalog.fact.product-group-products.1" {
+    description "Подписка подтверждена: app/modules/product_groups/kafka/messages.go:7; bootstrap/kafka.go:35"
+  }
+  kafka -[kafka]-> catalog.catalog_cache "catalog.fact.product-groups.1" {
+    description "Подписка подтверждена: app/modules/product_groups/kafka/messages.go:6; bootstrap/kafka.go:34"
+  }
+  kafka -[kafka]-> catalog.catalog_cache "catalog.fact.properties.1" {
+    description "Подписка подтверждена: app/modules/properties/kafka/message.go:5; bootstrap/kafka.go:23"
+  }
+  kafka -[kafka]-> catalog.catalog_cache "catalog.fact.property-directory-values.1" {
+    description "Подписка подтверждена: app/modules/property_directory_values/kafka/message.go:5; bootstrap/kafka.go:24"
+  }
+  kafka -[kafka]-> catalog.catalog_cache "catalog.fact.published-images.1" {
+    description "Подписка подтверждена: app/modules/products/kafka/messages.go:6; bootstrap/kafka.go:29"
+  }
+  kafka -[kafka]-> catalog.catalog_cache "catalog.fact.published-products.1" {
+    description "Подписка подтверждена: app/modules/products/kafka/messages.go:7; bootstrap/kafka.go:31"
+  }
+  kafka -[kafka]-> catalog.catalog_cache "catalog.fact.published-property-values.1" {
+    description "Подписка подтверждена: app/modules/products/kafka/messages.go:8; bootstrap/kafka.go:30"
+  }
+  kafka -[kafka]-> catalog.catalog_cache "cms.fact.nameplate-product-links.1" {
+    description "Подписка подтверждена: app/modules/nameplates/kafka/messages.go:7; bootstrap/kafka.go:28"
+  }
+  kafka -[kafka]-> catalog.catalog_cache "cms.fact.nameplates.1" {
+    description "Подписка подтверждена: app/modules/nameplates/kafka/messages.go:6; bootstrap/kafka.go:25"
+  }
+  kafka -[kafka]-> catalog.catalog_cache "marketing.command.discount-catalog-calculate.1" {
+    description "Подписка подтверждена: app/modules/discounts/kafka/message.go:3; bootstrap/kafka.go:33"
+  }
+  kafka -[kafka]-> catalog.feed "catalog.fact.actual-category-properties.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/ListenActualCategoryPropertyAction.php:9; config/kafka-consumer.php:77"
+  }
+  kafka -[kafka]-> catalog.feed "catalog.fact.brands.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/ListenBrandAction.php:9; config/kafka-consumer.php:45"
+  }
+  kafka -[kafka]-> catalog.feed "catalog.fact.categories.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/ListenCategoryAction.php:9; config/kafka-consumer.php:53"
+  }
+  kafka -[kafka]-> catalog.feed "catalog.fact.category-product-links.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/ListenCategoryProductLinkAction.php:9; config/kafka-consumer.php:93"
+  }
+  kafka -[kafka]-> catalog.feed "catalog.fact.offers.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/ListenOfferAction.php:9; config/kafka-consumer.php:29"
+  }
+  kafka -[kafka]-> catalog.feed "catalog.fact.product-group-products.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/ListenProductGroupProductAction.php:9; config/kafka-consumer.php:117"
+  }
+  kafka -[kafka]-> catalog.feed "catalog.fact.product-groups.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/ListenProductGroupAction.php:9; config/kafka-consumer.php:109"
+  }
+  kafka -[kafka]-> catalog.feed "catalog.fact.properties.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/ListenPropertyAction.php:9; config/kafka-consumer.php:69"
+  }
+  kafka -[kafka]-> catalog.feed "catalog.fact.property-directory-values.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/ListenPropertyDirectoryValueAction.php:9; config/kafka-consumer.php:61"
+  }
+  kafka -[kafka]-> catalog.feed "catalog.fact.published-products.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/ListenPublishedProductAction.php:9; config/kafka-consumer.php:85"
+  }
+  kafka -[kafka]-> catalog.feed "catalog.fact.published-property-values.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/ListenPublishedPropertyValueAction.php:9; config/kafka-consumer.php:101"
+  }
+  kafka -[kafka]-> catalog.feed "catalog.fact.stocks.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/ListenStockAction.php:9; config/kafka-consumer.php:37"
+  }
+  kafka -[kafka]-> catalog.feed "marketing.command.discount-catalog-calculate.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/ListenDiscountCatalogCalculateAction.php:12; config/kafka-consumer.php:125"
+  }
+  kafka -[kafka]-> catalog.offers "catalog.fact.published-products.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/ListenPublishedProductAction.php:12; config/kafka-consumer.php:18"
+  }
+  kafka -[kafka]-> catalog.offers "units.fact.stores.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/ListenStoreAction.php:11; config/kafka-consumer.php:26"
+  }
+  kafka -[kafka]-> communication.communication_svc "admin-auth.fact.deactivated-user.1" {
+    description "Подписка подтверждена: app/Domain/Events/Actions/Units/AdminAuth/SendEmail/DeactivatedAction.php:13; config/kafka-consumer.php:61"
+  }
+  kafka -[kafka]-> communication.communication_svc "admin-auth.fact.generated-password-token.1" {
+    description "Подписка подтверждена: app/Domain/Events/Actions/Units/AdminAuth/SendEmail/SettingPasswordAction.php:13; config/kafka-consumer.php:29"
+  }
+  kafka -[kafka]-> communication.communication_svc "admin-auth.fact.users.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/Units/ListenAdminUserAction.php:10; config/kafka-consumer.php:69"
+  }
+  kafka -[kafka]-> communication.communication_svc "customer-auth.command.send-confirmation-code.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/Customers/ListenSendConfirmationCodeAction.php:11; config/kafka-consumer.php:117"
+  }
+  kafka -[kafka]-> communication.communication_svc "customer-auth.fact.generated-password-token.1" {
+    description "Подписка подтверждена: app/Domain/Events/Actions/Customers/CustomerAuth/CustomerAuthGeneratePasswordTokenAction.php:14; config/kafka-consumer.php:53"
+  }
+  kafka -[kafka]-> communication.communication_svc "customer-auth.fact.password-reset-success.1" {
+    description "Подписка подтверждена: app/Domain/Events/Actions/Customers/ResetPasswordSuccessAction.php:12; config/kafka-consumer.php:45"
+  }
+  kafka -[kafka]-> communication.communication_svc "customer-auth.fact.password-reset.1" {
+    description "Подписка подтверждена: app/Domain/Events/Actions/Customers/ResetPasswordAction.php:15; config/kafka-consumer.php:37"
+  }
+  kafka -[kafka]-> communication.communication_svc "customer-auth.fact.user-updated.1" {
+    description "Подписка подтверждена: app/Domain/Events/Actions/Customers/CustomerAuth/SendMail/UserUpdatedAction.php:12; config/kafka-consumer.php:85"
+  }
+  kafka -[kafka]-> communication.communication_svc "customers.fact.changes-email.1" {
+    description "Подписка подтверждена: app/Domain/Events/Actions/Customers/Customers/ChangeEmailAction.php:14; config/kafka-consumer.php:77"
+  }
+  kafka -[kafka]-> communication.communication_svc "customers.fact.customer-updated.1" {
+    description "Подписка подтверждена: app/Domain/Events/Actions/Customers/Customers/SendMail/CustomerUpdatedAction.php:10; config/kafka-consumer.php:93"
+  }
+  kafka -[kafka]-> communication.communication_svc "orders.fact.deliveries.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/Orders/ListenDeliveryAction.php:13; config/kafka-consumer.php:109"
+  }
+  kafka -[kafka]-> communication.communication_svc "orders.fact.orders.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/Orders/ListenOrderAction.php:15; config/kafka-consumer.php:101"
+  }
+  kafka -[kafka]-> communication.communication_svc "units.fact.b2b-registration-applications.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/Units/ListenB2BRegistrationApplicationAction.php:13; config/kafka-consumer.php:125"
+  }
+  kafka -[kafka]-> communication.internal_messenger "communication.fact.create-message.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/ListenCreateMessageAction.php:12; config/kafka-consumer.php:13"
+  }
+  kafka -[kafka]-> customers.crm "catalog.fact.products.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/ListenProductAction.php:9; config/kafka-consumer.php:26"
+  }
+  kafka -[kafka]-> customers.crm "orders.fact.orders.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/ListenOrderAction.php:17; config/kafka-consumer.php:18"
+  }
+  kafka -[kafka]-> customers.customer_auth "customers.fact.changes-phone.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/UserPhoneChangeListenAction.php:10; config/kafka-consumer.php:14"
+  }
+  kafka -[kafka]-> customers.customer_auth "units.fact.b2b-registration-applications.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/ListenB2BRegistrationApplicationAction.php:11; config/kafka-consumer.php:22"
+  }
+  kafka -[kafka]-> logistic.logistic_svc "orders.fact.deliveries.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/DeliveryListenAction.php:14; config/kafka-consumer.php:26"
+  }
+  kafka -[kafka]-> logistic.logistic_svc "units.fact.store-pickup-times.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/StorePickupTimeListenAction.php:12; config/kafka-consumer.php:18"
+  }
+  kafka -[kafka]-> marketing.marketing_svc "orders.fact.orders.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/Orders/ListenOrderAction.php:11; config/kafka-consumer.php:17"
+  }
+  kafka -[kafka]-> orders.baskets "orders.fact.orders.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/ListenOrderAction.php:13; config/kafka-consumer.php:16"
+  }
+  kafka -[kafka]-> orders.oms "logistic.fact.delivery-orders.1" {
+    description "Подписка подтверждена: app/modules/orders/kafka/messages.go:15; bootstrap/kafka.go:14"
+  }
+  kafka -[kafka]-> units.action_audit "action-audit.fact.events.1" {
+    description "Подписка подтверждена: app/Domain/Kafka/Actions/Listen/AuditEventListenAction.php:9; config/kafka-consumer.php:16"
+  }
+  buyer -[uses]-> sales_channels.customer_apps "Покупки" {
+    description "Покупатель работает с клиентскими приложениями. Основание: ARCHITECTURE.md:35; PROJECT-MAP.md:33."
+  }
+  employee -[uses]-> backoffice.admin_gui_frontend "Управление платформой" {
+    description "Сотрудник работает в Admin GUI. Основание: ARCHITECTURE.md:35; PROJECT-MAP.md:33."
+  }
+  seller -[uses]-> backoffice.seller_gui_frontend "Товары и заказы продавца" {
+    description "Продавец работает в Seller GUI. Основание: ARCHITECTURE.md:35; PROJECT-MAP.md:33."
+  }
+  sales_channels.customer_apps -[http]-> sales_channels.customer_api_gateway "API приложений" {
+    description "Клиентские приложения обращаются к своему BFF. Основание: ARCHITECTURE.md:35; PROJECT-MAP.md:33."
+  }
+  backoffice.admin_gui_frontend -[http]-> backoffice.admin_gui_backend "API панели" {
+    description "Admin GUI обращается к своему BFF. Основание: ARCHITECTURE.md:35; PROJECT-MAP.md:33."
+  }
+  backoffice.seller_gui_frontend -[http]-> backoffice.seller_gui_backend "API кабинета" {
+    description "Seller GUI обращается к своему BFF. Основание: ARCHITECTURE.md:35; PROJECT-MAP.md:33."
+  }
+  orders.oms -[http]-> payment_gateway "Оплата заказов" {
+    description "OMS использует внешний платёжный шлюз. Основание: PROJECT-MAP.md:90; projects/ensi/model/birdview-relations.c4."
+  }
+  logistic.logistic_svc -[http]-> delivery_services "Заказы на доставку" {
+    description "Logistic обращается к службам доставки. Основание: PROJECT-MAP.md:90; projects/ensi/model/birdview-relations.c4."
+  }
+  catalog.feed -[http]-> ensi_cloud "Синхронизация каталога" {
+    description "Feed синхронизирует каталог с Ensi Cloud. Основание: PROJECT-MAP.md:90; projects/ensi/model/birdview-relations.c4."
+  }
+  catalog.feed -[uses]-> marketplaces "Товарные фиды" {
+    description "Feed публикует товарные фиды на сторонние площадки. Основание: PROJECT-MAP.md:90; projects/ensi/model/birdview-relations.c4."
+  }
+  communication.communication_svc -[uses]-> mail_server "Письма" {
+    description "Communication Manager отправляет письма через почтовый сервер. Основание: PROJECT-MAP.md:90; projects/ensi/model/birdview-relations.c4."
+  }
+  sales_channels.customer_apps -[uses]-> files.files_cache "Изображения с ресайзом" {
+    description "Клиентские приложения получают изображения через Files. Основание: ARCHITECTURE.md:147; projects/ensi/model/birdview-relations.c4."
+  }
+  catalog.pim -[uses]-> files.files_cache "Файлы товаров" {
+    description "PIM работает с файлами и изображениями товаров через Files. Основание: ARCHITECTURE.md:147; projects/ensi/model/birdview-relations.c4."
+  }
+  catalog.feed -[uses]-> files.files_cache "Файлы фидов" {
+    description "Feed получает файлы из объектного хранилища Files. Основание: ARCHITECTURE.md:147; projects/ensi/model/birdview-relations.c4."
+  }
+  cms.cms_svc -[uses]-> files.files_cache "Изображения контента" {
+    description "CMS хранит изображения контента в Files. Основание: ARCHITECTURE.md:147; projects/ensi/model/birdview-relations.c4."
+  }
+  orders.oms -[uses]-> files.files_cache "Файлы заказов и возвратов" {
+    description "OMS сохраняет файлы заказов и возвратов и QR-коды через filesystem. Основание: Storage::disk в app/Domain/Orders/Actions/Order/AttachOrderFileAction.php; app/Domain/Refunds/Actions/Refund/AttachRefundFileAction.php."
+  }
+  logistic.logistic_svc -[uses]-> files.files_cache "Документы доставки" {
+    description "Logistic хранит документы служб доставки через filesystem. Основание: Storage::disk в app/Domain/DeliveryServices/Actions/DeliveryServiceDocument/SaveDeliveryServiceDocumentFileAction.php."
+  }
+  customers.customers_svc -[uses]-> files.files_cache "Аватары клиентов" {
+    description "Customers сохраняет и удаляет аватары клиентов через filesystem. Основание: Storage::disk в app/Domain/Customers/Actions/Customers/SaveAvatarAction.php."
+  }
+  sales_channels.customer_api_gateway -[uses]-> files.files_cache "Защищённые файлы и QR" {
+    description "Customer API Gateway читает защищённые файлы и получает QR-изображения. Основание: Storage::disk/EnsiFilesystemManager в app/Domain/Common/Actions/GetProtectedFilePathAction.php; app/Domain/Orders/Actions/Oms/GetQrImageAction.php."
+  }
+  communication.internal_messenger -[uses]-> files.files_cache "Вложения сообщений" {
+    description "Internal Messenger хранит вложения и удаляет их через filesystem. Основание: Storage::disk в app/Domain/Messages/Actions/CreateAttachmentAction.php."
+  }
+  units.bu -[uses]-> files.files_cache "Документы B2B" {
+    description "Business Units сохраняет документы B2B через filesystem. Основание: Storage::disk в app/Domain/Support/Actions/CreateTempFileAction.php."
+  }
+  backoffice.admin_gui_backend -[uses]-> files.files_cache "Загрузка файлов и защищённые файлы" {
+    description "Admin GUI Backend читает защищённые файлы из shared storage; изображения и файлы загружаются через PIM (7), OMS (2), BU (1), CMS (1) и Logistic (1). Прямого HTTP-вызова Files нет. Основание: Storage::disk в app/Domain/Common/Actions/GetProtectedFilePathAction.php; 12 upload/attach/preload HTTP-вызовов в PIM/CMS/Logistic/OMS/BU (flows.json)."
+  }
+  files.files_cache -[uses]-> files.image_resizer "Запрос изображения" {
+    description "Кэш nginx передаёт запрос на ресайз imgproxy. Основание: проектная схема Files."
+  }
+  files.image_resizer -[uses]-> files.object_storage "Исходный файл" {
+    description "imgproxy берёт исходный файл из объектного хранилища. Основание: проектная схема Files."
+  }
+  catalog.pim -[uses]-> catalog.pim_db "Хранение данных" {
+    description "Сервис владеет своей БД: подтверждено миграцией и .env.example; не отдельный сетевой вызов. Основание: database/migrations; .env.example (DB_CONNECTION, DB_DATABASE)."
+  }
+  catalog.offers -[uses]-> catalog.offers_db "Хранение данных" {
+    description "Сервис владеет своей БД: подтверждено миграцией и .env.example; не отдельный сетевой вызов. Основание: database/migrations; .env.example (DB_CONNECTION, DB_DATABASE)."
+  }
+  catalog.catalog_cache -[uses]-> catalog.catalog_cache_db "Хранение данных" {
+    description "Сервис владеет своей БД: подтверждено миграцией и .env.example; не отдельный сетевой вызов. Основание: database/migrations; .env.example (DB_CONNECTION, DB_DATABASE)."
+  }
+  catalog.feed -[uses]-> catalog.feed_db "Хранение данных" {
+    description "Сервис владеет своей БД: подтверждено миграцией и .env.example; не отдельный сетевой вызов. Основание: database/migrations; .env.example (DB_CONNECTION, DB_DATABASE)."
+  }
+  orders.oms -[uses]-> orders.oms_db "Хранение данных" {
+    description "Сервис владеет своей БД: подтверждено миграцией и .env.example; не отдельный сетевой вызов. Основание: database/migrations; .env.example (DB_CONNECTION, DB_DATABASE)."
+  }
+  orders.baskets -[uses]-> orders.baskets_db "Хранение данных" {
+    description "Сервис владеет своей БД: подтверждено миграцией и .env.example; не отдельный сетевой вызов. Основание: database/migrations; .env.example (DB_CONNECTION, DB_DATABASE)."
+  }
+  logistic.logistic_svc -[uses]-> logistic.logistic_svc_db "Хранение данных" {
+    description "Сервис владеет своей БД: подтверждено миграцией и .env.example; не отдельный сетевой вызов. Основание: database/migrations; .env.example (DB_CONNECTION, DB_DATABASE)."
+  }
+  customers.customers_svc -[uses]-> customers.customers_svc_db "Хранение данных" {
+    description "Сервис владеет своей БД: подтверждено миграцией и .env.example; не отдельный сетевой вызов. Основание: database/migrations; .env.example (DB_CONNECTION, DB_DATABASE)."
+  }
+  customers.customer_auth -[uses]-> customers.customer_auth_db "Хранение данных" {
+    description "Сервис владеет своей БД: подтверждено миграцией и .env.example; не отдельный сетевой вызов. Основание: database/migrations; .env.example (DB_CONNECTION, DB_DATABASE)."
+  }
+  customers.crm -[uses]-> customers.crm_db "Хранение данных" {
+    description "Сервис владеет своей БД: подтверждено миграцией и .env.example; не отдельный сетевой вызов. Основание: database/migrations; .env.example (DB_CONNECTION, DB_DATABASE)."
+  }
+  cms.cms_svc -[uses]-> cms.cms_svc_db "Хранение данных" {
+    description "Сервис владеет своей БД: подтверждено миграцией и .env.example; не отдельный сетевой вызов. Основание: database/migrations; .env.example (DB_CONNECTION, DB_DATABASE)."
+  }
+  marketing.marketing_svc -[uses]-> marketing.marketing_svc_db "Хранение данных" {
+    description "Сервис владеет своей БД: подтверждено миграцией и .env.example; не отдельный сетевой вызов. Основание: database/migrations; .env.example (DB_CONNECTION, DB_DATABASE)."
+  }
+  reviews.reviews_svc -[uses]-> reviews.reviews_svc_db "Хранение данных" {
+    description "Сервис владеет своей БД: подтверждено миграцией и .env.example; не отдельный сетевой вызов. Основание: database/migrations; .env.example (DB_CONNECTION, DB_DATABASE)."
+  }
+  communication.communication_svc -[uses]-> communication.communication_svc_db "Хранение данных" {
+    description "Сервис владеет своей БД: подтверждено миграцией и .env.example; не отдельный сетевой вызов. Основание: database/migrations; .env.example (DB_CONNECTION, DB_DATABASE)."
+  }
+  communication.internal_messenger -[uses]-> communication.internal_messenger_db "Хранение данных" {
+    description "Сервис владеет своей БД: подтверждено миграцией и .env.example; не отдельный сетевой вызов. Основание: database/migrations; .env.example (DB_CONNECTION, DB_DATABASE)."
+  }
+  units.bu -[uses]-> units.bu_db "Хранение данных" {
+    description "Сервис владеет своей БД: подтверждено миграцией и .env.example; не отдельный сетевой вызов. Основание: database/migrations; .env.example (DB_CONNECTION, DB_DATABASE)."
+  }
+  units.admin_auth -[uses]-> units.admin_auth_db "Хранение данных" {
+    description "Сервис владеет своей БД: подтверждено миграцией и .env.example; не отдельный сетевой вызов. Основание: database/migrations; .env.example (DB_CONNECTION, DB_DATABASE)."
+  }
+  units.seller_auth -[uses]-> units.seller_auth_db "Хранение данных" {
+    description "Сервис владеет своей БД: подтверждено миграцией и .env.example; не отдельный сетевой вызов. Основание: database/migrations; .env.example (DB_CONNECTION, DB_DATABASE)."
+  }
+  units.action_audit -[uses]-> units.action_audit_db "Хранение данных" {
+    description "Сервис владеет своей БД: подтверждено миграцией и .env.example; не отдельный сетевой вызов. Основание: database/migrations; .env.example (DB_CONNECTION, DB_DATABASE)."
+  }
+  catalog.catalog_cache -[uses]-> catalog.catalog_cache_index "Поисковый индекс" {
+    description "Catalog Cache использует индекс Elasticsearch. Основание: config/elastic.go, config/elastic.php."
+  }
+}
